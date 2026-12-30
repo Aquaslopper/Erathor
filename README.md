@@ -4,6 +4,10 @@
 > elementals, ancient ruins, haunted dungeons, and a throne that is not
 > yet secure. Built in the open, one scroll at a time.*
 
+🌐 **The kingdom is live.** Open the Interactive Atlas & Codex in your
+browser at **[aquaslopper.github.io/Erathor](https://aquaslopper.github.io/Erathor/)**
+— served from this repo by GitHub Pages.
+
 **Erathor is not just a place in this repo. This repo *is* Erathor.**
 
 Its files are the Royal Archives. Its history is the Royal Chronicle.
@@ -20,7 +24,7 @@ lantern that has gone out.
 
 | Door | What you will find |
 |---|---|
-| 🌍 [`index.html`](index.html) | The **Interactive Atlas & Codex** — open it in a browser (or on GitHub Pages) for a map, towns, and the codex |
+| 🌍 [`index.html`](index.html) · 🌐 [Live Atlas](https://aquaslopper.github.io/Erathor/) | The **Interactive Atlas & Codex** — open it in a browser or online for a map, towns, and the codex |
 | 📖 [`lore/`](lore/) | How the world was made, its gods, its magic, its peoples |
 | 🏰 [`geography/`](geography/) | The kingdom, its capital, its towns, its dungeons |
 | 👑 [`people/`](people/) | The troubled Royal House, guilds & factions, notable figures |
@@ -35,7 +39,7 @@ lantern that has gone out.
 1. Read [`stories/tale-001-the-last-lantern.md`](stories/tale-001-the-last-lantern.md) — 10 minutes, the heart of the present mystery.
 2. Read [`stories/tale-002-the-second-hand.md`](stories/tale-002-the-second-hand.md) — what the second hand writes next.
 3. Read [`stories/tale-003-the-grey-gull.md`](stories/tale-003-the-grey-gull.md) — the lantern-keeper who sailed west.
-4. Open the [Atlas (`index.html`)](index.html) and click the towns on the map.
+4. Open the [Atlas](https://aquaslopper.github.io/Erathor/) (or [`index.html`](index.html)) and click the towns on the map.
 5. Glance at the [Quest Board](tavern/quest-board.md) and pick a hook of your own.
 
 ---
