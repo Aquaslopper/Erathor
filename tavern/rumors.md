@@ -49,5 +49,15 @@
    entry is a name. — Heard at the Lantern's Rest, from a lighter
    who asked not to be named.
 
+10. **The far shore.** *Unresolved.*
+   A rumour comes up the Tidewater Coast of a shore beyond the
+   western sea — a kingdom whose king's sigil is a tree entwined with
+   a crown, where a grey lamp burns without heat and a lake shows
+   fates. The Lantern Order sent a lantern-keeper west to ask whether
+   any flame there will not go out; the cog *Grey Gull* is overdue,
+   and the harbour lamps at Gullhaven lit themselves the night she was
+   a week late. — Heard at the Gull & Anchor, from Captain Sef, who
+   charges extra for mysteries.
+
 *Add a rumour: number it, source it, mark it Unresolved. Future
 bards are responsible for arguing with you.*

@@ -65,6 +65,7 @@ Conclave Academy at Highspire — and learning them is a story in itself.*
 | **The Chalice of Tides** | Held to any water, makes it healing — and, once a year, shows the drinker a drowned shore | One memory of the sea, freely given, never returned |
 | **The Key of Vael** | Opens any Vael door, Spire, or seal | Nothing. That is the terrifying part. The Vael built it to be used |
 | **Crown of Thorns** | The regalia of the Ashen Marches' clan-lords | A head that has bled for the Marches. It keeps count |
+| **The Far Lantern** | A lantern of the Lantern Quarter; its oil is long spent, its wick burns with a low and steady light. Carried west from Gullhaven by Avran of Aurenhold | To be set down beside a grey lamp on a far shore. Whether it carries a soul, or feeds on the dark it is carried through, is *Unresolved* |
 
 *Borrowed artifacts must be returned to their drawer in the tale that
 borrowed them — changed, charged, or at minimum explained.*

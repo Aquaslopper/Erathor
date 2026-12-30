@@ -17,6 +17,14 @@ world itself, dated by the year of its acceptance.*
 - **Stories** — Tale II, *What the Second Hand Writes Next*, is told:
   the temple book begins the return road, and writes one name.
   See [`stories/tale-002-the-second-hand.md`](stories/tale-002-the-second-hand.md).
+- **The far shore** — Tale III, *The Grey Gull*, is told: a keeper of the
+  River Steps lanterns sails west from Gullhaven with a lantern of the
+  Lantern Quarter, to ask whether any flame across the western sea will
+  not die. See [`stories/tale-003-the-grey-gull.md`](stories/tale-003-the-grey-gull.md).
+- The far kingdom of **Alderich**, the overdue *Grey Gull*, **Avran of
+  Aurenhold**, and the Far Lantern are entered into the Canon Sheet, the
+  Atlas, the rolls of notable figures, and the artifacts; a new rumour is
+  pinned at the Gull & Anchor, and the Atlas & Codex gains the far shore.
 
 ---
 

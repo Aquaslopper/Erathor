@@ -50,4 +50,16 @@ forest permits), Gullhaven **4 days**, Duskmere town **5 days**,
 Highspire **6 days** (bring a coat and a second coat), Emberwatch
 **8 days** (bring everything, and pray quietly).
 
-*See also: [`aurenhold.md`](aurenhold.md) · [`towns.md`](towns.md) · [`dungeons-and-ruins.md`](dungeons-and-ruins.md)*
+## The far shore
+
+Beyond the western sea lie shores no Erathorian keel has charted. In
+the third winter of the Dimming a rumour came up the Tidewater Coast of
+one of them: a kingdom that calls itself **Alderich**, whose king's
+sigil is a tree entwined with a crown, where a grey lamp burns without
+heat and a lake shows fates. The Lantern Order sent the cog *Grey Gull*
+west from Gullhaven with a lantern of the Lantern Quarter, to ask
+whether any flame there will not go out. She is overdue. Whether
+Alderich is a true shore, an echo, or a face the western sea has shown
+us, the Wardens' maps do not say.
+
+*See also: [`aurenhold.md`](aurenhold.md) · [`towns.md`](towns.md) · [`dungeons-and-ruins.md`](dungeons-and-ruins.md) · [`../tavern/rumors.md`](../tavern/rumors.md) · [`../stories/tale-003-the-grey-gull.md`](../stories/tale-003-the-grey-gull.md)*

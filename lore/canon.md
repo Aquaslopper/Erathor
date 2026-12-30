@@ -33,6 +33,18 @@ Emberwatch · Thornrest — and the dungeons: Dragonspire Barrow,
 Sunken Temple of Vael, Emberdeep Mines, Ruins of Kharum, the Hollow
 Tower, Barrow of the Lantern Knights.
 
+## Beyond the western sea *(foreign, rumoured)*
+
+- **Alderich** — the far kingdom across the western sea, as its own
+  people name it. Capital **Alderhelm**; the royal sigil is a tree
+  entwined with a crown. Its lamps are not the Lantern Order's, and a
+  grey lamp is said to burn there without heat. *(Rumour; the Order
+  does not confirm it.)*
+- **The Grey Gull** — the cog that carried **Avran of Aurenhold** west
+  in the third winter of the Dimming. Overdue.
+- **Mirrormere** — a still lake of the far kingdom, said to show not
+  faces but fates. *(Rumour.)*
+
 ## Schools of magic
 
 Flame · Tide · Stone · Gale · Mind · Body · Spirit — levels 1–5, taught
