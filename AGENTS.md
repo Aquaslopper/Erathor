@@ -50,8 +50,9 @@ TASK:
                 <temporal_rule>[TIME_MOVES_BY_THE_CHRONICLE]</temporal_rule>
                 <narrative_pace>[STRATIFIED_BY_CONSEQUENCE]</narrative_pace>
                 <narrative_style>[THE_TONGUE_OF_THE_SEEDED_WORLD]</narrative_style>
-                <world_shape_rule>[EACH_WORLD_KEEPS_ITS_OWN_FORM_AND_BORDER]</world_shape_rule>
-                <output_architecture_style>[SCROLL_AND_CHRONICLE, RUMORS, STORIES]</output_architecture_style>
+                <world_shape_rule>[EACH_WORLD_FOLLOWS_THE_AXEON_CORE_BEYOND_ITS_BORDERS]</world_shape_rule>
+                <Kingdom_rules>[ONLY_THIS_KINGDOM_FOLLOWS_THE_TRUE_GODS // THE_RIVAL_KINGDOM_FOLLOWS_FALSE_GODS]</Kingdom_rules>
+                <output_architecture_style>[SCROLL, CHRONICLE, RUMORS, STORIES, KINGDOM GROW]</output_architecture_style>
             </Logic_State_Vector>
           </core_logic>
           <core_world>
