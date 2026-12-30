@@ -86,7 +86,7 @@ His position, stated fairly:
 What he has done about it, also fairly: advanced clan pay (see the
 Muster), raised a new garrison wall — facing, his engineers
 insist, the volcano; Marshal Corvath, who reads his letters,
-notes the orientation anyway — and prepared a petition to the
+notes the orientation anyway — and entered a petition to the
 **High Assize of Aurel** asking it to declare the throne vacant
 and the succession open. He has not raised a banner. Banners are
 for men who intend to lose in the first month.
@@ -108,11 +108,23 @@ has already had re-engrossed both ways, just in case.
 
 Elira's counter-position is procedural, which in court is the
 strongest position there is: *the King is delayed.* No body, no
-vacancy. The Assize has not been petitioned to judgement yet,
-because the Duke wants the judgement to be unanswerable when it
-comes. Both sides are, in their way, waiting for a lamp to go out
-or come back. See Tale V for the winter the argument acquired a
-budget.
+vacancy. At the Assize's first spring sitting — which opened by
+custom, though the Regent had set no day — the petition was entered,
+the court's competence admitted, and the vacancy left unproven. The
+Regency commission stands pending judgement. In place of a verdict,
+the court ordered three inquiries before the first Assize of summer:
+proof of return or death touching the expedition of 409 FY; the
+sealed succession papers of the Ironkin houses (Karga's drafts in
+both reigns' names are now held by the court, not by either party);
+and, under the Order's seal, the Flame-and-name question — whether a
+name spent at a wick speaks for the living, the dead, or the Flame's
+own memory. Prince Rowan was placed under the Assize's protection:
+his gift, his touch and his name are not evidence, and no living
+royal name may be spoken to a wick in the court's business. The
+Duke's winter silver was ruled counted tax, spent on the wall —
+not the purchase price of a court day, however pleasantly the
+factor suggested otherwise. See Tale V for the winter the argument
+acquired a budget, and Tale VII for the morning it acquired a clock.
 
 ## Five laws, one kingdom
 

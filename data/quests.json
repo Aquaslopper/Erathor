@@ -120,7 +120,7 @@
     {
       "number": 23,
       "title": "The spring Assize",
-      "text": "— seven judges, a vacancy petition no one has yet dared bring to judgement, and a nine-year-old who lights lamps by touch. Sit in the court, or outside it. A story, and a ruling the kingdom cannot unwrite."
+      "text": "— seven judges, a vacancy petition now entered at the first spring sitting, the vacancy unproven, and a nine-year-old under the court's protection. Sit in the court, or outside it. A story, and a ruling the kingdom cannot unwrite. Advanced in Tale VII; the judgement is still open."
     },
     {
       "number": 24,
@@ -140,7 +140,17 @@
     {
       "number": 27,
       "title": "Whose name?",
-      "text": "— the ink-hand carried the temple book's answer west: the far lantern burns on a name; the name is not yours. Under it, in Wren's own hand, the book asked the next question before she read it. Find the name, or find what the Hand does with a debt now owed the other way. A story. See Far-Shore Tale I — The Ink-Hand."
+      "text": "— the ink-hand carried the temple book's answer west: the far lantern burns on a name; the name is not yours. Under it, in Wren's own hand, the book asked the next question before she read it. Find the name, or find what the Hand does with a debt now owed the other way. A story. See Far-Shore Tale I — The Ink-Hand. Advanced in Far-Shore Tale II: not Avran's name, says the keeper; the Hand now owes a lamp. The name itself is still open."
+    },
+    {
+      "number": 28,
+      "title": "The Assize's three inquiries",
+      "text": "— return or death from the expedition of 409 FY; the sealed succession papers, Toll Loan audit and frontier pay; and the Flame-and-name question under the Order's seal. The Prince is under the court's protection, and no living royal name may be spent at a wick. Carry one inquiry, or obstruct one. A story, with seals. See Tale VII."
+    },
+    {
+      "number": 29,
+      "title": "Call in the lamp owed west",
+      "text": "— Kerrin of the Quays has entered the Nightscale a debtor in her book: one lamp, payable west, the ink-hand's lost name held against the account with its silence owing interest. What is a lamp owed across the sea worth in Aurenhold coin, and who may collect it? A story. See Far-Shore Tale II."
     }
   ]
 }

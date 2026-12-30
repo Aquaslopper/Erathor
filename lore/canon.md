@@ -36,6 +36,7 @@ year is **412 FY**.
 | 409–412 FY | **The Dimming** — Aurenhold's lanterns begin to die |
 | 412 FY, third winter | **The road up** — the temple book walks the sixty-one lamps of the mountain road upward; the road is found kept, and the lamps burn on the King's name |
 | 412 FY, late winter | **The ink-hand's packet** — the Nightscale ink-hand brings Maren's lamp tally and the far shore's current count of Erathor to the Temple of Aurel; the far lantern goes white and leans briefly west, and the first question is answered before it is asked. See Far-Shore [ I ] |
+| 412 FY, first spring sitting | **The Assize sits** — Duke Cassian's vacancy petition is entered at the High Assize's spring term; the vacancy is unproven, the Regency stands pending three inquiries (return or death; sealed succession papers; Flame-and-name), and Prince Rowan is under the court's protection. See Tale VII |
 
 ## Places (tier one — do not rename)
 
@@ -64,7 +65,10 @@ mouth).
 - **The Regency Council** sits with the Guildspeaker (**Mabs Till**,
   for the Council of Charters) and the Ironkin Ledger-Assessor
   (**Karga Ironvein**). The High Assize of Aurel is competent to hear
-  a vacancy petition; none has yet been brought to judgement.
+  a vacancy petition. Duke Cassian's petition has been entered and
+  heard in preliminary term at the first spring sitting; the vacancy
+  itself is unproven, and the Regency stands pending the court's
+  three inquiries. No judgement on the vacancy has been given.
   See [`../crown/politics-law-and-succession.md`](../crown/politics-law-and-succession.md).
 
 ## Beyond the western sea *(foreign, rumoured)*
@@ -75,27 +79,41 @@ mouth).
   grey lamp is said to burn there without heat. *(Rumour; the Order
   does not confirm it.)*
 - **The Grey Gull** — the cog that carried **Avran of Aurenhold** west
-  in the third winter of the Dimming. Overdue.
+  in the third winter of the Dimming. Overdue in Erathor's ledger;
+  Maren's fair copy has her riding below the Hollow Quay.
 - **Mirrormere** — a still lake of the far kingdom, said to show not
   faces but fates. *(Rumour.)*
 - **The Hollow Quay** — a harbour named in the far-shore entries copied
   out of the mountain book, where a **counting-house** is said to hold a
   lamp that burns with no oil under a black scale. *(Rumour; no chart of
   ours shows it.)*
-- **The far lantern** — the lamp Avran carried. Where it rests, and
-  whether the keeper standing in that doorway is Avran himself, is
-  *Unresolved* — but in late winter it went white once in the
-  counting-house and leaned briefly **west**, toward Erathor, and the
-  temple book answered its first question before it was asked:
-  *it burns on a name; the name is not yours.* See Far-Shore [ I ].
+- **The far lantern** — the lamp Avran carried, now resting beside
+  the Grey Lamp of Tobin under the black scale at the Hollow Quay.
+  In late winter it went white once and leaned briefly **west**,
+  toward Erathor, and the temple book answered its first question
+  before it was asked: *it burns on a name; the name is not yours.*
+  Maren's fair copy names the keeper in the counting-house door as
+  **Avran of Aurenhold**, keeper of the lamp since Stillmoon; no word
+  in his own hand has reached Aurenhold, and by his own account it
+  does not burn on his name. See Far-Shore [ I ] and [ II ].
 - **The ink-hand** — the Nightscale's cipher-hand, unnamed (the Hand
   keeps its silences in names). He walked the Lantern Road in late
   winter with Maren's tally-stick and the far shore's count of
-  Erathor, and carried the Order's honest figures back west.
+  Erathor, and carried the Order's honest figures back west. At the
+  Hollow Quay the price was collected: his name is spent into the
+  Hand's silence, and Kerrin holds it against an account the
+  Nightscale now owes — one lamp, payable west. See Far-Shore [ II ].
 - **Maren of the Lamp Shore** — a lampwright of the far shore, at
   Mirrormere, who counts every flame that burns grey, heatless, or
-  against its current, weekly, in clay notches. Her tally gathers
-  **south**, week by week, in order.
+  against its current, weekly, in clay notches. Her tally gathered
+  **south**, week by week, in order, until she cut the first notch
+  **west** — for Erathor, who answered — and tallied Avran under it.
+  The cut cost her the sound of Tobin's laugh; the lamp's name
+  stayed. See Far-Shore [ II ].
+- **Kerrin of the Quays** — the Nightscale's tally-keeper at the
+  Hollow Quay; she holds the keys and the silences both. In
+  Frostmoon 413 she entered the Hand a debtor: *one lamp, payable
+  west.*
 - **The Far-Shore Dossier** — the Order's compiled intelligence on
   Alderich (Stormhaven, the Hollow Quay counting-house, Kerrin of
   the Quays, the Nightscale, the Grey Lamp of Tobin, Mirrormere),

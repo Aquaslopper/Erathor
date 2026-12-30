@@ -68,9 +68,12 @@ These offices stand behind the figures; their holders take rows in
 
 ## Decisions still open *(the threads bards are invited to pull)*
 
-1. **The Assize question** — Duke Cassian petitions the High Assize
-   of Aurel to declare the throne vacant. Seven judges, no body
-   recovered, a nine-year-old who lights lamps by touching them.
+1. **The Assize question** — Duke Cassian's petition to declare the
+   throne vacant has been entered at the High Assize's first spring
+   sitting and left unproven. Seven judges, no body recovered, a
+   nine-year-old under the court's protection, and three inquiries
+   running before the first Assize of summer. See
+   [`../stories/tale-007-the-assize-of-the-unlit-lamp.md`](../stories/tale-007-the-assize-of-the-unlit-lamp.md).
 2. **The lantern tax** — proposed, resented in advance, and refused
    for now in Tale V. Someone will propose it again.
 3. **Who pays the clan levies** — if the Duke's silver musters the

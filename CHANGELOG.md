@@ -75,6 +75,15 @@ world itself, dated by the year of its acceptance.*
   book answers the first question before it is asked — *it burns on a
   name; the name is not yours.* See
   [`stories/tale-fs-001-the-ink-hand.md`](stories/tale-fs-001-the-ink-hand.md).
+- **Far-Shore [ II ]** — *The Keeper in the Door* is told: the
+  ink-hand reaches the Hollow Quay with his name spent into the
+  Hand's silence; the Nightscale cannot sell the asking of the far
+  lantern, Erathor having answered first. Maren matches her tally
+  to Erathor's honest figures, cuts the first west notch, and
+  tallies the keeper in the door — Avran of Aurenhold, keeper of
+  the Far Lantern since Stillmoon — under it; Kerrin enters the
+  Hand owing one lamp, payable west. See
+  [`stories/tale-fs-002-the-keeper-in-the-door.md`](stories/tale-fs-002-the-keeper-in-the-door.md).
 - **The Atlas is repainted as a kingdom** — the Interactive Atlas &
   Codex is rebuilt: a generated plate of Aurenhold under the First
   Flame for the hero, a crest of sun and lantern, a state-of-the-
@@ -112,6 +121,14 @@ world itself, dated by the year of its acceptance.*
   tolls and exports of every town are entered in
   [`geography/towns.md`](geography/towns.md); six new Crown quests
   are pinned to the board and three new rumours to the tavern wall.
+- **Stories** — Tale VII, *The Assize of the Unlit Lamp*, is told:
+  the High Assize sits at its first spring term without being
+  summoned, Duke Cassian's vacancy petition is entered and left
+  unproven, the Regency stands under law, Prince Rowan is placed
+  under the court's protection, and three inquiries — return or
+  death, sealed succession papers, and Flame-and-name — are ordered
+  before the first Assize of summer. See
+  [`stories/tale-007-the-assize-of-the-unlit-lamp.md`](stories/tale-007-the-assize-of-the-unlit-lamp.md).
 
 ---
 

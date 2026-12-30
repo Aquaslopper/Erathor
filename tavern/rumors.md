@@ -140,5 +140,29 @@
    yours.* — Heard at the Temple of Aurel, from a keeper who asked
    not to be named. See [Far-Shore Tale I — The Ink-Hand](../stories/tale-fs-001-the-ink-hand.md).
 
+22. **The petition heard; nothing decided.** *Unresolved.*
+   They say the High Assize sat at the first melt without the
+   Regent's summons, heard Duke Cassian's vacancy petition, and
+   adjourned it into three inquiries — return or death, sealed
+   papers, and Flame-and-name — while forbidding anyone to make the
+   nine-year-old Prince into evidence. Half the Temple steps call it
+   justice delayed; the other half call it a clock the Duke now
+   owns. — Heard at the Lantern's Rest, from Old Bram, who admits to
+   nothing (this time about law).
+
+23. **The Hand owes a lamp.** *Unresolved.*
+   They say the spring packet brought Maren's fair copy across the
+   sea: the ink-hand reached the Hollow Quay with his name spent
+   into silence, the Hand's great sale of the first question
+   collapsed unsold, and Kerrin of the Quays entered the Nightscale
+   a debtor — *one lamp, payable west*. They say Maren cut her
+   tally's first notch westward and tallied the keeper in the door
+   under it by his whole name: Avran of Aurenhold. And the
+   counting-house moths, the Gull & Anchor swears on Captain Sef's
+   bottle of grey weed, turned to face the western sea. — Heard at
+   the Temple of Aurel, from a keeper who asked not to be named (the
+   Hand's habits are catching). See [Far-Shore Tale II — The Keeper
+   in the Door](../stories/tale-fs-002-the-keeper-in-the-door.md).
+
 *Add a rumour: number it, source it, mark it Unresolved. Future
 bards are responsible for arguing with you.*
