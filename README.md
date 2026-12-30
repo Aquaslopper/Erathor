@@ -36,6 +36,7 @@ lantern that has gone out.
 | 📜 [`stories/`](stories/) | The **Chronicle** and the tales of Erathor, in order |
 | 🍺 [`tavern/`](tavern/) | Open quests and unresolved rumours — *your* way in |
 | 🎲 [`tools/`](tools/) | A tavern-rumour & quest generator for bards and game masters |
+| 🗂️ [`data/`](data/README.md) | The machine-readable codex — towns, economy, people, spells, quests & rumours as JSON, *generated* from the scrolls and the Ledger (never hand-edited) |
 
 **New here? Take this path:**
 

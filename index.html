@@ -222,6 +222,27 @@
   .crest-svg{display:block;width:100%;height:100%}
   .card.reveal.inview:hover,.stat.reveal.inview:hover{transform:translateY(-4px)}
   .quest.reveal.inview:hover{transform:rotate(0deg) translateY(-3px)}
+  .sitesearch{position:relative;margin-left:6px}
+  .sitesearch input{background:#12161f;border:1px solid var(--line);border-radius:20px;color:var(--parchment);
+    font-family:var(--serif);font-size:.95rem;padding:6px 14px;width:190px}
+  .sitesearch input::placeholder{color:#8a7f5c}
+  @media(max-width:820px){.sitesearch input{width:150px}}
+  .search-results{position:absolute;right:0;top:calc(100% + 8px);width:min(380px,86vw);z-index:30;
+    background:linear-gradient(180deg,#f3e8c8,var(--parchment2));color:var(--ink);border:1px solid #8a7433;
+    border-radius:6px;box-shadow:0 18px 44px rgba(0,0,0,.6);padding:10px 14px;max-height:60vh;overflow:auto}
+  .search-results[hidden]{display:none}
+  .search-results a{display:block;padding:7px 6px;border-bottom:1px solid #c9b981;color:var(--ink);text-decoration:none}
+  .search-results a:hover{background:rgba(201,162,39,.18)}
+  .search-results .sk{font-family:var(--display);font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--blood)}
+  .search-results .st{font-weight:700}
+  .search-results .sd{display:block;font-size:.88rem;color:#5b4a1e}
+  .search-empty{font-style:italic;color:#5b4a1e;padding:6px 2px}
+  .market-controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0}
+  .market-controls label{font-family:var(--display);font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:#6b5516}
+  .market-controls select{background:#fff8e6;border:1px solid #8a7433;border-radius:4px;font-family:var(--serif);
+    font-size:1rem;padding:6px 10px;color:var(--ink)}
+  .rollout{border:1px dashed #8a7433;border-radius:6px;padding:14px 18px;margin-top:12px;background:rgba(201,162,39,.08);font-size:1.02rem}
+  .rollout .rstatus{font-family:var(--display);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--blood)}
 </style>
 </head>
 <body>
@@ -238,6 +259,10 @@
     <li><a href="#farshore">Far Shore</a></li>
     <li><a href="#quests">Quest Board</a></li>
   </ul>
+  <form class="sitesearch" id="kingdomSearchForm" role="search">
+    <input id="kingdomSearch" type="search" placeholder="Search the kingdom…" aria-label="Search the kingdom" autocomplete="off">
+    <div id="searchResults" class="search-results" hidden></div>
+  </form>
 </div></nav>
 
 <header class="hero" id="top">
@@ -415,6 +440,22 @@
       <a href="tools/crown_ledger.py"><code>python3 tools/crown_ledger.py budget</code></a> ·
       <a href="crown/treasury-and-finance.md">the Treasury scroll</a> ·
       <a href="stories/tale-005-the-ledger-of-lamps.md">Tale V — The Ledger of Lamps</a></p>
+    </div>
+
+    <div class="codex" style="margin-top:20px">
+      <h3>Market Prices — Ask the Ledger</h3>
+      <p><em>Live from the machine-readable codex (<code>data/</code>) — the same tables the
+      <code>crown_ledger.py</code> tool computes. Pick a town and a season; winter is dear in the
+      Marches, cheap fish in Gullhaven, and fen oil is never cheaper than at Duskmere.</em></p>
+      <div class="market-controls">
+        <label for="priceTown">Town</label>
+        <select id="priceTown" aria-label="Town"></select>
+        <label for="priceSeason">Season</label>
+        <select id="priceSeason" aria-label="Season">
+          <option>Spring</option><option>Summer</option><option>Autumn</option><option selected>Winter</option>
+        </select>
+      </div>
+      <div id="priceOut" aria-live="polite"><p class="search-empty">Counting the market… (open the Atlas online so the codex data can be fetched.)</p></div>
     </div>
   </section>
 
@@ -609,6 +650,7 @@
           <article class="card"><div class="kind">Intelligence of the Dimming</div><h3>🔎 What They Know of Us</h3>
             <p>The moth-ledgers' figures, bought for a season's wages; every dark street of Aurenhold, counted on foot; one question, over and over — <em>how long does a lamp take to die?</em></p></article>
         </div>
+        <p style="margin-top:16px"><b>New in the third winter:</b> Captain Sef has delivered the freight consultant's cipher, decoded in part — Stormhaven, Kerrin of the Quays, the Nightscale, and a far lamp that leans south. The Order's compiled intelligence is set down in <a href="lore/the-far-shore-dossier.md">the Far-Shore Dossier</a> and told in <a href="stories/tale-006-the-cipher-of-the-grey-gull.md">Tale VI</a>. Their count of our dark streets predates the road up; we mean to keep it that way.</p>
         <p style="margin-top:16px">Two ledgers, two shores, the same evening. Follow the far-shore thread:
         <a href="stories/tale-003-the-grey-gull.md">Tale III — The Grey Gull</a> ·
         <a href="tavern/rumors.md">rumours 10, 12 &amp; 16</a> ·
@@ -625,6 +667,14 @@
     <h2>The Quest Board</h2>
     <p class="intro">Open notices for bards. Take one, earn your place in the
     <a href="hall-of-bards.md">Hall of Bards</a>.</p>
+    <div class="quest" style="max-width:760px">
+      <span class="no">🎲 The Tavern Roller</span>
+      <h3>Roll a rumour for the board</h3>
+      <p>Drawn live from <a href="tavern/rumors.md"><code>tavern/rumors.md</code></a> by way of the
+      codex data — the browser cousin of <a href="tools/tavern_rumor.py"><code>tools/tavern_rumor.py</code></a>.</p>
+      <p><button class="btn" id="rollRumour" type="button">Roll a rumour</button></p>
+      <div class="rollout" id="rumourOut" aria-live="polite">No rumour rolled yet. The board is quiet — too quiet.</div>
+    </div>
     <div class="quests">
       <article class="quest"><span class="no">No. 1</span><h3>What does the second hand write next?</h3>
         <p>Continue Tale I — the book in two hands, the Flame burning higher.</p><p class="reward">Reward: a chapter in the Chronicle.</p></article>
@@ -793,6 +843,118 @@
   document.querySelectorAll('.ledger-season').forEach(btn =>
     btn.addEventListener('click', () => renderLedger(btn.dataset.season)));
   renderLedger('Winter');
+
+  /* ---------- the machine-readable codex (data/*.json, generated) ---------- */
+  let CODEX = null, SEARCH_INDEX = [];
+  async function loadCodex(){
+    if (typeof fetch !== 'function') return null;
+    try {
+      const files = ['towns','economy','military','people','spells','creatures','factions','quests','rumours'];
+      const datas = await Promise.all(files.map(f =>
+        fetch('data/' + f + '.json').then(r => { if (!r.ok) throw new Error(f); return r.json(); })));
+      const byKey = {}; files.forEach((f,i) => byKey[f] = datas[i]);
+      const idx = [];
+      const add = (kind,title,detail,href) => idx.push({kind,title,detail,href});
+      byKey.towns.towns.forEach(tw => add('Town', tw.name,
+        'Exports: ' + tw.exports.join(', ') + ' · ' + tw.garrison, '#map'));
+      byKey.people.people.forEach(pn => add('Person', pn.name, pn.who + ' — wants: ' + pn.wants,
+        'people/notable-figures.md'));
+      Object.entries(byKey.spells.schools).forEach(([school, list]) => list.forEach(s =>
+        add('Spell', s.spell, school + ' · Level ' + s.level + ' · ' + s.effect + ' · Price: ' + s.price,
+          'magic/spells-and-artifacts.md')));
+      byKey.spells.artifacts.forEach(a => add('Artifact', a.name, a.does + ' — wants: ' + a.wants,
+        'magic/spells-and-artifacts.md'));
+      byKey.creatures.creatures.forEach(c => add('Creature', c.creature,
+        c.habitat + ' · Threat ' + c.threat + ' · ' + c.notes, 'bestiary/creatures.md'));
+      byKey.factions.factions.forEach(f => add('Faction', f.faction,
+        f.stands_for + ' — at odds with ' + f.against, 'people/factions-and-guilds.md'));
+      byKey.quests.quests.forEach(q => add('Quest No. ' + q.number, q.title, q.text,
+        'tavern/quest-board.md'));
+      byKey.rumours.rumours.forEach(r => add('Rumour · ' + r.status, r.title, r.text,
+        'tavern/rumors.md'));
+      byKey.economy.goods.forEach(g => add('Market good', g.name,
+        'Base price ' + ledgerFmt(g.base_lanterns) + ' per ' + g.unit + ' (before town & season)',
+        'crown/economy-and-trade.md'));
+      byKey.military.units.forEach(u => add('Unit', u.unit + ' — ' + u.station,
+        u.strength + ' soldiers · ' + u.commander, 'crown/military-of-erathor.md'));
+      return {byKey, idx};
+    } catch (e) { return null; }
+  }
+  function esc(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+  const searchInput = document.getElementById('kingdomSearch');
+  const searchForm = document.getElementById('kingdomSearchForm');
+  const searchResults = document.getElementById('searchResults');
+  function renderSearch(q){
+    if (!searchResults) return;
+    q = q.trim().toLowerCase();
+    if (!q){ searchResults.hidden = true; return; }
+    if (!CODEX){ searchResults.hidden = false;
+      searchResults.innerHTML = '<div class="search-empty">The codex data could not be fetched — open the Atlas online (GitHub Pages) to search the whole kingdom.</div>'; return; }
+    const hits = SEARCH_INDEX.filter(h =>
+      (h.title + ' ' + h.kind + ' ' + h.detail).toLowerCase().includes(q)).slice(0, 8);
+    searchResults.hidden = false;
+    searchResults.innerHTML = hits.length
+      ? hits.map(h => '<a href="' + esc(h.href) + '"><span class="sk">' + esc(h.kind) +
+          '</span><span class="st">' + esc(h.title) + '</span><span class="sd">' + esc(h.detail) + '</span></a>').join('')
+      : '<div class="search-empty">Nothing in the kingdom answers to “' + esc(q) + '”. Try a town, a name, or a rumour.</div>';
+  }
+  let searchTimer = null;
+  if (searchInput) searchInput.addEventListener('input', () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => renderSearch(searchInput.value), 160);
+  });
+  if (searchForm) searchForm.addEventListener('submit', e => e.preventDefault());
+  document.addEventListener('click', e => {
+    if (searchResults && !e.target.closest('.sitesearch')) searchResults.hidden = true;
+  });
+
+  function renderPrices(){
+    const townSel = document.getElementById('priceTown'), seasonSel = document.getElementById('priceSeason');
+    const out = document.getElementById('priceOut');
+    if (!townSel || !out) return;
+    if (!CODEX){ out.innerHTML = '<p class="search-empty">The market tables live in <code>data/</code> — open the Atlas online so they can be fetched, or run <code>python3 tools/crown_ledger.py prices &lt;town&gt;</code>.</p>'; return; }
+    const town = CODEX.byKey.towns.towns.find(tw => tw.id === townSel.value) || CODEX.byKey.towns.towns[0];
+    const season = seasonSel.value;
+    const smod = CODEX.byKey.economy.season_price_modifiers[season] || {};
+    const rows = CODEX.byKey.economy.goods.map(g => {
+      const mod = (town.price_modifiers[g.name] ?? 1) * (smod[g.name] ?? 1);
+      return '<tr><td>' + esc(g.name) + '</td><td>' + ledgerFmt(g.base_lanterns * mod) +
+        ' per ' + esc(g.unit) + (mod !== 1 ? ' <em>(×' + mod.toFixed(2) + ')</em>' : '') + '</td></tr>';
+    }).join('');
+    out.innerHTML = '<table><tr><th>At ' + esc(town.name) + ' — ' + esc(season) + '</th><th>Price</th></tr>' + rows + '</table>' +
+      '<p style="font-size:.92rem">Exports: ' + esc(town.exports.join(', ')) + '. Imports: ' + esc(town.imports.join(', ')) +
+      '. Garrison: ' + esc(town.garrison) + '.</p>';
+  }
+
+  function initCodexUI(){
+    loadCodex().then(loaded => {
+      CODEX = loaded;
+      if (CODEX) SEARCH_INDEX = CODEX.idx;
+      const townSel = document.getElementById('priceTown');
+      if (townSel && CODEX){
+        townSel.innerHTML = CODEX.byKey.towns.towns.map(tw =>
+          '<option value="' + esc(tw.id) + '"' + (tw.id === 'emberwatch' ? ' selected' : '') + '>' + esc(tw.name) + '</option>').join('');
+      }
+      ['priceTown','priceSeason'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('change', renderPrices);
+      });
+      renderPrices();
+    });
+  }
+  initCodexUI();
+
+  const rollBtn = document.getElementById('rollRumour');
+  if (rollBtn) rollBtn.addEventListener('click', () => {
+    const out = document.getElementById('rumourOut');
+    if (!CODEX || !CODEX.byKey.rumours.rumours.length){
+      out.innerHTML = 'The data codex is not loaded here — roll the python way instead: <code>python3 tools/tavern_rumor.py</code>.'; return;
+    }
+    const list = CODEX.byKey.rumours.rumours;
+    const r = list[Math.floor(Math.random() * list.length)];
+    out.innerHTML = '<span class="rstatus">Rumour No. ' + r.number + ' · ' + esc(r.status) + '</span><br><b>' +
+      esc(r.title) + '</b> ' + esc(r.text) + (r.heard ? '<br><em>' + esc(r.heard) + '.</em>' : '');
+  });
 
   /* reveal-on-scroll (respects prefers-reduced-motion via CSS) */
   const revealEls = document.querySelectorAll('section .card, section .quest, .plate, .stat, .timeline .ev');
