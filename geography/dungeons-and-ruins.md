@@ -16,6 +16,26 @@ with someone who likes you.” — miners' proverb, Emberwatch*
 - **Dragonspire Barrow** — entered, so far, by the King and by no one
   who has returned to file a report. The Crown's official position is
   that he is *exploring*. See [`../people/royal-house.md`](../people/royal-house.md).
+
+  **The road up.** The Barrow is approached by the mountain road, which
+  the Order counts as **sixty-one lamps**: lamp one at the snow-line
+  cairn above Highspire, lamp sixty-one on the stair at the Barrow's
+  mouth. The road was closed after the expedition of 409 FY and found
+  open — and kept, and lit — in the third winter of the Dimming. Its
+  lamps burn without oil, on the King's name, one speaking to a wick
+  (see [`../lore/magic.md`](../lore/magic.md)). A shuttle of lighters
+  now works the lower lamps; the upper ones are not to be visited
+  alone.
+
+  **The mouth.** A threshold of black stone, dry in falling snow, with
+  the sixty-first lamp beside it and the expedition's cairn on the
+  left. Past the mouth there is **no chamber and no dragon's hoard that
+  any report describes** — only a stair, going down and west, and a
+  dark that the lamps agree not to enter. The book of the temple has
+  written a **sixty-second lamp** at the head of that stair, and asked
+  someone to light it. No one has built it yet. *Unresolved.*
+
+  Danger ☠☠☠☠, rising.
 - **Sunken Temple** — reachable only by Fenling boat, at slack water,
   with a Mora priest who is willing to lie to the marsh. Widow Fen
   knows a priest. See [`towns.md`](towns.md).

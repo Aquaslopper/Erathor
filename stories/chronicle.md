@@ -13,6 +13,7 @@
 | 325 FY | A second Emberhost rising, ended at the Emberdeep — the garrison's wall gains its second wall |
 | 409 FY | **King Therion II** enters the Dragonspire Barrow and does not return |
 | 412 FY | Word comes up the Tidewater Coast of a far shore beyond the western sea; the Lantern Order sends the *Grey Gull* west from Gullhaven with a lantern of the Lantern Quarter, to ask whether any flame there will not die |
+| 412 FY, third winter | **The road up** — the temple book walks the sixty-one lamps of the Dragonspire road *upward*, an hour ahead of the lighters. The road is found kept by a hand unseen for three years, paid for with the King's name; and the King's name is found to be what the lamps burn |
 | 409–412 FY | **The Dimming** — Aurenhold's lanterns begin to die, street by street |
 
 ## The tales, in the order they happen
@@ -22,6 +23,7 @@
 | [Tale I](tale-001-the-last-lantern.md) | The Last Lantern of Aurenhold | 412 FY, winter | Aurenhold |
 | [Tale II](tale-002-the-second-hand.md) | What the Second Hand Writes Next | 412 FY, winter | Aurenhold |
 | [Tale III](tale-003-the-grey-gull.md) | The Grey Gull | 412 FY, winter | Gullhaven & the western sea |
+| [Tale IV](tale-004-the-first-lantern-up.md) | The First Lantern Up | 412 FY, winter | Aurenhold, Highspire & the mountain road |
 
 *Add your tale's line here when you add your tale. One row, honestly
 dated, so the next bard's story can hang on it.*

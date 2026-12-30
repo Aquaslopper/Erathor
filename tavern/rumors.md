@@ -42,12 +42,11 @@
    not exist yet. This year's students are advised not to count
    floors from inside. — Heard at the Falling Star, Highspire.
 
-9. **The book writes the road.** *Unresolved.*
-   The Quarter's lantern-book, kept in two hands at the Temple of
-   Aurel, has begun writing entries for lanterns no lighter in
-   Aurenhold has ever lit — down a mountain, in order. The last
-   entry is a name. — Heard at the Lantern's Rest, from a lighter
-   who asked not to be named.
+9. **The book writes the road.** *Confirmed — see [Tale II](../stories/tale-002-the-second-hand.md)
+   and [Tale IV](../stories/tale-004-the-first-lantern-up.md).* The
+   Quarter's lantern-book, kept in two hands at the Temple of Aurel,
+   wrote the Dragonspire road lamp by lamp, and then began to walk it
+   upward, an hour ahead of the lighters.
 
 10. **The far shore.** *Unresolved.*
    A rumour comes up the Tidewater Coast of a shore beyond the
@@ -58,6 +57,55 @@
    and the harbour lamps at Gullhaven lit themselves the night she was
    a week late. — Heard at the Gull & Anchor, from Captain Sef, who
    charges extra for mysteries.
+
+12. **The man who counted the lamps.** *Unresolved.*
+    A stranger spent the turn of the month at the Gull & Anchor,
+    papered as a *freight consultant*, with an accent flat as a table.
+    He bought a harbour clerk's copy of the moth-ledgers for more than
+    a season's wages, asked one question over and over — *how long does
+    a lamp take to die?* — walked every dark street of Aurenhold and
+    counted them, wrote the count in cipher, and went out on the winter
+    tide. — Heard at the Lantern's Rest, from Old Bram, who admits to
+    nothing.
+
+13. **The road keeps itself.** *Unresolved.*
+    Oil has been taken out of Road-keeper Perrin Ash's storm-store
+    below Highspire each summer for three years — a keg at a time,
+    never more — with old Ironkin coin left under the stone in payment.
+    Perrin has never reported it. He says he was glad somebody was
+    going up. — Heard at the Keystone, Stonebridge.
+
+14. **The name is the oil.** *Unresolved — and the Order will not say
+    it aloud.* The lamps on the mountain road burn with dry reservoirs
+    and black wicks; the keeper's own book says a lamp takes one
+    speaking of the King's name, that she has spoken it eleven hundred
+    times, and that it is thinner every time. Clerics of Aurel have
+    begun to ask what happens when a name is spent. — Heard in the
+    Temple of Aurel, from a keeper who asked not to be named.
+
+15. **The sixty-second lamp.** *Unresolved.*
+    The temple book has written a lamp that does not exist: the
+    sixty-second, past the mouth of the Barrow, at the head of a stair
+    that goes down and west. Beneath it, in the second hand, one line:
+    *light it.* No one has built that lamp. Someone has been asked to.
+    — Heard at the Lantern's Rest; the Order denies it and has doubled
+    the temple watch.
+
+16. **A lamp in a counting-house.** *Unresolved.*
+    The far-shore entries copied out of the mountain book describe a
+    lamp that burns with no oil, set beside a grey lamp that gives no
+    heat, in a counting-house at a quay they call the Hollow — with a
+    black scale nailed above the beam, and a room of men who will not
+    say what the lamp wants, and a keeper from the west standing in the
+    door with his hat in his hands. — Heard at the Gull & Anchor, from
+    Captain Sef, who has begun leaving a lamp in his window.
+
+17. **A door that pays.** *Unresolved.*
+    A lighter's apprentice reports that the door in Gullhaven harbour
+    has begun making sounds at slack water — and that somebody has
+    already offered to pay for it, quietly, in Ashen Marches coin. No
+    one will say whether the coin came up the coast or down it.
+    — Rolled at the Lantern's Rest, seed 412, and pinned by the Keeper.
 
 *Add a rumour: number it, source it, mark it Unresolved. Future
 bards are responsible for arguing with you.*

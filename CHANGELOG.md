@@ -25,6 +25,30 @@ world itself, dated by the year of its acceptance.*
   Aurenhold**, and the Far Lantern are entered into the Canon Sheet, the
   Atlas, the rolls of notable figures, and the artifacts; a new rumour is
   pinned at the Gull & Anchor, and the Atlas & Codex gains the far shore.
+- **Stories** — Tale IV, *The First Lantern Up*, is told: the temple book
+  walks the sixty-one lamps of the mountain road upward, an hour ahead of
+  the lighters; the road is found kept by **Brenna Marlow**, paid for with
+  the King's name; the expedition book is recovered from the cairn at the
+  Barrow's mouth, and the Barrow's mouth is found to open on a stair going
+  down and west. See
+  [`stories/tale-004-the-first-lantern-up.md`](stories/tale-004-the-first-lantern-up.md).
+- **Lore** — *The name in the wick* is set down in
+  [`lore/magic.md`](lore/magic.md): a lamp may burn on a spoken name of the
+  blood royal, and a name is spent, not borrowed.
+- **Geography** — the mountain road is counted as sixty-one lamps, and the
+  entrance of the Dragonspire Barrow is mapped at last
+  ([`geography/dungeons-and-ruins.md`](geography/dungeons-and-ruins.md)).
+- **People** — **Perrin Ash**, **Sister Ivett**, and **Cleric Oren
+  Tallow** take their rows in the rolls; **Brenna Marlow** is named keeper
+  of the road.
+- **The watch on the far shore** — a stranger was paid for the
+  moth-ledgers' figures and counted every dark street of Aurenhold before
+  sailing on the winter tide. Three new rumours are pinned to the board,
+  and one old one — *the book writes the road* — is at last marked
+  **Confirmed**.
+- **Tidying** — the Canon Sheet's dates are reconciled with the Chronicle
+  (the Ashen War of 87 FY and the second Emberhost rising of 325 FY had
+  been written as one).
 - **The Atlas is raised to the web.** The Interactive Atlas & Codex is
   served from this repo by GitHub Pages at
   [aquaslopper.github.io/Erathor](https://aquaslopper.github.io/Erathor/),
