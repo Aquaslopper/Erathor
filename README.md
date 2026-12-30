@@ -34,8 +34,9 @@ lantern that has gone out.
 
 1. Read [`stories/tale-001-the-last-lantern.md`](stories/tale-001-the-last-lantern.md) — 10 minutes, the heart of the present mystery.
 2. Read [`stories/tale-002-the-second-hand.md`](stories/tale-002-the-second-hand.md) — what the second hand writes next.
-3. Open the [Atlas (`index.html`)](index.html) and click the towns on the map.
-4. Glance at the [Quest Board](tavern/quest-board.md) and pick a hook of your own.
+3. Read [`stories/tale-003-the-grey-gull.md`](stories/tale-003-the-grey-gull.md) — the lantern-keeper who sailed west.
+4. Open the [Atlas (`index.html`)](index.html) and click the towns on the map.
+5. Glance at the [Quest Board](tavern/quest-board.md) and pick a hook of your own.
 
 ---
 
@@ -51,6 +52,10 @@ Marches says the throne stands empty. Sorcerers say the ley-lines
 are sick. Clerics say the Flame is abandoning the city.
 
 No one agrees on the cure. That disagreement is the story.
+
+And beyond the western sea, a rumour of another kingdom — and a
+lantern-keeper sailing west to ask whether any flame there will not
+die. *See [Tale III](stories/tale-003-the-grey-gull.md).*
 
 ---
 
@@ -100,6 +105,8 @@ Ideas waiting for a bard, a game-master, or a builder:
   dungeon rooms, dragon hoards, cursed artifacts
 - **An anthology** — many voices, one kingdom: every contributor a
   traveller with a tale to tell by lantern-light
+- **The far shore** — the kingdom of Alderich across the western sea,
+  and the road between; the *Grey Gull* is overdue
 
 The throne is empty. The map is unfinished. The lanterns are going out.
 

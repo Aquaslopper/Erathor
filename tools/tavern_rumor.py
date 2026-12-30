@@ -18,6 +18,7 @@ PLACES = [
     "the Hollow Tower at Highspire", "the Emberdeep mines",
     "Thornrest's outer path", "the Barrow of the Lantern Knights",
     "a waystation on the Lantern Road", "the Sunken Temple's stair",
+    "the west breakwater at Gullhaven",
 ]
 
 PEOPLE = [
@@ -29,6 +30,7 @@ PEOPLE = [
     "a Warden who has stopped filing reports",
     "a smuggler who insists the word is 'freight consultant'",
     "Mother Sella's moth-ledger keeper",
+    "an overdue lantern-keeper of the River Steps",
 ]
 
 TROUBLES = [
@@ -42,6 +44,7 @@ TROUBLES = [
     "a door-handle that grows heavier the further it is carried from the sea",
     "lantern-moths vanishing from exactly one street, in order",
     "a top floor of the Hollow Tower that exists this year and didn't last",
+    "a cog out of the west that is overdue, and a harbour lamp that burned without oil",
 ]
 
 TWISTS = [
@@ -53,6 +56,7 @@ TWISTS = [
     "and the Order has sealed the street. The seals are part of the puzzle.",
     "and a child saw it first, which is how these things always start.",
     "and the rumour is spreading downhill faster than any cart.",
+    "and the far shore, if it is a shore, has heard of us.",
 ]
 
 GOODS = [
@@ -62,6 +66,7 @@ GOODS = [
     "a guardian golem's patrol route, timed to the minute",
     "a child's lantern that has not gone out since spring",
     "a temple book written in two hands",
+    "a lantern of the Lantern Quarter whose oil is long spent and whose wick still burns",
 ]
 
 

@@ -50,6 +50,16 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
     [`../tools/tavern_rumor.py`](../tools/tavern_rumor.py), take the
     rumour it gives you, and pin the better version to the board.
 
+## 🌊 The far shore *(word from across the western sea)*
+
+13. **The Grey Gull's answer** — Avran of Aurenhold sailed west from
+    Gullhaven with a lantern of the Lantern Quarter and has not
+    returned. Write the crossing, the far shore, or the grey lamp that
+    burns without heat. *A story.*
+14. **What the far shore says of us** — Rumours over there speak of
+    Erathor's dying lanterns, a king in a barrow, a boy who lights lamps
+    by touch. Resolve one from this side of the water. *A rumour.*
+
 ## ✅ Completed
 
 ~~1. **What does the second hand write next?** — *Done: [Tale II](../stories/tale-002-the-second-hand.md), What the Second Hand Writes Next.*~~

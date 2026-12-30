@@ -16,7 +16,8 @@ honest work is briefly considered.
   store (“if it fits in a pack, I've sold it twice”)
 - **Temple/Guild:** Shrine of Mora; Guildhall of **Tide (Lv. 2)** and **Gale (Lv. 1)**
 - **Notable:** **Captain Sef**, ferryman, who charges extra for
-  mysteries and carries them for free
+  mysteries and carries them for free — he carried the *Grey Gull*'s
+  master out past the breakwater, and waits for him
 
 ## 🌉 Stonebridge — *where the road crosses the river*
 
