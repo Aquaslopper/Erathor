@@ -129,5 +129,16 @@
     — Heard at the Temple of Aurel, from a keeper who asked not
     to be named.
 
+21. **The ink-hand came up the Lantern Road.** *Unresolved.*
+   In the last week of winter a lean man with a black scale sewn to
+   his sleeve walked up from Gullhaven to the Temple of Aurel,
+   carrying a clay tally-stick notched for every grey flame on the
+   far shore, week by week, gathering south. They say the lamp in
+   the far counting-house went white and leaned briefly *west* —
+   toward us — and that the temple book answered its first question
+   before anyone asked it: *it burns on a name; the name is not
+   yours.* — Heard at the Temple of Aurel, from a keeper who asked
+   not to be named. See [Far-Shore Tale I — The Ink-Hand](../stories/tale-fs-001-the-ink-hand.md).
+
 *Add a rumour: number it, source it, mark it Unresolved. Future
 bards are responsible for arguing with you.*

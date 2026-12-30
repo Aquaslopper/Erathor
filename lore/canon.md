@@ -35,6 +35,7 @@ year is **412 FY**.
 | 409 FY | King Therion II rides to the Dragonspire Barrow and does not return |
 | 409–412 FY | **The Dimming** — Aurenhold's lanterns begin to die |
 | 412 FY, third winter | **The road up** — the temple book walks the sixty-one lamps of the mountain road upward; the road is found kept, and the lamps burn on the King's name |
+| 412 FY, late winter | **The ink-hand's packet** — the Nightscale ink-hand brings Maren's lamp tally and the far shore's current count of Erathor to the Temple of Aurel; the far lantern goes white and leans briefly west, and the first question is answered before it is asked. See Far-Shore [ I ] |
 
 ## Places (tier one — do not rename)
 
@@ -83,13 +84,26 @@ mouth).
   ours shows it.)*
 - **The far lantern** — the lamp Avran carried. Where it rests, and
   whether the keeper standing in that doorway is Avran himself, is
-  *Unresolved*.
+  *Unresolved* — but in late winter it went white once in the
+  counting-house and leaned briefly **west**, toward Erathor, and the
+  temple book answered its first question before it was asked:
+  *it burns on a name; the name is not yours.* See Far-Shore [ I ].
+- **The ink-hand** — the Nightscale's cipher-hand, unnamed (the Hand
+  keeps its silences in names). He walked the Lantern Road in late
+  winter with Maren's tally-stick and the far shore's count of
+  Erathor, and carried the Order's honest figures back west.
+- **Maren of the Lamp Shore** — a lampwright of the far shore, at
+  Mirrormere, who counts every flame that burns grey, heatless, or
+  against its current, weekly, in clay notches. Her tally gathers
+  **south**, week by week, in order.
 - **The Far-Shore Dossier** — the Order's compiled intelligence on
   Alderich (Stormhaven, the Hollow Quay counting-house, Kerrin of
   the Quays, the Nightscale, the Grey Lamp of Tobin, Mirrormere),
   from the decoded freight-consultant cipher. See
-  [`the-far-shore-dossier.md`](the-far-shore-dossier.md); their count
-  of our dark streets is stale, and the Order means to keep it so.
+  [`the-far-shore-dossier.md`](the-far-shore-dossier.md). Their count
+  of our dark streets, stale at the cipher's writing, was brought
+  current by the ink-hand in late winter; the Order's count is honest
+  again, and the true moth-ledgers do not leave the temple room.
 
 ## Schools of magic
 

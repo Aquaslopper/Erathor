@@ -67,6 +67,14 @@ world itself, dated by the year of its acceptance.*
   means to keep it so. **Stories** — Tale VI, *The Cipher of the
   Grey Gull*, is told. See
   [`stories/tale-006-the-cipher-of-the-grey-gull.md`](stories/tale-006-the-cipher-of-the-grey-gull.md).
+- **The Far-Shore Tales open** — a second numbering, kept apart from
+  the Tales of the Dimming, for the crossing and the other kingdom.
+  **[ I ] — The Ink-Hand** is told: the Nightscale ink-hand walks the
+  Lantern Road with Maren's lamp tally and the far shore's updated
+  count of Erathor; the Order's count is honest again, and the temple
+  book answers the first question before it is asked — *it burns on a
+  name; the name is not yours.* See
+  [`stories/tale-fs-001-the-ink-hand.md`](stories/tale-fs-001-the-ink-hand.md).
 - **The Atlas is repainted as a kingdom** — the Interactive Atlas &
   Codex is rebuilt: a generated plate of Aurenhold under the First
   Flame for the hero, a crest of sun and lantern, a state-of-the-

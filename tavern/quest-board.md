@@ -113,6 +113,13 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
     patient, and waiting. *A story, with a cipher.* See
     [Tale VI](../stories/tale-006-the-cipher-of-the-grey-gull.md).
 
+27. **Whose name?** — the ink-hand carried the temple book's answer
+    west: the far lantern *burns on a name; the name is not yours.*
+    Under it, in Wren's own hand, the book asked the next question
+    before she read it. Find the name, or find what the Hand does
+    with a debt now owed the other way. *A story.* See
+    [Far-Shore Tale I — The Ink-Hand](../stories/tale-fs-001-the-ink-hand.md).
+
 ## ✅ Completed
 
 ~~1. **What does the second hand write next?** — *Done: [Tale II](../stories/tale-002-the-second-hand.md), What the Second Hand Writes Next.*~~

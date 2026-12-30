@@ -72,13 +72,65 @@ kingdom did about it in the third winter's end. The Order's
 conclusion, minuted in Sister Ivett's hand: *"We are being counted.
 Let the count be wrong. Let it stay wrong."*
 
+## Addendum, late winter — the count is current again
+
+*What the section above recorded was the cipher's picture, written
+before the road up. In the last week of winter the ink-hand — the
+Nightscale cipher-hand who walked our Lantern Road in the winter —
+came to the Temple of Aurel in person, with a black scale sewn to
+his sleeve and Maren's clay lamp tally in his belt. He is told in
+[Far-Shore [ I ]](../stories/tale-fs-001-the-ink-hand.md). What he
+brought, and what left with him, is entered here so the record does
+not contradict itself:*
+
+- The far shore now knows the road up: **sixty-one lamps**, a name
+  spent at every one, and the stair at the Barrow's mouth going
+  **down and west**. Their count of our dark streets is no longer
+  the stale likeness minuted above. The Hand sells only what is
+  true, and it has updated its figures.
+- They know the Council's winter work: the lantern tax **refused**,
+  the Ironkin Toll Loan signed, the Emberwatch convoy doubled, the
+  Duke's gift-pay to the garrison — and the temple book's lamp
+  entered as **owed**.
+- **Maren of the Lamp Shore**, at Mirrormere, now counts their side
+  weekly: one clay notch for every flame that burns grey, heatless,
+  or against its current. Her notches **gather south**, week by
+  week, in order — the mirror of our moths vanishing street by
+  street. A light being spent in order, toward something, on both
+  shores.
+- On the night the cipher was read in the Hollow Quay
+  counting-house, our Far Lantern **went white once and leaned
+  briefly west**. Its first question — *what does the lantern
+  want?*, the question Avran was sent west to ask — had not yet
+  been asked. The Hand meant to sell the asking, spoken twice.
+- The Order would neither buy the question nor refuse it: **it
+  answered it first**. The temple book's steadier hand:
+  *It burns on a name. The name is not yours.* The far lantern
+  leaned west toward the only shore that answered. A question
+  answered before it is asked is a question no one can sell.
+- Sister Ivett sent the ink-hand back west with the Order's honest
+  figures — the dark streets, the absences, the lamps owed —
+  because Maren asked for them and the Order means to be counted
+  honestly. **The true copy of the moth-ledgers stays in the temple
+  room.** The copy that walks went down the Lantern Road.
+
+*The ink-hand pays the Hand's price like all its servants: a silence
+kept in his name. He expects not to remember that name by the time
+he reaches the Hollow Quay, and wants the sale big enough to buy it
+back. Whether a debt the Hand did not intend — owed, now, the other
+way — can be called in, is unresolved.*
+
 ## Open questions *(threads for the next bard)*
 
 - Who is High Matron Elira of the Sanctum of Light, and why does a
   far-shore leaf carry our Regent's name among nine?
 - What does the counting-house lamp *want* — and what is Kerrin of
   the Quays keeping tally *for*?
-- Why do both shores' far lamps lean south?
+- **Whose name?** — the book's answer to the first question
+  (*it burns on a name; the name is not yours*) was written before
+  Wren read it, and under it, in her own hand: *whose name?*
+- Why do both shores' far lamps lean south — and why, on the
+  cipher's reading night, did ours lean briefly **west**?
 - Was the black-scale ship a precursor of the *Grey Gull*, or an
   independent crossing — and whose was it?
 - When the Grey Lamp of Tobin and our Far Lantern stand side by
@@ -86,5 +138,7 @@ Let the count be wrong. Let it stay wrong."*
 
 *See also: [`the-making.md`](the-making.md) · [`canon.md`](canon.md)
 (far shore) · [`../stories/tale-006-the-cipher-of-the-grey-gull.md`](../stories/tale-006-the-cipher-of-the-grey-gull.md)
+· [`../stories/tale-fs-001-the-ink-hand.md`](../stories/tale-fs-001-the-ink-hand.md)
+(far-shore, late-winter addendum above)
 · [`../crown/politics-law-and-succession.md`](../crown/politics-law-and-succession.md)
 (far shore, politically)*
