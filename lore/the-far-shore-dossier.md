@@ -156,6 +156,113 @@ addendum above:*
   interest*. What payment in lamps is worth, and whether the Hand
   pays at all, is unresolved.
 
+## Third addendum, Thawmoon 413 across the sea — the open letter, answered in figures
+
+*Received aboard the masterless* Grey Gull *at Gullhaven in the
+third week of the thaw — an unciphered letter from the Hall of
+the Sun, a boatman's sealed tally, and three lines in Avran's
+own hand. Told in [Far-Shore [ III ]](../stories/tale-fs-003-the-open-letter.md).
+Alderich answered. What follows separates, as the letter itself
+separates, what arrived on our shore from what the far shore
+reports of its own:*
+
+- **The first question has been asked aloud.** In Thawmoon 413
+  King **Aldric IV** came to the Hollow Quay in a plain circlet
+  and put it to the Far Lantern in Alderic, Avran rendering it
+  in the sea-flat tongue so no idiom could be mistaken for an
+  answer: *What do you want?* The flame leaned south, then
+  west toward the Grey Weed Meridian, then went white once
+  for the dead though none was named. The boy with the black
+  scale — present inside the circle as the Hand's price —
+  answered *"A name"* into a cipher Kerrin may not read. The
+  words the guild copied out (*a name is spent, not borrowed;
+  entered to the guild's account*) are entered in Alderich
+  only as attributed foreign speech. The far Crown ruled: no
+  royal name given or spent, the Far Lantern in **joint
+  custody** at the Hollow Quay, and **no second question** —
+  the Hand bought the first. Avran's three lines, received:
+  *the east has asked; the flame has answered with a name;
+  the account is open.* No letter home. The *Grey Gull*
+  herself is home in Gullhaven; her master stayed west, keeper
+  of the lamp he says does not burn on his name. Beside the
+  two flames a wedge of dark lay angled down and west,
+  belonging to neither; Maren entered it as a count, not a
+  sign.
+- **The Ward of the True Word stands in Alderich.** By
+  Justiciar **Ysolde Mark** and Keeper of the Tally **Tola
+  Renwick**: no Erathorian phrase, price, oath or spell-name
+  enters their Rune, royal roll, decree, charter, quest
+  charge or Codex as authority — western speech is filed
+  only as attributed false-god intelligence. Every west-shore
+  scroll is read aloud against their Decree of Founding and
+  the Stillmoon oath before sealing. Their three blank
+  Thornwood lines answer to **Aldur** alone, to be filled by
+  paying a bound debt, never by spending a name. And the
+  **second channel is shut**: the Nightscale buys no more
+  moth-ledger columns at the Gull & Anchor, the ink-hand's
+  left-behind question declared a conduit, not a source. The
+  bearer who brought the letter carried one rule —
+  **figures only** — and refused the Hand's escrow silver,
+  taking kind instead. Erathor's minute in answer: their
+  gods' names are entered correctly as theirs (**Solvar**,
+  **Nox**, **Aldur**, **Mira**, **Thalor**, **Hesta**,
+  **Varr**, **Lethra**, and the **Old Ones** before them),
+  ours remain ours, and neither grammar translates into the
+  other's binding record. Erathor replied in two packets:
+  a bare figures sheet for their tally, and an attributed
+  letter for their seal.
+- **The western watch, far shore reported.** The letter and
+  the bearer report — *unverified on this shore*: ash-fires
+  beyond their Last Gate turned west in Thawmoon and their
+  dead crossed the ash-field westward; twice-weighed
+  Embervein spearheads were taken from grey-crown hobgoblins
+  below their Anvil Gate; on the night of the first
+  question their Sea-Lords' Towers lit west-facing till
+  dawn; the Grey Lamp of Tobin's flame turned west for the
+  first time since Fademoon. A board at the Gull & Anchor
+  headed **"East shore — grey flames"** now carries
+  *Mirrormere* and the *Sea-Lords' Towers* with empty weekly
+  columns, and *Aurenhold — dark streets* beneath them.
+  In return, Maren's weekly tally and the Harbour Reeve's
+  coastal count are entered in one ledger on their shore,
+  as moth-count and dark-street count are entered in one
+  book on ours.
+- **The glossed copies.** Sister Ivett laid the harbour
+  clerk's bought columns against a fair transcript of the
+  true moth-ledgers (checked in the temple room, which the
+  true copy never leaves) and found the figures honest and
+  the margins not ours: in
+  walking copies only, a steadier hand has glossed entries
+  that left the temple room clean — against the road-up
+  count, *"No name left to spend, and no road below to
+  carry it,"* the very line the far shore bought as
+  intelligence. The true copy does not carry it. Whether a
+  junior counter, a clerk, or the book itself writes a
+  walking copy between Aurenhold and Gullhaven is
+  *Unresolved*; the Order's answer is procedural: the true
+  figures walk, the glosses stay in the temple, and any
+  margin that writes itself on a copy that leaves the room
+  is to be reported before it is sold.
+- **The road up, this shore verified.** The sixty-first
+  lamp's entry is now an **hour behind** the lighter for the
+  first time; the name spoken to it is thinner and burns
+  lower. The sixty-second page stands as written in the
+  winter — *light it* — with no fuel entered under it this
+  spring, no lamp built below the Barrow's mouth, and no
+  living royal name spoken to a wick. The High Assize's
+  protection of Prince Rowan was reaffirmed in the
+  Flame-and-name inquiry: custody bids from palace and
+  Marches alike were refused, and his name, touch and gift
+  remain not evidence. See [Tale VIII](../stories/tale-008-the-hour-behind.md).
+- **Three home rumours came back east in the letter's
+  company** — each now pinned on our own board as
+  *Unresolved*: Mira Quill's Vael door-handle heavier again
+  on the first west wind (weighed at the Gull & Anchor: it
+  is, by three measures); the Kharum golem said to have
+  shifted a second step off its minute and faced west; and
+  Fenling offerings of a little clay tree-and-crown pressed
+  in salt above the tideline where the grey weed comes in.
+
 ## Open questions *(threads for the next bard)*
 
 - Who is High Matron Elira of the Sanctum of Light, and why does a
@@ -173,6 +280,20 @@ addendum above:*
   Lantern, beside it, leaned west?
 - What is a lamp payable west worth, when the Hand is the debtor —
   and who in Erathor may call it in?
+- Who — counter, clerk, or book — writes the glosses in the
+  margins of walking copies between Aurenhold and Gullhaven, and
+  what does the second hand take from the next reader who finds
+  one?
+- The far lantern answered *"A name"* when its king asked what it
+  wants, and went white for a dead name no one spoke. Whose name
+  is already bound in the account both shores keep — theirs, in
+  their Rune, or ours, in our spending?
+- A leaf of their Tome of the First Circle, beneath a broken
+  seal, bears the names Vell and Elira. Was it written in a hand
+  that learned its letters on this shore?
+- What stands at the foot of the stair going down and west — the
+  road our book will not feed, their dead now face, and a shadow
+  on a counting-house wall all point to at once?
 
 *See also: [`the-making.md`](the-making.md) · [`canon.md`](canon.md)
 (far shore) · [`../stories/tale-006-the-cipher-of-the-grey-gull.md`](../stories/tale-006-the-cipher-of-the-grey-gull.md)
@@ -180,5 +301,8 @@ addendum above:*
 (far-shore, late-winter addendum above)
 · [`../stories/tale-fs-002-the-keeper-in-the-door.md`](../stories/tale-fs-002-the-keeper-in-the-door.md)
 (first-spring addendum above)
+· [`../stories/tale-fs-003-the-open-letter.md`](../stories/tale-fs-003-the-open-letter.md)
+(Thawmoon 413 addendum above) · [`../stories/tale-008-the-hour-behind.md`](../stories/tale-008-the-hour-behind.md)
+(the road up, third week of thaw)
 · [`../crown/politics-law-and-succession.md`](../crown/politics-law-and-succession.md)
 (far shore, politically)*

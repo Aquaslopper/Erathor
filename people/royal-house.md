@@ -32,6 +32,16 @@ the Crown holds.*
 - **The Lantern Oath** binds all parties: no coronation may be held
   while the First Flame burns low, because the Flame *is* the
   coronation. The Flame burns lower every month.
+- **The Prince, protected.** At the Assize's first spring sitting
+  the court placed Rowan under its protection — his gift, his touch
+  and his name are not evidence, proof or fuel in any party's
+  business — and in the Flame-and-name inquiry that followed it
+  refused custody of the boy to palace and Marches alike, both
+  having asked *for his safety*. Rowan's is a living royal name,
+  and the Order's rule stands read aloud: no living royal name is
+  spoken to a wick, whatever a counting-house across the sea has
+  been taught to call a name. See
+  [`../stories/tale-008-the-hour-behind.md`](../stories/tale-008-the-hour-behind.md).
 
 The kingdom waits, lights its streets at dusk, and pretends not to
 count the dark ones.

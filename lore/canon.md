@@ -37,6 +37,8 @@ year is **412 FY**.
 | 412 FY, third winter | **The road up** — the temple book walks the sixty-one lamps of the mountain road upward; the road is found kept, and the lamps burn on the King's name |
 | 412 FY, late winter | **The ink-hand's packet** — the Nightscale ink-hand brings Maren's lamp tally and the far shore's current count of Erathor to the Temple of Aurel; the far lantern goes white and leans briefly west, and the first question is answered before it is asked. See Far-Shore [ I ] |
 | 412 FY, first spring sitting | **The Assize sits** — Duke Cassian's vacancy petition is entered at the High Assize's spring term; the vacancy is unproven, the Regency stands pending three inquiries (return or death; sealed succession papers; Flame-and-name), and Prince Rowan is under the court's protection. See Tale VII |
+| 412 FY, third week of thaw (Thawmoon 413 across the sea) | **The hour behind** — the sixty-first lamp's entry is written an hour behind the lighter for the first time; the sixty-second page stands as written in the winter, with no fuel entered under it; the Flame-and-name inquiry reaffirms the Prince's protection and refuses custody bids from palace and Marches alike. See Tale VIII |
+| Thawmoon 413 (412 FY, third week of thaw) | **The open letter** — Alderich asks the Far Lantern its first question (*"A name"*), seals the Ward of the True Word, shuts the moth-ledger channel, and sends an unciphered letter west aboard the masterless *Grey Gull*. Read aloud at the Gull & Anchor; Erathor answers figures-only, plus an attributed letter. See Far-Shore [ III ] |
 
 ## Places (tier one — do not rename)
 
@@ -79,8 +81,11 @@ mouth).
   grey lamp is said to burn there without heat. *(Rumour; the Order
   does not confirm it.)*
 - **The Grey Gull** — the cog that carried **Avran of Aurenhold** west
-  in the third winter of the Dimming. Overdue in Erathor's ledger;
-  Maren's fair copy has her riding below the Hollow Quay.
+  in the third winter of the Dimming. Overdue in Erathor's ledger
+  through that winter; Maren's fair copy had her riding below the
+  Hollow Quay. In Thawmoon 413 she came home to Gullhaven
+  **masterless**, lantern-box empty — the ship returned, her master
+  stayed keeper of the Far Lantern in joint custody. See Far-Shore [ III ].
 - **Mirrormere** — a still lake of the far kingdom, said to show not
   faces but fates. *(Rumour.)*
 - **The Hollow Quay** — a harbour named in the far-shore entries copied
@@ -93,9 +98,15 @@ mouth).
   toward Erathor, and the temple book answered its first question
   before it was asked: *it burns on a name; the name is not yours.*
   Maren's fair copy names the keeper in the counting-house door as
-  **Avran of Aurenhold**, keeper of the lamp since Stillmoon; no word
-  in his own hand has reached Aurenhold, and by his own account it
-  does not burn on his name. See Far-Shore [ I ] and [ II ].
+  **Avran of Aurenhold**, keeper of the lamp since Stillmoon; by his
+  own account it does not burn on his name. In Thawmoon 413 the far
+  King asked it aloud — *"What do you want?"* — and the boy with the
+  black scale answered *"A name"* into the Hand's cipher; the Crown
+  entered its own law instead (a name stands bound in the Rune of
+  Aldur until paid), holds the lantern in joint custody, and asks no
+  second question. Avran's three lines reached Gullhaven with the
+  letter: *the east has asked; the flame has answered with a name;
+  the account is open.* See Far-Shore [ I ], [ II ] and [ III ].
 - **The ink-hand** — the Nightscale's cipher-hand, unnamed (the Hand
   keeps its silences in names). He walked the Lantern Road in late
   winter with Maren's tally-stick and the far shore's count of
@@ -114,6 +125,31 @@ mouth).
   Hollow Quay; she holds the keys and the silences both. In
   Frostmoon 413 she entered the Hand a debtor: *one lamp, payable
   west.*
+- **Alderich, as its letter names it** — King **Aldric IV** (plain
+  circlet); Justiciar **Ysolde Mark** of the Rune; Keeper of the
+  Tally **Tola Renwick**; Harbour Reeve of Stormhaven **Joss
+  Marrow**, who counts the coast weekly beside Maren's lake tally.
+  Their gods, spelled as their open letter spells them: **Solvar**
+  of the Light, **Nox** of the Shadow, **Aldur** of the written law,
+  **Mira**, **Thalor**, **Hesta**, **Varr**, **Lethra**, and the
+  **Old Ones** of Air, Earth, Fire, Water, Spirit, Mind and Body
+  before the gods. Their law: a name entered stands **bound until
+  the debt is paid**; their spheres pay a **Tithe** in flesh and
+  memory. Erathor does not serve these gods; Alderich does not
+  serve ours. Neither grammar enters the other's binding record.
+  See Far-Shore [ III ].
+- **The Ward of the True Word** *(Alderich law, Thawmoon 413)* —
+  no Erathorian wording as authority in their Rune, roll, decree,
+  charter, quest charge or Codex; every west-shore scroll read
+  aloud and struck if it would spend a name; the moth-ledger
+  channel at the Gull & Anchor **shut**; their cross-sea bearer
+  carries **figures only**. Erathor mirrored the discipline, not
+  the law: true figures walk, glosses stay in the temple.
+- **The walking copies** — moth-ledger copies that leave the
+  temple room have been found carrying margin glosses, in a
+  steadier hand, that the true ledgers never held (chief among
+  them: *"No name left to spend, and no road below to carry
+  it"*). Counter, clerk or book: *Unresolved.* See Far-Shore [ III ].
 - **The Far-Shore Dossier** — the Order's compiled intelligence on
   Alderich (Stormhaven, the Hollow Quay counting-house, Kerrin of
   the Quays, the Nightscale, the Grey Lamp of Tobin, Mirrormere),

@@ -164,5 +164,54 @@
    Hand's habits are catching). See [Far-Shore Tale II — The Keeper
    in the Door](../stories/tale-fs-002-the-keeper-in-the-door.md).
 
+24. **The open letter pinned at the Gull & Anchor.** *Confirmed — see
+   [Far-Shore Tale III](../stories/tale-fs-003-the-open-letter.md).*
+   They say the *Grey Gull* came home masterless on the first thaw
+   tide carrying an unciphered letter from Alderhelm, read aloud in
+   the inn yard with their gods' names spelled slow: Solvar, Nox,
+   Aldur and the rest. Alderich has shut its moth-ledger channel,
+   sealed a Ward against our wording, and now takes **figures
+   only** — and Erathor answered the same way, figures for their
+   tally and our sentences attributed as ours. The letter is pinned
+   beside a new board: *East shore — grey flames*. — Heard at the
+   Gull & Anchor, from Captain Sef, who read it over the clerk's
+   shoulder and charged nothing extra.
+
+25. **The handle grew heavier.** *Unresolved.*
+   On the first west wind of the thaw Mira Quill's stolen Vael
+   door-handle weighed heavier again — by the salt bag, by the
+   harbour stones, by the clerk's inkstand, three measures at the
+   Gull & Anchor. Talk at the quay is of fetching the Key of Vael
+   to try the shut door still lying in the harbour, and the High
+   Sorcerer's name was heard in that talk, though Veska was not in
+   port. — Heard at the Gull & Anchor, from Mira Quill, who set it
+   down harder than the inn needed.
+
+26. **The golem faced west.** *Unresolved.*
+   They say the Ruin Golem at Kharum shifted a second step off the
+   minute it has never missed in living memory, and faced west
+   while doing it. Whether it shifted, or the watch counted from a
+   different stone, the Stonebridge road argues nightly. — Heard at
+   the Keystone, Stonebridge, from a watchman who has begun
+   counting from two stones to be safe.
+
+27. **A clay tree-and-crown in salt.** *Unresolved.*
+   Fenling boats on the western shore have taken to leaving a
+   little clay tree-and-crown pressed in salt above the tideline,
+   where the grey weed comes in — an offering the marsh-priests
+   did not teach and have not stopped. — Heard at Duskmere, from
+   Brother Tomas, who says the water remembers the shape now.
+
+28. **The hour behind.** *Confirmed — see [Tale VIII](../stories/tale-008-the-hour-behind.md).*
+   The temple book wrote the sixty-first mountain lamp an hour
+   *behind* its lighter for the first time in three winters, and
+   under it, in a hand no clerk will claim: *No name left to
+   spend, and no road below to carry it.* The sixty-second page
+   stands as written — *light it* — with no fuel entered under it.
+   The Queen has heard the rule read again: no living royal name
+   to a wick, and the Prince is the court's, not the road's. —
+   Heard in the Temple of Aurel, from a keeper who asked not to be
+   named (the Hand's habits are catching, both shores).
+
 *Add a rumour: number it, source it, mark it Unresolved. Future
 bards are responsible for arguing with you.*

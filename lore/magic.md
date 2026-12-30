@@ -85,4 +85,38 @@ reading was ordered, which the temple takes as an answer.
 What a lamp burns when a name is spent has not been recorded. No
 lighter has come back to record it. — *Unresolved.*
 
+In the third week of the thaw the keeping thinned past argument:
+the sixty-first lamp's entry was written an hour *behind* its
+lighter for the first time, and the sixty-second page — written
+*lit* in the winter, *light it* beneath it — stands with no fuel
+entered under it this spring. The book has not struck the page.
+It has stopped supplying a name to be ahead with. See
+[`../stories/tale-008-the-hour-behind.md`](../stories/tale-008-the-hour-behind.md).
+
+## A name spent, a name bound — the far shore's grammar
+
+Across the western sea the same word *name* is kept under
+different law, and the open letter of Thawmoon 413 says so in so
+many words. In Alderich a name entered in the **Rune of Aldur**
+is not consumed: it **stands bound until the debt is paid** — as
+their 1,800 Crowns for three lost Wardens stand in the Rune
+unpaid, and as a name spoken over one of their Veil lamps binds
+the debt to the dead who know the door. Their nine spheres pay
+a **Tithe** in flesh and memory to named gods; their Crown holds
+by the Stillmoon oath of service under **Solvar**, not by a
+bargain with burning lights.
+
+None of that translates, in either direction. Erathor's spent
+name, Price Law and Lantern Oath are Erathor's terms, under
+Aurel, Mora, Kharr, Syl and the Unnamed Below, with the four
+Elemental Courts older than the gods; Alderich's bound name and
+Tithe are Alderich's, under Solvar, Nox and Aldur and the Old
+Ones before them. A sentence carried across the sea is
+**attributed foreign speech** in both halls — figures travel,
+doctrine does not. The one piece of Erathorian prose the far
+shore most wishes it had not imported arrived the way prices
+usually arrive here: in the margin of a walking copy, in a
+hand no clerk will claim, paid for by whoever read it next.
+*Unresolved.*
+
 *See also: [`the-making.md`](the-making.md) · [`gods-and-faith.md`](gods-and-faith.md) · [`../geography/dungeons-and-ruins.md`](../geography/dungeons-and-ruins.md) · [`../stories/tale-004-the-first-lantern-up.md`](../stories/tale-004-the-first-lantern-up.md)*

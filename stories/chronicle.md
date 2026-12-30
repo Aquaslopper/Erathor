@@ -19,6 +19,8 @@
 | 412 FY, third winter | **The Council of the Ledger** — the Regency Council sits on money for the first time: the lantern tax is refused, the Ironkin Toll Loan is signed with its audit clause, the Emberwatch grain convoy is doubled, and the temple book enters a lamp as *owed*. See [Tale V](tale-005-the-ledger-of-lamps.md) |
 | 412 FY, first spring sitting | **The Assize sits** — the High Assize of Aurel opens its spring term un-summoned; Duke Cassian's vacancy petition is entered, the vacancy is left unproven, the Regency stands under law, Prince Rowan is placed under the court's protection, and three inquiries — return or death, sealed succession papers, and Flame-and-name — are ordered before the first Assize of summer. See [Tale VII](tale-007-the-assize-of-the-unlit-lamp.md) |
 | 412 FY, late winter turning to first spring (Frostmoon 413 in Alderich) | **The sale that failed** — the ink-hand reaches the Hollow Quay with his name spent into the Hand's silence; the Nightscale cannot sell the asking of the far lantern, Erathor having answered first. Maren cuts the first **west** notch on her tally and tallies the keeper in the door — Avran of Aurenhold, keeper of the Far Lantern since Stillmoon — under it; Kerrin enters the Hand as owing one lamp, payable west. See [Far-Shore Tale II](tale-fs-002-the-keeper-in-the-door.md) |
+| 412 FY, third week of thaw (Thawmoon 413 across the sea) | **The hour behind** — the sixty-first lamp's entry is written an hour behind its lighter for the first time, the name nearly spent; the sixty-second page stands with no fuel entered under it; the Flame-and-name inquiry hears the Order's evidence and reaffirms the Prince under the court's protection, custody refused to palace and Marches alike. See [Tale VIII](tale-008-the-hour-behind.md) |
+| Thawmoon 413 (412 FY, third week of thaw) | **The open letter** — Alderich asks the Far Lantern its first question aloud (*"A name"*), seals the Ward of the True Word, shuts the moth-ledger channel, and sends an unciphered letter west aboard the *Grey Gull*, home masterless to Gullhaven. Read aloud at the Gull & Anchor and pinned beside the board *East shore — grey flames*; Erathor answers figures-only for their tally, doctrine attributed, and finds glosses writing themselves in the margins of walking copies. See [Far-Shore Tale III](tale-fs-003-the-open-letter.md) |
 | 409–412 FY | **The Dimming** — Aurenhold's lanterns begin to die, street by street |
 
 ## The tales, in the order they happen
@@ -32,6 +34,7 @@
 | [Tale V](tale-005-the-ledger-of-lamps.md) | The Ledger of Lamps | 412 FY, third winter | Palace Hill, Aurenhold |
 | [Tale VI](tale-006-the-cipher-of-the-grey-gull.md) | The Cipher of the *Grey Gull* | 412 FY, late winter | Temple of Aurel & the road from Gullhaven |
 | [Tale VII](tale-007-the-assize-of-the-unlit-lamp.md) | The Assize of the Unlit Lamp | 412 FY, first spring sitting | Temple of Aurel & the High Assize, Aurenhold |
+| [Tale VIII](tale-008-the-hour-behind.md) | The Hour Behind | 412 FY, third week of thaw | The mountain road, the Barrow's mouth & the Temple of Aurel |
 
 ## The Far-Shore Tales, in the order they happen
 
@@ -41,6 +44,7 @@
 |---|---|---|---|
 | [ I ] | The Ink-Hand | 412 FY, late winter | Temple of Aurel, Aurenhold & the Lantern Road |
 | [ II ] | The Keeper in the Door | Frostmoon 413 (412 FY, late winter turning to first spring) | Hollow Quay counting-house, Stormhaven; the Lamp Shore of Mirrormere |
+| [ III ] | The Open Letter | Thawmoon 413 (412 FY, third week of thaw) | Gullhaven (the Gull & Anchor) & the Temple of Aurel; reported from the Hollow Quay, Stormhaven |
 
 *Add your tale's line here when you add your tale. One row, honestly
 dated, so the next bard's story can hang on it.*

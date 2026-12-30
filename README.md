@@ -44,9 +44,10 @@ lantern that has gone out.
 2. Read [`stories/tale-002-the-second-hand.md`](stories/tale-002-the-second-hand.md) — what the second hand writes next.
 3. Read [`stories/tale-003-the-grey-gull.md`](stories/tale-003-the-grey-gull.md) — the lantern-keeper who sailed west.
 4. Read [`stories/tale-004-the-first-lantern-up.md`](stories/tale-004-the-first-lantern-up.md) — the road up the mountain, the lamps that burn on a name, and the stair below the last dragon.
-5. Open the [Atlas](https://aquaslopper.github.io/Erathor/) (or [`index.html`](index.html)) and click the towns on the map.
-6. Read [`crown/README.md`](crown/README.md) — how the kingdom is fed, paid, defended and argued over — and run `python3 tools/crown_ledger.py`.
-7. Glance at the [Quest Board](tavern/quest-board.md) and pick a hook of your own.
+5. Read [`stories/tale-007-the-assize-of-the-unlit-lamp.md`](stories/tale-007-the-assize-of-the-unlit-lamp.md) and [`stories/tale-fs-003-the-open-letter.md`](stories/tale-fs-003-the-open-letter.md) — the Assize sits, the sixty-first lamp falls an hour behind, and Alderich answers across the sea in an open letter.
+6. Open the [Atlas](https://aquaslopper.github.io/Erathor/) (or [`index.html`](index.html)) and click the towns on the map.
+7. Read [`crown/README.md`](crown/README.md) — how the kingdom is fed, paid, defended and argued over — and run `python3 tools/crown_ledger.py`.
+8. Glance at the [Quest Board](tavern/quest-board.md) and pick a hook of your own.
 
 ---
 
@@ -69,6 +70,17 @@ die. *See [Tale III](stories/tale-003-the-grey-gull.md).* A ledger on
 each shore has begun to keep the other's lamps, and someone across the
 water has been paying for a count of our dark streets. *See
 [Tale IV](stories/tale-004-the-first-lantern-up.md).*
+
+Alderich has now answered in the open: its King asked the Far
+Lantern what it wants and heard *"A name"*; its Justiciar sealed a
+Ward shutting Erathor's wording out of its law and taking figures
+only across the sea; and the *Grey Gull* came home without her
+master. Erathor answered the same way — figures for their tally,
+our sentences attributed as ours — because the kingdoms serve
+different gods, and that is a law on both shores. *See Far-Shore
+[ III ](stories/tale-fs-003-the-open-letter.md).* The far-shore
+watch ([`tools/far_shore_watch.py`](tools/far_shore_watch.py)) rings
+when Alderich turns again.
 
 ---
 
@@ -121,9 +133,11 @@ Ideas waiting for a bard, a game-master, or a builder:
 - **An anthology** — many voices, one kingdom: every contributor a
   traveller with a tale to tell by lantern-light
 - **The far shore** — the kingdom of Alderich across the western sea,
-  and the road between; the *Grey Gull* is overdue, a counting-house
-  lamp waits under a black scale, and our cipher-man's report is being
-  read in a hall we have never seen
+  and the road between; the *Grey Gull* is home masterless and Avran
+  stays keeper of the joint-custody Far Lantern, their open letter
+  is pinned at the Gull & Anchor, and the margin glosses in our
+  walking copies are still writing themselves *(the far-shore watch
+  is built: [`tools/far_shore_watch.py`](tools/far_shore_watch.py))*
 
 The throne is empty. The map is unfinished. The lanterns are going out.
 

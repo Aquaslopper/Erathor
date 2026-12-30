@@ -43,7 +43,7 @@ python3 tools/build_codex_data.py --check   # exit 1 if data/ is stale
 | `economy.json` | currency, the 412 FY treasury, goods, seasonal price modifiers, wages | `tools/crown_ledger.py` |
 | `towns.json` | the seven towns: trade, garrisons, price modifiers | `tools/crown_ledger.py` |
 | `military.json` | units, levies, stores, payroll totals | `tools/crown_ledger.py` |
-| `people.json` | 22 notable figures with wants & secrets | `people/notable-figures.md` |
+| `people.json` | 27 notable figures with wants & secrets | `people/notable-figures.md` |
 | `spells.json` | 21 workings across the Seven Schools, each with its price; 7 great artifacts | `magic/spells-and-artifacts.md` |
 | `creatures.json` | the bestiary, threat-rated | `bestiary/creatures.md` |
 | `factions.json` | 10 factions & the Crown's 7 levers | `people/factions-and-guilds.md` |

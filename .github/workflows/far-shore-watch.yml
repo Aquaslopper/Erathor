@@ -1,0 +1,27 @@
+name: Far-Shore Watch
+
+# The bell, not a builder. Once a week (and on demand) the watch
+# compares Alderich's head with the turn Erathor last answered
+# (tools/far_shore_watch.json). A green run means both shores
+# stand answered; a RED run means Alderich has turned and the
+# Keeper is alerted — read the new turn, answer it in a scroll,
+# then run tools/far_shore_watch.py --update and commit the
+# stood-down watch. A red run here is the alert working as drawn.
+
+on:
+  schedule:
+    - cron: "17 9 * * 1" # Mondays, after the week's scrolls settle
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Erathor
+        uses: actions/checkout@v4
+
+      - name: Light the far-shore watch
+        run: python3 tools/far_shore_watch.py --check

@@ -23,7 +23,11 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
 4. **The sixty-second lamp** — The book has written a lamp that does
    not exist: past the Barrow's mouth, at the head of a stair that goes
    down and west. Beneath it: *light it.* Somebody must build it.
-   *A story, and a climb.*
+   *A story, and a climb.* **Advanced in
+   [Tale VIII](../stories/tale-008-the-hour-behind.md): the page
+   stands as written in the winter, but no fuel is entered under it
+   this spring, and the Assize forbids spending a living name to
+   feed it. Still open — somebody must still build it.**
 5. **What the temple spends when the name is spent** — Lamps on the
    mountain burn on the King's name, one speaking to a wick, and the
    name is thinner each year. The Order will not say it aloud. *A story,
@@ -72,6 +76,11 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
     returned. The mountain book writes of a keeper from the west
     standing in a counting-house door. Write the crossing, the far
     shore, or the grey lamp that burns without heat. *A story.*
+    **Advanced in [Far-Shore [ III ]](../stories/tale-fs-003-the-open-letter.md):
+    the ship came home to Gullhaven masterless in Thawmoon 413;
+    Avran stayed keeper of the Far Lantern in joint custody, and
+    sent three lines west in his own hand. The crossing itself is
+    still unwritten.**
 18. **What the far shore says of us** — Rumours over there speak of
     Erathor's dying lanterns, a king in a barrow, a boy who lights lamps
     by touch. Resolve one from this side of the water. *A rumour.*
@@ -79,7 +88,11 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
     figures, counted every dark street in Aurenhold, and wrote it in
     cipher for someone across the sea. Find out who paid him, or write
     what his masters now believe of us. *A story — and an eye kept on
-    Alderich.*
+    Alderich.* **Advanced in [Far-Shore [ III ]](../stories/tale-fs-003-the-open-letter.md):
+    Alderich named him in the open, shut the channel that carried
+    his question as a conduit, and now takes figures only. Who
+    paid him is still open; what he left behind in Aurenhold is
+    worse.**
 
 ## 👑 The Crown's work *(economy, treasury, host & council)*
 
@@ -132,6 +145,10 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
    living royal name may be spent at a wick. Carry one inquiry, or
    obstruct one. *A story, with seals.* See
    [Tale VII](../stories/tale-007-the-assize-of-the-unlit-lamp.md).
+   **Flame-and-name has now heard the Order's evidence by category
+   ([Tale VIII](../stories/tale-008-the-hour-behind.md)); return or
+   death and the sealed papers still walk. Judgement sits at the
+   summer Assize.**
 
 29. **Call in the lamp owed west** — Kerrin of the Quays has entered
    the Nightscale a debtor in her book: one lamp, payable west, the
@@ -139,6 +156,33 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
    owing interest. What is a lamp owed across the sea worth in
    Aurenhold coin, and who may collect it? *A story.* See
    [Far-Shore Tale II](../stories/tale-fs-002-the-keeper-in-the-door.md).
+   **The entry stands in Erathor's reply of Thawmoon 413 — the debt
+   was restated to Alderhelm by name. Collection is still open.**
+
+30. **Carry the figures west** — the *Grey Gull* sails the crossing
+    again, masterless, lantern-box empty, with Erathor's reply in
+    two packets: figures only for the far tally, and an attributed
+    letter for the far seal. Ride her, crew her, or meet her at the
+    far quay — and mind the bearer's rule: no king's name spoken
+    aloud on either shore, and no sentence carried home as law.
+    *A story, with a manifest.* See
+    [Far-Shore Tale III](../stories/tale-fs-003-the-open-letter.md).
+
+31. **The hour behind** — the sixty-first lamp is now written an
+    hour behind its lighter, and the book enters no fuel under the
+    sixty-second page. Climb with Wren and Perrin. Count what the
+    road takes from the next reader, and decide what a keeper
+    does when the hour she was ahead with runs out. *A story, and
+    a climb.* See [Tale VIII](../stories/tale-008-the-hour-behind.md).
+
+32. **The glossed copy** — walking copies of the moth-ledgers leave
+    the temple clean and arrive at the Gull & Anchor with margin
+    glosses in a steadier hand that no clerk will claim — one of
+    them travelled west and was quoted back at Alderhelm as
+    intelligence. Audit a copy. Find where the margin writes
+    itself, and what it takes from the reader who finds it.
+    *A story, with figures.* See
+    [Far-Shore Tale III](../stories/tale-fs-003-the-open-letter.md).
 
 ## ✅ Completed
 
