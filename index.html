@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Erathor — Atlas &amp; Codex of the Kingdom of Lanterns</title>
+<meta name="description" content="Erathor is a fantasy kingdom in the classic style: knights, clerics, sorcerers, elemental courts, haunted dungeons — and lanterns that are going out. Explore the interactive atlas and codex.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#141310; --bg:#0d0f14; --bg2:#141821;
+    --parchment:#f0e4c3; --parchment2:#e6d5a8; --gold:#c9a227; --gold2:#e8c96a;
+    --flame:#e8913a; --blood:#9c3b2e; --sea:#2e5f6b;
+    --serif:'EB Garamond',Georgia,'Times New Roman',serif;
+    --display:'Cinzel',Georgia,serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--parchment);font-family:var(--serif);font-size:19px;line-height:1.55}
+  a{color:var(--gold2)}
+  h1,h2,h3{font-family:var(--display);letter-spacing:.04em;line-height:1.15}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* ---------- nav ---------- */
+  nav{position:sticky;top:0;z-index:20;background:rgba(13,15,20,.92);backdrop-filter:blur(6px);border-bottom:1px solid #2c2f22}
+  nav .wrap{display:flex;align-items:center;gap:18px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+  nav .brand{font-family:var(--display);font-weight:900;font-size:1.15rem;color:var(--parchment);text-decoration:none}
+  nav .brand span{color:var(--flame)}
+  nav ul{display:flex;gap:16px;list-style:none;margin:0 0 0 auto;padding:0;font-size:.95rem}
+  nav a{color:#cfc39e;text-decoration:none}
+  nav a:hover{color:var(--gold2)}
+
+  /* ---------- hero ---------- */
+  header.hero{
+    text-align:center;padding:76px 20px 54px;
+    background:
+      radial-gradient(ellipse 60% 45% at 50% 38%, rgba(232,145,58,.20), transparent 70%),
+      radial-gradient(ellipse 90% 70% at 50% 0%, #1b2130 0%, var(--bg) 75%);
+  }
+  .hero .flame{font-size:2rem;color:var(--flame);text-shadow:0 0 22px var(--flame)}
+  .hero h1{font-size:clamp(2.6rem,8vw,5rem);font-weight:900;margin:.1em 0 .05em;color:var(--parchment)}
+  .hero h1 em{font-style:normal;color:var(--gold2)}
+  .hero .sub{font-family:var(--display);letter-spacing:.35em;text-transform:uppercase;font-size:.85rem;color:#b7a97f}
+  .hero p.lede{max-width:640px;margin:22px auto 0;font-size:1.22rem;color:#ddd2ae}
+  .hero .btns{margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:11px 22px;border:1px solid var(--gold);color:#141310;background:linear-gradient(180deg,var(--gold2),var(--gold));
+       font-family:var(--display);font-weight:700;font-size:.95rem;text-decoration:none;border-radius:3px}
+  .btn.ghost{background:transparent;color:var(--gold2)}
+  .btn:hover{filter:brightness(1.12)}
+  .crisis{max-width:680px;margin:34px auto 0;border:1px solid #4a3b1e;background:rgba(201,162,39,.07);
+          padding:16px 22px;border-radius:4px;font-size:1.02rem;color:#e3d3a2}
+  .crisis b{font-family:var(--display);letter-spacing:.08em;color:var(--flame)}
+
+  section{padding:56px 0 8px}
+  section h2{font-size:1.9rem;color:var(--gold2);margin:0 0 6px}
+  section .kicker{font-family:var(--display);letter-spacing:.3em;text-transform:uppercase;font-size:.75rem;color:#9c8f68}
+  section p.intro{max-width:760px;color:#d8cda6;margin-top:0}
+
+  /* ---------- map ---------- */
+  .mapgrid{display:grid;grid-template-columns:1.55fr 1fr;gap:22px;align-items:start}
+  @media(max-width:820px){.mapgrid{grid-template-columns:1fr}}
+  .mapbox{position:relative;background:radial-gradient(ellipse at 40% 30%,#1d3a3d,#122a2e 70%);
+          border:1px solid #3a4a3a;border-radius:6px;overflow:hidden;aspect-ratio:10/7}
+  .mapbox svg.land{position:absolute;inset:0;width:100%;height:100%}
+  .marker{position:absolute;transform:translate(-50%,-50%);background:none;border:none;cursor:pointer;
+          font-family:var(--display);color:#fff;text-align:center;padding:4px}
+  .marker .dot{display:block;width:16px;height:16px;margin:0 auto;border-radius:50%;
+          background:var(--flame);border:2px solid #fff3d6;box-shadow:0 0 12px var(--flame)}
+  .marker .lbl{display:block;margin-top:3px;font-size:.68rem;font-weight:700;letter-spacing:.06em;
+          color:#fdf6e0;text-shadow:0 1px 4px #000;white-space:nowrap}
+  .marker:hover .dot,.marker.active .dot{background:#fff;box-shadow:0 0 18px #fff}
+  .marker.active .lbl{color:var(--gold2)}
+  .mapnote{position:absolute;left:12px;bottom:10px;font-size:.82rem;color:#bcd4cf;font-style:italic;text-shadow:0 1px 3px #000}
+  .panel{background:linear-gradient(180deg,var(--parchment),var(--parchment2));color:var(--ink);
+         border-radius:4px;padding:22px 24px;box-shadow:0 10px 30px rgba(0,0,0,.5);border:1px solid #8a7433}
+  .panel h3{margin:0 0 2px;font-size:1.45rem}
+  .panel .tag{font-family:var(--display);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--blood)}
+  .panel p{margin:.55em 0;font-size:1rem}
+  .panel ul{margin:.3em 0 .3em 1.1em;padding:0;font-size:.98rem}
+  .panel .price{font-style:italic;color:#5b4a1e}
+
+  /* ---------- towns ---------- */
+  .towns{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:18px}
+  .card{background:var(--bg2);border:1px solid #2e332a;border-top:3px solid var(--gold);border-radius:4px;padding:18px 20px}
+  .card h3{margin:0 0 4px;color:var(--parchment);font-size:1.2rem}
+  .card .kind{font-family:var(--display);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--flame)}
+  .card p{margin:.45em 0;font-size:.98rem;color:#d5cba8}
+  .card .rumour{font-style:italic;color:#bfae82;border-left:3px solid #4a3b1e;padding-left:10px;margin-top:.6em}
+
+  /* ---------- codex tabs ---------- */
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0}
+  .tabbtn{font-family:var(--display);font-weight:700;font-size:.9rem;letter-spacing:.05em;cursor:pointer;
+          background:#1a1f2b;color:#cfc39e;border:1px solid #39404f;border-bottom:none;border-radius:6px 6px 0 0;padding:10px 18px}
+  .tabbtn.active{background:var(--parchment);color:var(--ink);border-color:var(--parchment)}
+  .codex{background:var(--parchment);color:var(--ink);border-radius:0 6px 6px 6px;padding:24px 26px;border:1px solid #8a7433}
+  .codex .pane{display:none}
+  .codex .pane.active{display:block}
+  .codex h3{margin:.1em 0 .4em}
+  .codex table{border-collapse:collapse;width:100%;font-size:.98rem;margin:.6em 0}
+  .codex th,.codex td{border-bottom:1px solid #c9b981;text-align:left;padding:7px 8px;vertical-align:top}
+  .codex th{font-family:var(--display);font-size:.78rem;letter-spacing:.08em;color:#6b5516}
+
+  /* ---------- tale & quests ---------- */
+  .tale{background:linear-gradient(180deg,#171b24,#10131a);border:1px solid #33392b;border-radius:6px;padding:28px 30px}
+  .tale p{color:#ded3ab}
+  .tale p:first-of-type::first-letter{font-family:var(--display);font-size:2.6em;float:left;line-height:.85;padding-right:10px;color:var(--flame)}
+  .quests{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:18px}
+  .quest{background:#12161f;border:1px dashed #5b4a1e;border-radius:4px;padding:16px 20px}
+  .quest .no{font-family:var(--display);color:var(--flame);font-weight:900}
+  .quest h3{margin:.15em 0 .3em;font-size:1.08rem;color:var(--parchment)}
+  .quest p{margin:.35em 0;font-size:.97rem;color:#cfc39e}
+  .quest .reward{font-style:italic;color:var(--gold2)}
+
+  /* ---------- timeline ---------- */
+  .timeline{border-left:3px solid #4a3b1e;margin:18px 0 0 8px;padding-left:22px}
+  .timeline .ev{position:relative;margin:0 0 18px}
+  .timeline .ev::before{content:"✦";position:absolute;left:-33px;top:-2px;color:var(--flame);font-size:.9rem}
+  .timeline .yr{font-family:var(--display);font-weight:700;color:var(--gold2);letter-spacing:.06em}
+  .timeline p{margin:.15em 0;color:#d8cda6}
+
+  footer{margin-top:70px;border-top:1px solid #2c2f22;padding:26px 0 40px;color:#9c8f68;font-size:.95rem;text-align:center}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top">⚔️ ERA<span>THOR</span></a>
+  <ul>
+    <li><a href="#map">Atlas</a></li>
+    <li><a href="#towns">Towns</a></li>
+    <li><a href="#codex">Codex</a></li>
+    <li><a href="#tale">The Tale</a></li>
+    <li><a href="#quests">Quest Board</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="flame">✦</div>
+  <h1>ERA<em>THOR</em></h1>
+  <div class="sub">Kingdom of Lanterns · Est. 0 FY</div>
+  <p class="lede">A fantasy kingdom in the classic style — knights, clerics and
+  sorcerers; elemental courts and haunted dungeons; empires that vanished and
+  devils that collect debts. This repo <em>is</em> the kingdom: its files are the
+  Royal Archives, its history the Royal Chronicle.</p>
+  <div class="btns">
+    <a class="btn" href="#map">Explore the Atlas</a>
+    <a class="btn ghost" href="stories/tale-001-the-last-lantern.md">Read Tale I</a>
+  </div>
+  <div class="crisis">🔥 <b>The Dimming — 412 FY.</b> Three years ago King Therion II rode
+  to the Dragonspire Barrow and never returned. The sacred lanterns of Aurenhold have
+  begun to die, one by one, though no wind can reach them. The Queen-Regent rules for a
+  child prince. A duke in the Ashen Marches says the throne stands empty.
+  <em>No one agrees on the cure. That disagreement is the story.</em></div>
+</header>
+
+<main class="wrap">
+
+  <!-- ============ MAP ============ -->
+  <section id="map">
+    <div class="kicker">Cartography of the Wardens</div>
+    <h2>The Atlas</h2>
+    <p class="intro">Click a lantern to visit a town. The Lantern Road is how the kingdom
+    measures distance: <em>“three lanterns from the city.”</em></p>
+    <div class="mapgrid">
+      <div class="mapbox" aria-label="Map of Erathor">
+        <svg class="land" viewBox="0 0 800 560" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M70,300 L120,180 L200,120 L320,60 L470,40 L620,80 L720,180 L740,320 L680,440 L540,510 L380,520 L230,480 L110,410 Z"
+                fill="#2b4429" stroke="#c9a227" stroke-width="3" opacity="0.95"/>
+          <!-- Thornwood -->
+          <g fill="#1d3320" opacity="0.9">
+            <circle cx="230" cy="330" r="52"/><circle cx="290" cy="360" r="44"/><circle cx="190" cy="380" r="38"/>
+          </g>
+          <!-- Ironvein mountains -->
+          <g fill="#6b6f78" stroke="#d8d8d8" stroke-width="1.5">
+            <path d="M560,90 L590,40 L620,90 Z"/><path d="M600,110 L632,55 L664,110 Z"/><path d="M640,95 L668,50 L696,95 Z"/>
+          </g>
+          <!-- Crownlands fields -->
+          <g stroke="#8fae6a" stroke-width="2" opacity="0.6">
+            <path d="M340,210 Q430,250 400,300"/><path d="M470,220 Q520,270 480,320"/><path d="M380,300 Q450,330 430,390"/>
+          </g>
+          <!-- Duskmere -->
+          <g fill="#274b52" opacity="0.85">
+            <ellipse cx="300" cy="470" rx="110" ry="34"/><ellipse cx="360" cy="435" rx="70" ry="22"/>
+          </g>
+          <!-- Ashen Marches volcano -->
+          <g>
+            <path d="M610,400 L660,300 L710,400 Z" fill="#5a4a3a" stroke="#d8c9a8"/>
+            <path d="M645,330 L660,300 L675,330 Z" fill="#e8913a"/>
+          </g>
+          <!-- Lantern Road -->
+          <path d="M150,280 Q260,240 400,235 Q520,230 580,205" fill="none" stroke="#e8c96a" stroke-width="2.5" stroke-dasharray="7 6" opacity="0.85"/>
+          <path d="M400,235 Q380,330 300,450" fill="none" stroke="#e8c96a" stroke-width="2.5" stroke-dasharray="7 6" opacity="0.85"/>
+          <path d="M400,235 Q520,320 640,360" fill="none" stroke="#e8c96a" stroke-width="2.5" stroke-dasharray="7 6" opacity="0.85"/>
+          <text x="120" y="90" fill="#bcd4cf" font-size="21" font-family="Georgia" font-style="italic">Storm Peaks</text>
+          <text x="545" y="150" fill="#dfe8e2" font-size="20" font-family="Georgia" font-style="italic">Ironvein Mtns</text>
+          <text x="575" y="480" fill="#e8d9b0" font-size="20" font-family="Georgia" font-style="italic">Ashen Marches</text>
+          <text x="255" y="500" fill="#bcd4cf" font-size="19" font-family="Georgia" font-style="italic">Duskmere</text>
+        </svg>
+        <button class="marker" data-town="aurehold" style="left:50%;top:42%"><span class="dot"></span><span class="lbl">AURENHOLD</span></button>
+        <button class="marker" data-town="gullhaven" style="left:17%;top:50%"><span class="dot"></span><span class="lbl">GULLHAVEN</span></button>
+        <button class="marker" data-town="thornrest" style="left:31%;top:64%"><span class="dot"></span><span class="lbl">THORNREST</span></button>
+        <button class="marker" data-town="stonebridge" style="left:72%;top:37%"><span class="dot"></span><span class="lbl">STONEBRIDGE</span></button>
+        <button class="marker" data-town="highspire" style="left:55%;top:14%"><span class="dot"></span><span class="lbl">HIGHSPIRE</span></button>
+        <button class="marker" data-town="duskmere" style="left:38%;top:83%"><span class="dot"></span><span class="lbl">DUSKMERE</span></button>
+        <button class="marker" data-town="emberwatch" style="left:79%;top:77%"><span class="dot"></span><span class="lbl">EMBERWATCH</span></button>
+        <div class="mapnote">The western sea — Tidewater Coast. Dashed: the Lantern Road.</div>
+      </div>
+      <aside class="panel" id="townPanel" aria-live="polite"></aside>
+    </div>
+  </section>
+
+  <!-- ============ TOWNS ============ -->
+  <section id="towns">
+    <div class="kicker">The five doors of every town</div>
+    <h2>Towns of Erathor</h2>
+    <p class="intro">Inn, tavern, smithy, shop, and a temple or guildhall — the wise traveller
+    checks all five, in that order, and the tavern twice.</p>
+    <div class="towns">
+      <article class="card"><div class="kind">Capital · Crownlands</div><h3>🏰 Aurenhold</h3>
+        <p>City of Lanterns, founded around the First Flame. Palace Hill, the Lantern Quarter,
+        and the great guildhalls (Levels 1–5).</p>
+        <p class="rumour">“Rooms, soup, and a light that will probably last the night.” — the Lantern's Rest</p></article>
+      <article class="card"><div class="kind">Port · Tidewater</div><h3>🌊 Gullhaven</h3>
+        <p>The starting town. Salt air, gulls, and customs officers who can be reasoned with.
+        Tide guild to Lv. 2, Gale to Lv. 1.</p>
+        <p class="rumour">“The tide brought in a Vael door last Tuesday. It was shut. It is shut still.”</p></article>
+      <article class="card"><div class="kind">Bridge-town · Ironvein</div><h3>🌉 Stonebridge</h3>
+        <p>A bridge older than the kingdom that no flood has ever moved. Ironkin steelworks;
+        Stone guildhall to Lv. 3.</p>
+        <p class="rumour">“The Feast flame never arrived this year. Carriers don't lie about fire.”</p></article>
+      <article class="card"><div class="kind">Marsh town · Duskmere</div><h3>🐸 Duskmere</h3>
+        <p>Boardwalks, black water, and priests of Mora who baptize the dead as carefully as
+        the living. Fenling boats only.</p>
+        <p class="rumour">“Something has been rearranging the channels. The Temple blames us.”</p></article>
+      <article class="card"><div class="kind">Academy town · Storm Peaks</div><h3>🔭 Highspire</h3>
+        <p>In the shadow of the Hollow Tower. The Conclave Academy teaches all seven schools
+        to Lv. 5 — if you survive the entrance humiliation.</p>
+        <p class="rumour">“The Tower's top floor has a door this year. Last year there were four.”</p></article>
+      <article class="card"><div class="kind">Frontier · Ashen Marches</div><h3>🌋 Emberwatch</h3>
+        <p>Miners, legionaries, and clan warriors beside the only frontier where the enemy is
+        underneath. Strong doors. Stronger ale.</p>
+        <p class="rumour">“The Emberdeep sent up a mine-cart, full, with nobody pushing.”</p></article>
+    </div>
+  </section>
+
+  <!-- ============ CODEX ============ -->
+  <section id="codex">
+    <div class="kicker">From the Royal Archives</div>
+    <h2>The Codex</h2>
+    <div class="tabs" role="tablist">
+      <button class="tabbtn active" data-pane="magic">🔮 Magic</button>
+      <button class="tabbtn" data-pane="gods">🙏 Gods</button>
+      <button class="tabbtn" data-pane="people">🧝 Peoples</button>
+      <button class="tabbtn" data-pane="beasts">🐉 Bestiary</button>
+    </div>
+    <div class="codex">
+      <div class="pane active" id="pane-magic">
+        <h3>The Price Law</h3>
+        <p><em>Every spell costs something — exhaustion, memory, years, appetite, luck.
+        Erathor's mages pay willingly. Its fools pay anyway.</em> Power runs in ley-lines and
+        surfaces at Spires and stones; it is reached by faith (clerics), study (sorcerers of
+        the Conclave), or wild bargain (druids).</p>
+        <table>
+          <tr><th>School</th><th>Domain</th><th>Sample workings</th></tr>
+          <tr><td>🔥 Flame</td><td>Fire, heat, destruction</td><td>Spark · Ember Shield · Flame Arrow</td></tr>
+          <tr><td>🌊 Tide</td><td>Water, cold, healing waters</td><td>Clearwater · Mend the Net · Still the Channel</td></tr>
+          <tr><td>🪨 Stone</td><td>Earth, protection</td><td>Rootfoot · Stonefriend · Skin of Granite</td></tr>
+          <tr><td>🌪️ Gale</td><td>Air, speed, sound</td><td>Gust · Far-Ear · Veil of Dust</td></tr>
+          <tr><td>🧠 Mind</td><td>Thought, fear, dreams</td><td>Soothe · Charm of Manners · Dream of the Door</td></tr>
+          <tr><td>💪 Body</td><td>Flesh, vigor, healing</td><td>Mend Flesh · Second Wind · Bear's Vigor</td></tr>
+          <tr><td>✨ Spirit</td><td>Light, wards, the dead</td><td>Light · Blessing of the Road · Turn the Restless</td></tr>
+        </table>
+        <p>Guilds teach Levels 1–5. Beyond that, a mage studies alone, at their own risk.
+        Full lists: <a href="magic/spells-and-artifacts.md">magic/spells-and-artifacts.md</a></p>
+      </div>
+      <div class="pane" id="pane-gods">
+        <h3>Gods &amp; Faiths</h3>
+        <table>
+          <tr><th>God</th><th>Domain</th><th>Symbol</th></tr>
+          <tr><td><b>Aurel</b>, the Lantern-Bearer</td><td>Light, oaths, roads, the hearth-flame</td><td>A lit lantern</td></tr>
+          <tr><td><b>Mora</b>, the Tide-Mother</td><td>Sea, dreams, mercy, change</td><td>A wave over a crescent moon</td></tr>
+          <tr><td><b>Kharr</b>, the Ironfather</td><td>Stone, forge, endurance, kin-law</td><td>An anvil under a hammer</td></tr>
+          <tr><td><b>Syl</b>, Lady of Thorns</td><td>Forest, wild beasts, birth and rot</td><td>A thorn through a leaf</td></tr>
+          <tr><td><b>The Unnamed Below</b></td><td>Debt, underground fire, hunger</td><td>— never carved</td></tr>
+        </table>
+        <p>The <b>Lantern Order</b> keeps Aurel's flame and the wards on every barrow they can
+        reach: <em>“We keep the light. That is all. That has always been all.”</em></p>
+      </div>
+      <div class="pane" id="pane-people">
+        <h3>Peoples of Erathor</h3>
+        <table>
+          <tr><th>People</th><th>Homeland</th><th>In brief</th></tr>
+          <tr><td><b>Humans</b></td><td>Everywhere</td><td>Short-lived, adaptable, and everywhere. Mind your manners.</td></tr>
+          <tr><td><b>Sylvari</b></td><td>The Thornwood</td><td>Elves who consider humans a recent weather event.</td></tr>
+          <tr><td><b>Ironkin</b></td><td>Ironvein Mtns</td><td>Dwarves: smiths, engineers, and the kingdom's bankers.</td></tr>
+          <tr><td><b>Fenlings</b></td><td>Duskmere</td><td>Marsh folk; know channels that exist only on Tuesdays.</td></tr>
+          <tr><td><b>Ashen Clans</b></td><td>The Marches</td><td>The only army that has fought a devil and come home.</td></tr>
+          <tr><td><b>The Vael</b></td><td>— vanished</td><td>Engineers of the invisible. Left Spires, golems, and no explanation.</td></tr>
+          <tr><td><b>Emberhost</b></td><td>The Below</td><td>Devils. They do not invade; they <em>contract</em>.</td></tr>
+        </table>
+      </div>
+      <div class="pane" id="pane-beasts">
+        <h3>Bestiary</h3>
+        <table>
+          <tr><th>Creature</th><th>Habitat</th><th>Threat</th></tr>
+          <tr><td>Lantern Moth</td><td>Around lit lanterns</td><td>Harmless — and its absence is news</td></tr>
+          <tr><td>Thornwolf</td><td>Thornwood</td><td>☠☠ — never hunts in lamplight</td></tr>
+          <tr><td>Mire Lurker</td><td>Duskmere channels</td><td>☠☠☠ — diplomacy by offering</td></tr>
+          <tr><td>Ember Imp</td><td>Where the Below leaks</td><td>☠☠ — small wishes, large prices</td></tr>
+          <tr><td>Ruin Golem</td><td>Vael ruins</td><td>☠☠☠☠ — still on patrol, orders older than the kingdom</td></tr>
+          <tr><td>Tide Serpent</td><td>Western sea</td><td>☠☠☠ — seen once a generation</td></tr>
+        </table>
+        <p>The dragons are told in the past tense — with one exception, in the Dragonspire Barrow,
+        where the last dragon is said to be <em>listening</em>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TALE ============ -->
+  <section id="tale">
+    <div class="kicker">Tale I · Aurenhold, 412 FY</div>
+    <h2>The Last Lantern of Aurenhold</h2>
+    <div class="tale">
+      <p>The lanterns of the Lantern Quarter went out at dusk, all of them, in the order
+      Wren Halloway walked them. Each lantern took the light, held it a breath, and then —
+      with a softness she would think about for years afterward — <em>let it go</em>. No
+      gust. No crack in the glass. The moths that should have risen around every lamp
+      simply were not there.</p>
+      <p>At the market cross, the iron lantern refused to be lit at all, and a coal from the
+      First Flame — a coal that had not gone out in four hundred years — died grey in her
+      hand. Behind her, mild as anything, a scar of a man said:
+      “Don't fuss at it. It's had enough of orders.”</p>
+      <p>Kael Vane had ridden with the King's escort to the Dragonspire Barrow and come back
+      alone. He listened, at last, to the right question. And Wren — who had woken to find
+      her mother's lantern-book open on her table, writing the evening's entries in a hand
+      that was not her mother's — laid her palm on the page, and spoke the missing King's
+      name aloud to the empty street…</p>
+      <p><a class="btn" href="stories/tale-001-the-last-lantern.md">Read the full tale →</a></p>
+    </div>
+  </section>
+
+  <!-- ============ QUESTS ============ -->
+  <section id="quests">
+    <div class="kicker">Pinned at the Lantern's Rest</div>
+    <h2>The Quest Board</h2>
+    <p class="intro">Open notices for bards. Take one, earn your place in the
+    <a href="hall-of-bards.md">Hall of Bards</a>.</p>
+    <div class="quests">
+      <article class="quest"><span class="no">No. 1</span><h3>What does the second hand write next?</h3>
+        <p>Continue Tale I — the book in two hands, the Flame burning higher.</p><p class="reward">Reward: a chapter in the Chronicle.</p></article>
+      <article class="quest"><span class="no">No. 2</span><h3>The King's return road</h3>
+        <p>Kael Vane rode it. Write the expedition, or the standard-bearer's descent — from any one voice.</p><p class="reward">Reward: the Barrow opens.</p></article>
+      <article class="quest"><span class="no">No. 3</span><h3>A Vael door in Gullhaven harbour</h3>
+        <p>Mira Quill stole its handle. Somebody has to open the door.</p><p class="reward">Reward: whatever is behind it. No refunds.</p></article>
+      <article class="quest"><span class="no">No. 4</span><h3>Descend into the Sunken Temple</h3>
+        <p>Brother Tomas has been inside. The water remembers him. So must someone write it down.</p><p class="reward">Reward: glory, wet boots, one secret.</p></article>
+      <article class="quest"><span class="no">No. 5</span><h3>Roll a rumour, pin a better one</h3>
+        <p>Run <code>python3 tools/tavern_rumor.py</code>, take what the dice give you, and argue with it beautifully.</p><p class="reward">Reward: immortality (local).</p></article>
+      <article class="quest"><span class="no">No. 6</span><h3>Duke Cassian, in his own words</h3>
+        <p>Make the man who says the throne stands empty right about something.</p><p class="reward">Reward: a kingdom, argued over fairly.</p></article>
+    </div>
+  </section>
+
+  <!-- ============ CHRONICLE ============ -->
+  <section id="chronicle">
+    <div class="kicker">Years after the Founding</div>
+    <h2>The Chronicle</h2>
+    <div class="timeline">
+      <div class="ev"><span class="yr">~3000 years ago</span><p>The <b>Vael Imperium</b> rises; the Spires are built along the ley-lines.</p></div>
+      <div class="ev"><span class="yr">~2800 years ago</span><p><b>The Sundering.</b> The Vael vanish. The Spires break. The golems keep walking.</p></div>
+      <div class="ev"><span class="yr">0 FY</span><p><b>Erathor the First</b> relights the tower-flame at Aurenhold and swears the Lantern Oath. The kingdom is founded.</p></div>
+      <div class="ev"><span class="yr">87 FY</span><p><b>The Ashen War</b> — the Marches hold against the Emberhost. Emberwatch is founded.</p></div>
+      <div class="ev"><span class="yr">409 FY</span><p><b>King Therion II</b> enters the Dragonspire Barrow and does not return.</p></div>
+      <div class="ev"><span class="yr">409–412 FY</span><p><b>The Dimming.</b> Aurenhold's lanterns die, street by street. <em>The present year.</em></p></div>
+    </div>
+  </section>
+
+</main>
+
+<footer><div class="wrap">
+  ⚔️ Erathor — a living fantasy kingdom, built one scroll at a time.<br>
+  Founded by <a href="hall-of-bards.md">Aquaslopper, First Chronicler</a> · 412th Year after the Founding ·
+  <a href="README.md">Enter the Archives</a> · <a href="CONTRIBUTING.md">Become a Bard</a>
+</div></footer>
+
+<script>
+  const TOWNS = {
+    aurehold:{name:"Aurenhold", tag:"Capital · The Crownlands", danger:"Politics ☠☠☠",
+      text:"City of Lanterns, founded 412 years ago around the tower where Erathor the First relit the First Flame. White walls — and a hundred street-lanterns that burned without oil. Until three years ago.",
+      list:["Temple of Aurel — the First Flame burns visibly lower","Great guildhalls to Lv. 5 (Tide to Lv. 3)","Inn: the Lantern's Rest — the city's best eavesdropping"],
+      price:"The Dimming began here, street by street."},
+    gullhaven:{name:"Gullhaven", tag:"Port · Tidewater Coast", danger:"Smugglers ☠☠",
+      text:"The starting town. Salt air, gulls, and customs officers who can be reasoned with. Where most parties begin, smuggled goods end, and honest work is briefly considered.",
+      list:["Inn: the Gull & Anchor — “No questions. Clean sheets.”","Guildhall: Tide Lv. 2, Gale Lv. 1 · Shrine of Mora","Captain Sef's ferry — extra for mysteries"],
+      price:"A Vael door came in with the tide. It is shut still."},
+    thornrest:{name:"Thornrest", tag:"Grove-town · The Thornwood", danger:"The Wood ☠☠☠",
+      text:"The Sylvari grove-town at the forest's heart — reached, if at all, by following a Warden, in daylight, politely. Humans are a recent weather event here.",
+      list:["Guests' Longhouse — “Guests. That is the courtesy word.”","No guildhall: druidic teaching, for Wardens only","Woodcraft beyond price; poison beyond purchase"],
+      price:"A child walked out of the wood with a lantern that has not gone out since."},
+    stonebridge:{name:"Stonebridge", tag:"Bridge-town · Ironvein Foothills", danger:"Debts ☠☠",
+      text:"Built around a bridge older than the kingdom that no flood has ever moved. Ironkin steel, ropewalks, and outfitters for the mountains.",
+      list:["Inn: the Keystone — soup like mortar, welcome like family","Guildhall: Stone Lv. 3 · Shrine of Kharr","Master Tolka Ironvein — names every stone, will not discuss one of them"],
+      price:"This year's Feast flame arrived unlit. The carrier still swears he lit it."},
+    highspire:{name:"Highspire (Spirefall)", tag:"Academy town · Storm Peaks", danger:"Study ☠☠☠",
+      text:"A wind-scoured town beneath the Hollow Tower, built for students who will not survive the term in statistically encouraging numbers.",
+      list:["The Conclave Academy — all seven schools to Lv. 5","Best spell-component seller in the kingdom; boots, constantly","High Sorcerer Veska grades essays and omens alike"],
+      price:"The Tower's top floor changes. Do not count the floors from inside."},
+    duskmere:{name:"Duskmere", tag:"Marsh town · The Duskmere", danger:"Black water ☠☠☠",
+      text:"A town on stilts: boardwalks, frog-legs, Fenling boats, and priests of Mora who baptize the dead as carefully as the living.",
+      list:["Inn: the Fenlight — marsh-fire windows; no refunds if the light follows you home","Temple of Mora · Body & Tide guildhalls, Lv. 2","Widow Fen's boats — twice as many guides as living guides"],
+      price:"Something has been rearranging the channels. The Sunken Temple is blamed."},
+    emberwatch:{name:"Emberwatch", tag:"Frontier town · Ashen Marches", danger:"The Below ☠☠☠☠",
+      text:"The town that watches the volcano: miners, legionaries, and clan warriors living beside the only frontier where the enemy is underneath.",
+      list:["Inn: the Last Wall — strong doors, stronger ale","Spirit & Flame guildhalls Lv. 2 · garrison shrine","Marshal Una Corvath — holds the wall and the town's patience"],
+      price:"A mine-cart arrived from the Emberdeep full, with nobody pushing."}
+  };
+  const panel = document.getElementById('townPanel');
+  const markers = document.querySelectorAll('.marker');
+  function show(key){
+    const t = TOWNS[key]; if(!t) return;
+    markers.forEach(m => m.classList.toggle('active', m.dataset.town === key));
+    panel.innerHTML = '<div class="tag">'+t.tag+'</div><h3>'+t.name+'</h3><p>'+t.text+'</p><ul>'
+      + t.list.map(x => '<li>'+x+'</li>').join('') + '</ul>'
+      + '<p class="price">⚠ '+t.price+'<br>Danger: '+t.danger+'</p>';
+  }
+  markers.forEach(m => m.addEventListener('click', () => show(m.dataset.town)));
+  show('aurehold');
+
+  document.querySelectorAll('.tabbtn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tabbtn').forEach(b => b.classList.toggle('active', b === btn));
+      document.querySelectorAll('.codex .pane').forEach(p =>
+        p.classList.toggle('active', p.id === 'pane-' + btn.dataset.pane));
+    });
+  });
+</script>
+</body>
+</html>

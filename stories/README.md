@@ -1,0 +1,23 @@
+# 📜 The Tales of Erathor
+
+The stories of the kingdom, told in the order they occurred — not
+the order they were written. Follow the gold thread:
+
+1. **[Tale I — The Last Lantern of Aurenhold](tale-001-the-last-lantern.md)**
+2. *Your tale here.*
+
+## How tales work in this archive
+
+- **Number them** in the order they happen in Erathorian time,
+  whatever year you are writing in.
+- **Stay in the kingdom's voice:** classic high fantasy, clear prose,
+  magic with a price, doors left ajar.
+- **Borrow boldly, return changed:** the people of
+  [`../people/notable-figures.md`](../people/notable-figures.md) are
+  the kingdom's shared cast. Towns, guilds, dungeons, and artifacts
+  in the other drawers are yours to visit.
+- **Announce yourself** in the [Chronicle](chronicle.md): one line,
+  dated in-universe, so the next bard can find the thread.
+
+*See the [Quest Board](../tavern/quest-board.md) for tales the kingdom
+is hoping someone will tell.*

@@ -1,0 +1,53 @@
+# 🌍 The Atlas of Erathor
+*Cartography by the Wardens of the Thornwood. Errors are theirs. The
+Thornwood thanks you not to say so in the Thornwood.*
+
+## The Kingdom at a glance
+
+The **Kingdom of Erathor** fills the green heart of the continent:
+farmlands and the capital in the middle, forest west, mountains
+north-east, marsh south, a volcanic march south-east, and the sea
+along the western shore. Roads connect every town to Aurenhold —
+the **Lantern Road**, lit every night from the capital outward, is
+how the kingdom measures distance: *“three lanterns from the city.”*
+
+```
+                       ~  STORM PEAKS  ~
+                 /   /\      /\      /\   \
+        WESTERN  /  /  \    /  \    /  \   \   IRONVEIN
+          SEA   ~  ~~~~  ~~~  ~~~~  ~~~~    MOUNTAINS [Ironkin]
+        ~~~~~~~        \  Kharum ruins  /   /\/\/\/\
+      ~  GULLHAVEN ~    \_____________/   /\/\/\  STONE-
+    ~~~~~  (port)  ~~~         |         /\/\/ \/ BRIDGE
+           \                AURENHOLD  Crownlands   |
+            \   THORNWOOD    (capital)  farmlands --+
+             \  ♣♣♣♣♣♣♣♣♣♣
+              \ ♣ THORNREST ♣ (Sylvari)
+               \♣♣♣♣♣♣♣♣♣♣
+                \
+                 DUSKMERE (marsh)        ASHEN MARCHES
+                ~ Fenling channels ~     /\/\/\  EMBERWATCH
+                 ~  Sunken Temple  ~    /_volcano_/  (Below leaks)
+                    ~~~~~~~~~~~~~~     ~~~EMBERDEEP~~~
+```
+
+## The regions
+
+| Region | Character | Peoples | Notable for |
+|---|---|---|---|
+| **Crownlands** | Rolling farmland, the Lantern Road | Crownland humans | The kingdom's breadbasket and its pride |
+| **Thornwood** | Old forest, paths that move | Sylvari, druids, Wardens | Thornrest; nothing is mapped twice the same |
+| **Ironvein Mountains** | Mines, forges, lake-cities | Ironkin | The kingdom's iron, steel, and loans |
+| **Storm Peaks** | Bare, haunted heights | Goats, hermits, golems | Broken Vael Spires; weather with opinions |
+| **Tidewater Coast** | Ports, cliffs, smuggler coves | Gullhaven folk, Mora's priests | Salt, fish, and plausible deniability |
+| **Duskmere** | Warm marsh, black water | Fenlings, Mora's marsh-priests | Channels that change; the Sunken Temple |
+| **Ashen Marches** | Volcanic, ash-grey, watchful | Ashen Clans, Emberwatch garrison | The only front line against the Below |
+
+## Distances
+
+From Aurenhold: Stonebridge **1 day**, Thornrest **3 days** (if the
+forest permits), Gullhaven **4 days**, Duskmere town **5 days**,
+Highspire **6 days** (bring a coat and a second coat), Emberwatch
+**8 days** (bring everything, and pray quietly).
+
+*See also: [`aurenhold.md`](aurenhold.md) · [`towns.md`](towns.md) · [`dungeons-and-ruins.md`](dungeons-and-ruins.md)*
