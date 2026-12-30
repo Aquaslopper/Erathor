@@ -14,6 +14,7 @@
 | 409 FY | **King Therion II** enters the Dragonspire Barrow and does not return |
 | 412 FY | Word comes up the Tidewater Coast of a far shore beyond the western sea; the Lantern Order sends the *Grey Gull* west from Gullhaven with a lantern of the Lantern Quarter, to ask whether any flame there will not die |
 | 412 FY, third winter | **The road up** — the temple book walks the sixty-one lamps of the Dragonspire road *upward*, an hour ahead of the lighters. The road is found kept by a hand unseen for three years, paid for with the King's name; and the King's name is found to be what the lamps burn |
+| 412 FY, late winter | **The cipher decoded in part** — Captain Sef delivers the freight consultant's packet; the temple book enters the far counting-house lamp as *leaning south*, and the moth-ledgers are henceforth kept in two copies. See [Tale VI](tale-006-the-cipher-of-the-grey-gull.md) and the [Far-Shore Dossier](../lore/the-far-shore-dossier.md) |
 | 412 FY, third winter | **The Council of the Ledger** — the Regency Council sits on money for the first time: the lantern tax is refused, the Ironkin Toll Loan is signed with its audit clause, the Emberwatch grain convoy is doubled, and the temple book enters a lamp as *owed*. See [Tale V](tale-005-the-ledger-of-lamps.md) |
 | 409–412 FY | **The Dimming** — Aurenhold's lanterns begin to die, street by street |
 
@@ -26,6 +27,7 @@
 | [Tale III](tale-003-the-grey-gull.md) | The Grey Gull | 412 FY, winter | Gullhaven & the western sea |
 | [Tale IV](tale-004-the-first-lantern-up.md) | The First Lantern Up | 412 FY, winter | Aurenhold, Highspire & the mountain road |
 | [Tale V](tale-005-the-ledger-of-lamps.md) | The Ledger of Lamps | 412 FY, third winter | Palace Hill, Aurenhold |
+| [Tale VI](tale-006-the-cipher-of-the-grey-gull.md) | The Cipher of the *Grey Gull* | 412 FY, late winter | Temple of Aurel & the road from Gullhaven |
 
 *Add your tale's line here when you add your tale. One row, honestly
 dated, so the next bard's story can hang on it.*

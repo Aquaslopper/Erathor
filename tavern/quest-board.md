@@ -107,6 +107,12 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
     for a town in winter, and write the scene where that price is
     paid by someone who cannot. *A story, with figures.*
 
+26. **Decode the rest of the cipher** — Captain Sef delivered the
+    freight consultant's packet; forty-one pages decoded in part
+    name Kerrin of the Quays and the Nightscale. The rest is flat,
+    patient, and waiting. *A story, with a cipher.* See
+    [Tale VI](../stories/tale-006-the-cipher-of-the-grey-gull.md).
+
 ## ✅ Completed
 
 ~~1. **What does the second hand write next?** — *Done: [Tale II](../stories/tale-002-the-second-hand.md), What the Second Hand Writes Next.*~~

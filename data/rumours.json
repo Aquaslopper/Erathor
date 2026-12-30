@@ -1,0 +1,144 @@
+{
+  "realm": "Erathor",
+  "year_fy": 412,
+  "generated_by": "tools/build_codex_data.py",
+  "sources": [
+    "tavern/rumors.md"
+  ],
+  "note": "Generated — do not hand-edit. Change the scrolls or the Ledger tool, then rebuild.",
+  "rumours": [
+    {
+      "number": 1,
+      "title": "The Feast flame that never arrived.",
+      "status": "Unresolved",
+      "heard": "Heard at the Keystone",
+      "text": "Unresolved. This year's Feast of First Light procession reached Stonebridge with an unlit lantern, though the carrier swears he lit it at Aurenhold and guarded it all the way. — Heard at the Keystone."
+    },
+    {
+      "number": 2,
+      "title": "The child in the Thornwood.",
+      "status": "Unresolved",
+      "heard": "Heard at Thornrest's longhouse",
+      "text": "Unresolved. A human child walked out of the wood last spring holding a lantern that has not gone out since. Warden-Prime Alyss found her, and has said nothing since. — Heard at Thornrest's longhouse."
+    },
+    {
+      "number": 3,
+      "title": "Mira Quill's door-handle.",
+      "status": "Unresolved",
+      "heard": "Heard at the Gull & Anchor",
+      "text": "Unresolved. The Vael door in Gullhaven harbour gets heavier every year its salvaged handle is kept inland. Captain Sef charges extra when passengers ask. — Heard at the Gull & Anchor."
+    },
+    {
+      "number": 4,
+      "title": "The mine-cart from the Emberdeep.",
+      "status": "Unresolved",
+      "heard": "Heard at the Last Wall",
+      "text": "Unresolved. A full cart arrived at the surface with nobody pushing; the manifest says it left empty. Marshal Corvath has sealed the shaft and, unusually, declined to explain. — Heard at the Last Wall."
+    },
+    {
+      "number": 5,
+      "title": "Lanterns relight when the King's name is spoken.",
+      "status": "Confirmed",
+      "heard": "",
+      "text": "Confirmed — see Tale I. Wren Halloway said it, at the market cross, and the Quarter relit."
+    },
+    {
+      "number": 6,
+      "title": "The Prince lights lanterns by touch.",
+      "status": "Unresolved",
+      "heard": "Heard everywhere,",
+      "text": "Unresolved — and therefore dangerous. The Lantern Order watches. Duke Cassian's agents, if anyone were asking, also watch. — Heard everywhere, denied in Palace Hill."
+    },
+    {
+      "number": 7,
+      "title": "A moth-count is a war-count.",
+      "status": "Unresolved",
+      "heard": "Heard from Mother Sella's own ment collectors, who now keep",
+      "text": "Unresolved. Where lantern-moths have vanished, the Order says, the Flame's reach has been cut — not blown out. Cut things have cutters. — Heard from Mother Sella's own ment collectors, who now keep ledgers of absences."
+    },
+    {
+      "number": 8,
+      "title": "The Hollow Tower has a new top floor.",
+      "status": "Unresolved",
+      "heard": "Heard at the Falling Star, Highspire",
+      "text": "Unresolved. High Sorcerer Veska's entrance exam asked about a door that did not exist yet. This year's students are advised not to count floors from inside. — Heard at the Falling Star, Highspire."
+    },
+    {
+      "number": 9,
+      "title": "The book writes the road.",
+      "status": "Confirmed",
+      "heard": "",
+      "text": "Confirmed — see Tale II and Tale IV. The Quarter's lantern-book, kept in two hands at the Temple of Aurel, wrote the Dragonspire road lamp by lamp, and then began to walk it upward, an hour ahead of the lighters."
+    },
+    {
+      "number": 10,
+      "title": "The far shore.",
+      "status": "Unresolved",
+      "heard": "Heard at the Gull & Anchor, from Captain Sef, who",
+      "text": "Unresolved. A rumour comes up the Tidewater Coast of a shore beyond the western sea — a kingdom whose king's sigil is a tree entwined with a crown, where a grey lamp burns without heat and a lake shows fates. The Lantern Order sent a lantern-keeper west to ask whether any flame there will not go out; the cog Grey Gull is overdue, and the harbour lamps at Gullhaven lit themselves the night she was a week late. — Heard at the Gull & Anchor, from Captain Sef, who charges extra for mysteries."
+    },
+    {
+      "number": 12,
+      "title": "The man who counted the lamps.",
+      "status": "Unresolved",
+      "heard": "Heard at the Lantern's Rest, from Old Bram, who admits to",
+      "text": "Unresolved. A stranger spent the turn of the month at the Gull & Anchor, papered as a freight consultant, with an accent flat as a table. He bought a harbour clerk's copy of the moth-ledgers for more than a season's wages, asked one question over and over — how long does a lamp take to die? — walked every dark street of Aurenhold and counted them, wrote the count in cipher, and went out on the winter tide. — Heard at the Lantern's Rest, from Old Bram, who admits to nothing."
+    },
+    {
+      "number": 13,
+      "title": "The road keeps itself.",
+      "status": "Unresolved",
+      "heard": "Heard at the Keystone, Stonebridge",
+      "text": "Unresolved. Oil has been taken out of Road-keeper Perrin Ash's storm-store below Highspire each summer for three years — a keg at a time, never more — with old Ironkin coin left under the stone in payment. Perrin has never reported it. He says he was glad somebody was going up. — Heard at the Keystone, Stonebridge."
+    },
+    {
+      "number": 14,
+      "title": "The name is the oil.",
+      "status": "Unresolved",
+      "heard": "Heard in the",
+      "text": "Unresolved — and the Order will not say it aloud. The lamps on the mountain road burn with dry reservoirs and black wicks; the keeper's own book says a lamp takes one speaking of the King's name, that she has spoken it eleven hundred times, and that it is thinner every time. Clerics of Aurel have begun to ask what happens when a name is spent. — Heard in the Temple of Aurel, from a keeper who asked not to be named."
+    },
+    {
+      "number": 15,
+      "title": "The sixty-second lamp.",
+      "status": "Unresolved",
+      "heard": "Heard at the Lantern's Rest; the Order denies it and has doubled",
+      "text": "Unresolved. The temple book has written a lamp that does not exist: the sixty-second, past the mouth of the Barrow, at the head of a stair that goes down and west. Beneath it, in the second hand, one line: light it. No one has built that lamp. Someone has been asked to. — Heard at the Lantern's Rest; the Order denies it and has doubled the temple watch."
+    },
+    {
+      "number": 16,
+      "title": "A lamp in a counting-house.",
+      "status": "Unresolved",
+      "heard": "Heard at the Gull & Anchor, from",
+      "text": "Unresolved. The far-shore entries copied out of the mountain book describe a lamp that burns with no oil, set beside a grey lamp that gives no heat, in a counting-house at a quay they call the Hollow — with a black scale nailed above the beam, and a room of men who will not say what the lamp wants, and a keeper from the west standing in the door with his hat in his hands. — Heard at the Gull & Anchor, from Captain Sef, who has begun leaving a lamp in his window."
+    },
+    {
+      "number": 17,
+      "title": "A door that pays.",
+      "status": "Unresolved",
+      "heard": "",
+      "text": "Unresolved. A lighter's apprentice reports that the door in Gullhaven harbour has begun making sounds at slack water — and that somebody has already offered to pay for it, quietly, in Ashen Marches coin. No one will say whether the coin came up the coast or down it. — Rolled at the Lantern's Rest, seed 412, and pinned by the Keeper."
+    },
+    {
+      "number": 18,
+      "title": "The lamp-penny that died in Council.",
+      "status": "Unresolved",
+      "heard": "Heard at the",
+      "text": "Unresolved. A tax of one bit a hearth to pay for relighting was proposed in the third winter and refused within the hour — the guildspeaker killed it herself so it would be done properly. Half the Old Market still argues the arithmetic. — Heard at the Lantern's Rest, from Old Bram, who admits to nothing (this time about money)."
+    },
+    {
+      "number": 19,
+      "title": "The Duke's silver.",
+      "status": "Unresolved",
+      "heard": "Heard at the Last Wall",
+      "text": "Unresolved. Ashen clan levies at Emberwatch were paid through the winter in Marches silver — a gift, his factor calls it — and Marshal Corvath has begun keeping two columns in her letters: who paid, and who was cheered. — Heard at the Last Wall."
+    },
+    {
+      "number": 20,
+      "title": "A lamp entered as owed.",
+      "status": "Unresolved",
+      "heard": "Heard at the Temple of Aurel, from a keeper who asked not",
+      "text": "Unresolved. The temple book, which now writes the Lantern Quarter an hour ahead of the lighters, entered seventy-one lamps lit, nine paid for in old coin — and one as owed. The Keeper of the Crown Ledger laughed and called it the year's first asset. — Heard at the Temple of Aurel, from a keeper who asked not to be named."
+    }
+  ]
+}

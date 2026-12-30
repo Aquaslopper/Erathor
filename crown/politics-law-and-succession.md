@@ -155,6 +155,10 @@ across the water — which makes the Assize, the loan, and the
 lantern tax matters of foreign policy whether the Council likes it
 or not.
 
+The Order's compiled answer — what the far shore knows of us, and
+where its count is stale — is kept in
+[`../lore/the-far-shore-dossier.md`](../lore/the-far-shore-dossier.md).
+
 *See also: [`treasury-and-finance.md`](treasury-and-finance.md) ·
 [`military-of-erathor.md`](military-of-erathor.md) ·
 [`economy-and-trade.md`](economy-and-trade.md) ·

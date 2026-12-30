@@ -8,7 +8,8 @@ the order they were written. Follow the gold thread:
 3. **[Tale III — The Grey Gull](tale-003-the-grey-gull.md)**
 4. **[Tale IV — The First Lantern Up](tale-004-the-first-lantern-up.md)**
 5. **[Tale V — The Ledger of Lamps](tale-005-the-ledger-of-lamps.md)**
-6. *Your tale here.*
+6. **[Tale VI — The Cipher of the *Grey Gull*](tale-006-the-cipher-of-the-grey-gull.md)**
+7. *Your tale here.*
 
 ## How tales work in this archive
 

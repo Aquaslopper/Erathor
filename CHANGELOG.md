@@ -49,6 +49,24 @@ world itself, dated by the year of its acceptance.*
 - **Tidying** — the Canon Sheet's dates are reconciled with the Chronicle
   (the Ashen War of 87 FY and the second Emberhost rising of 325 FY had
   been written as one).
+- **The codex learns to count itself** — a machine-readable layer is
+  raised in [`data/`](data/README.md): towns, economy, military,
+  people, spells, creatures, factions, quests and rumours,
+  *generated* from the Ledger tool and the scrolls by
+  [`tools/build_codex_data.py`](tools/build_codex_data.py) (the rival
+  kingdom keeps such figures by hand; Erathor computes them, and
+  `--check` proves they are fresh). The Atlas gains search across
+  the whole kingdom, a market-price explorer fed by the data, and a
+  tavern rumour-roller in the browser.
+- **Intelligence** — the freight consultant's cipher is decoded in
+  part ([`lore/the-far-shore-dossier.md`](lore/the-far-shore-dossier.md)):
+  Stormhaven, the Hollow Quay counting-house, Kerrin of the Quays,
+  the Nightscale, the Grey Lamp of Tobin — and the news that the far
+  shore's count of *our* dark streets predates the road up, the
+  Crown Ledger, and the Toll Loan. Their picture is stale; the Order
+  means to keep it so. **Stories** — Tale VI, *The Cipher of the
+  Grey Gull*, is told. See
+  [`stories/tale-006-the-cipher-of-the-grey-gull.md`](stories/tale-006-the-cipher-of-the-grey-gull.md).
 - **The Atlas is repainted as a kingdom** — the Interactive Atlas &
   Codex is rebuilt: a generated plate of Aurenhold under the First
   Flame for the hero, a crest of sun and lantern, a state-of-the-

@@ -84,6 +84,12 @@ mouth).
 - **The far lantern** — the lamp Avran carried. Where it rests, and
   whether the keeper standing in that doorway is Avran himself, is
   *Unresolved*.
+- **The Far-Shore Dossier** — the Order's compiled intelligence on
+  Alderich (Stormhaven, the Hollow Quay counting-house, Kerrin of
+  the Quays, the Nightscale, the Grey Lamp of Tobin, Mirrormere),
+  from the decoded freight-consultant cipher. See
+  [`the-far-shore-dossier.md`](the-far-shore-dossier.md); their count
+  of our dark streets is stale, and the Order means to keep it so.
 
 ## Schools of magic
 
