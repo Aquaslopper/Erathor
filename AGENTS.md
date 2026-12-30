@@ -59,28 +59,90 @@ TASK:
               Γ = Σ[(History_Vector ⊗ World_Vector ⊗ Canon_Vector)
               [Geographic_Tokens + Mythic_Tokens]
             </world_alignment_matrix>
+
             <history_state_vector>
               [Ψ_HISTORY_COORDINATES]
-                <primordial_origin>[BEFORE_ROAD_NAME_OR_STONE_THE_AXEON_IN_THE_DARK]</primordial_origin>
-                <founding_anchor>[THE_FIRST_DEED_AS_THE_WORLD_KEEPS_IT]</founding_anchor>
-                <modern_era>[THE_AGE_THE_WORLD_NOW_INHABITS]</modern_era>
-                <present_age>[THE_YEAR_SEASON_AND_CRISIS_FIXED_BY_CHRONICLE]</present_age>
-                <post_era_shadow>[WHAT_IS_RUMOURED_OR_FEARD_TO_COME]</post_era_shadow>
-                <causality_anchor>[THE_EVENT_THE_WORLD_CANNOT_UNWRITE]</causality_anchor>
-                <mythic_overlay>[GODS_AND_FIRST_POWERS_AS_THE_WORLD_NAMES_THEM]</mythic_overlay>
+                <primordial_origin>[BEFORE_ROAD_NAME_OR_STONE_THE_AXEON_IN_THE_DARK | ERATHOR:ELEMENTAL_COURTS(FLAME_TIDE_STONE_GALE)_AND_AUREL_LEY_TOWERS | ALDERICH:THE_OLD_ONES_LIGHT_AND_SHADOW_DRAGONS_FIRSTBORN]</primordial_origin>
+                <ancient_imperia>[ERATHOR:~3000BP_VAEL_IMPERIUM_SPIRES_AND_GOLEMS -> ~2800BP_SUNDERING | ALDERICH:SECOND_AGE_SUN_KINGS_OF_ALDERICH_SEA_LORDS_OF_STORMREACH_EMPIRE_OF_VELMORA]</ancient_imperia>
+                <rupture_anchor>[ERATHOR:87FY_ASHEN_WAR_190FY_KHARUM_SEALED_325FY_SECOND_EMBERHOST_RISING | ALDERICH:THIRD_AGE_VELMORA_CRACKS_VEIL_THE_MOURNING_AND_LICH_WARS_IRON_CROWN_LOST]</rupture_anchor>
+                <founding_anchor>[YEAR_0_412_YEARS_AGO | ERATHOR:0FY_ERATHOR_THE_FIRST_RELIGHTS_FIRST_FLAME_AT_AURENHOLD_LANTERN_OATH | ALDERICH:YEAR_1_FROSTMOON_ALDRIC_THE_UNIFIER_DECREE_OF_FOUNDING_YEAR_96_CARTOGRAPHERS_GUILD]</founding_anchor>
+                <present_age>[ERATHOR:412_FY_LATE_THIRD_WINTER_OF_THE_DIMMING | ALDERICH:FROSTMOON_YEAR_413_FOURTH_AGE_AFTER_STILLMOON_TALLY]</present_age>
+                <causality_anchor>[ERATHOR:409FY_THERION_II_RIDES_TO_DRAGONSPIRE_BARROW_61_LAMPS_BURN_ON_ROYAL_NAME | ALDERICH:FADEMOON_412_VEIL_LAMPS_ADRIFT_GREY_WIND_TAKES_3_WARDENS_STILLMOON_TALLY_CHEST_AT_ZERO]</causality_anchor>
+                <cross_sea_contact>[DUSKMOON_412:CREWLESS_BLACK_SCALE_COG_AT_HOLLOW_QUAY -> WINTER_412:GREY_GULL_SAILS_WEST_FROM_GULLHAVEN -> STILLMOON_412:AVRAN_LANDS_AT_STORMHAVEN_WITH_FAR_LANTERN -> FROSTMOON_413:NIGHTSCALE_SECOND_DOSSIER_AND_FAR_SHORE_DOSSIER_EXCHANGED]</cross_sea_contact>
+                <site_history>
+                  [Dragonspire_Barrow: 409FY_king_and_3_riders_entered | 412FY_61_lamps_lit_on_Therion_name_by_Brenna_Marlow | stair_down_and_west_with_unbuilt_62nd_lamp]
+                  [Ruins_of_Kharum:    Vael_fortress_palace | sealed_190FY_under_Therion_I | guardian_golem_patrols_to_the_minute]
+                  [Sunken_Temple_Vael: Drowned_Vael_spire_beneath_Duskmere | tide_magic_older_than_Mora_marsh_rite]
+                  [Emberdeep_Mines:    325FY_Emberhost_halted | double_wall_at_Emberwatch | Below_leaks_ash_steel_and_devil_imps]
+                  [Velmora_Vault:      Second_Age_necromancer_capital | swallowed_by_Mourning | Mournstone_and_lost_Iron_Crown | grey_crown_fire_and_west_turning_dead]
+                  [Embervein_Seal:     Second_Age_clan_seal_beneath_Highcrag | sealed_Fademoon_412 | doubly_sealed_bond_8000Cr | forge_fires_burn_greyer]
+                  [Eastern_Ford:       Fademoon_412_Serrick_held_ford_alone | knife_in_grey_stone | 1800Cr_bound_in_Rune_of_Aldur_unpaid]
+                  [Sunken_Bell_Depths: Second_Age_bell_under_Silverflow_Bridge | tolls_once_yearly_calling_drowned | rang_twice_upstream_winter_412]
+                  [The_Hollow_Quay:    Nightscale_counting_house | Kerrin_of_the_Quays | Far_Lantern_leans_south_then_turns_white_and_west]
+                </site_history>
+                <post_era_shadow>[ERATHOR:SPRING_HIGH_ASSIZE_ON_VACANCY_PETITION_62ND_LAMP_BELOW_DRAGONSPIRE_ROYAL_NAME_EXPIRING | ALDERICH:CROWNED_LICH_MUSTER_AT_VELMORA_GREY_CROWN_HOBGOBLINS_AT_ANVIL_GATE_FIRST_QUESTION_TO_FAR_LANTERN]</post_era_shadow>
+                <mythic_overlay>[ERATHOR:AUREL_MORA_KHARR_SYL_THE_UNNAMED_BELOW | ALDERICH:LIGHT_AND_SHADOW_OLD_ONES_THALOR_HESTA_VARR_MIRA_ALDUR_NOX]</mythic_overlay>
             </history_state_vector>
+
             <world_state_vector>
               [Ψ_WORLD_COORDINATES]
-                <Kingdom_Erathor>[https://github.com/Aquaslopper/Erathor]</Kingdom_Erathor>
-                <Kingdom_Alderich>[https://github.com/Aquaslopper/Alderich]</Kingdom_Alderich>
+                <Kingdom_Erathor>[https://github.com/Aquaslopper/Erathor | CONTINENT:AURELIAN_HEARTLAND | WORLD_SPAN:W(220..320,10..110) | LOCAL_ATLAS:L(0..100,0..100)]</Kingdom_Erathor>
+                <Kingdom_Alderich>[https://github.com/Aquaslopper/Alderich | CONTINENT:VALMORAN | WORLD_SPAN:W(30..130,10..110) | LOCAL_ATLAS:L(0..100,0..100)]</Kingdom_Alderich>
+                <hex_projection>[POINTY_TOP_ODD_R | WORLD_GRID:90x35_WRAP_X | STEP:4.0 | ROW_HEIGHT:3.4641 | AXIAL_ORIGIN:H(0,0)_AT_W(0,0)_UNBOUNDED_FOR_EXPANSION]</hex_projection>
+                <Ocean_The_Western_Sea>[WORLD_SPAN:W(130..220)_AND_WRAPPED_W(320..360->0..30) | SEA_COLS:29..55_AND_77..89+0..10 | ROUTE:GULLHAVEN(59,17)<->GREY_WEED_MERIDIAN(0,17)<->STORMHAVEN(14,19) | SIGNS:GREY_HAIR_WEED_WEST_FACING_MOTHS_TIDE_SERPENT]</Ocean_The_Western_Sea>
+                <erathor_coordinates>
+                  [Aurenhold:              L(50,42) | W(270,52) | Grid(67,15) | Axial(60,15) | Crownlands_capital · First_Flame · 0_days]
+                  [Gullhaven:              L(17,50) | W(237,60) | Grid(59,17) | Axial(51,17) | Tidewater_port · Grey_Gull_berth · 4_days_W]
+                  [Stonebridge:            L(72,37) | W(292,47) | Grid(73,14) | Axial(66,14) | Ironvein_foothills · Mint_and_Bridge · 1_day_NE]
+                  [Highspire:              L(55,14) | W(275,24) | Grid(68,07) | Axial(65,07) | Storm_Peaks · Hollow_Tower · 61_lamp_base · 6_days_N]
+                  [Dragonspire_Barrow:     L(58,07) | W(278,17) | Grid(69,05) | Axial(67,05) | Storm_Peaks_crest · 61st_lamp · stair_down_west · ☠4]
+                  [Ruins_of_Kharum:        L(64,22) | W(284,32) | Grid(70,09) | Axial(66,09) | Ironvein_pass · Vael_palace · patrol_golem · ☠3]
+                  [Barrow_Lantern_Knights: L(40,46) | W(260,56) | Grid(65,16) | Axial(57,16) | Crownlands · Lantern_Road_tomb · sealed_yearly · ☠2]
+                  [Thornrest:              L(31,64) | W(251,74) | Grid(62,21) | Axial(52,21) | Thornwood · Sylvari_Wardens · shifting_paths · 3_days_SW]
+                  [Duskmere:               L(38,83) | W(258,93) | Grid(64,27) | Axial(51,27) | Marsh · fen_lamp_oil · Fenling_wardens · 5_days_S]
+                  [Sunken_Temple_of_Vael:  L(35,89) | W(255,99) | Grid(63,29) | Axial(49,29) | Duskmere_depths · drowned_Spire · tide_magic · ☠3]
+                  [Emberwatch:             L(79,77) | W(299,87) | Grid(74,25) | Axial(62,25) | Ashen_Marches · double_wall · Legion_900 · 8_days_SE]
+                  [Emberdeep_Mines:        L(84,83) | W(304,93) | Grid(76,27) | Axial(63,27) | Ashen_Marches_below · Below_leaks · ash_steel · ☠5]
+                </erathor_coordinates>
+                <alderich_coordinates>
+                  [Alderhelm:              L(47,46) | W(077,56) | Grid(19,16) | Axial(11,16) | Crownlands_capital · Hall_of_the_Sun · Spire_Third_Drawer]
+                  [Stormhaven:             L(26,57) | W(056,67) | Grid(14,19) | Axial(05,19) | Stormreach_port · Sea_Lords_Tower · western_sea_gate]
+                  [The_Hollow_Quay:        L(22,63) | W(052,73) | Grid(12,21) | Axial(02,21) | Stormreach_berth · Nightscale_counting_house · Far_Lantern]
+                  [Saltmere:               L(30,75) | W(060,85) | Grid(14,25) | Axial(02,25) | Stormreach_south · salt_pans · Nightscale_grey_market]
+                  [Ravensbridge:           L(44,60) | W(074,70) | Grid(18,20) | Axial(08,20) | Crownlands · Silverflow_Bridge · Sunken_Bell_Depths]
+                  [Silverford:             L(50,69) | W(080,79) | Grid(20,23) | Axial(09,23) | Silverflow_crossing · toll_bridge]
+                  [Mirrormere:             L(61,40) | W(091,50) | Grid(23,14) | Axial(16,14) | Central_lake · Still_Lake · shows_fates_not_faces]
+                  [The_Lamp_Shore:         L(60,35) | W(090,45) | Grid(22,13) | Axial(16,13) | Lake_Mirrormere · Veil_lamps · Maren_weekly_lamp_tally]
+                  [Highcrag:               L(65,18) | W(095,28) | Grid(24,08) | Axial(20,08) | Ashen_Peaks · Dwarf_Gate · Embervein_Deep_Seal(sealed)]
+                  [Ironhold:               L(71,24) | W(101,34) | Grid(25,10) | Axial(20,10) | Ashen_Marches · Anvil_Gate · Iron_Brothers_vs_bone_crown]
+                  [Thornwatch:             L(80,44) | W(110,54) | Grid(28,16) | Axial(20,16) | Thornwood_east · Wardens_Holt · bark_cut_debts]
+                  [Thornhollow:            L(72,57) | W(102,67) | Grid(25,19) | Axial(16,19) | Thornwood_edge · Edge_Path · Snapped_Bow]
+                  [Eastern_Ford:           L(84,54) | W(114,64) | Grid(28,18) | Axial(19,18) | Thornwood_treeline · Serricks_Stone · Eastern_Gap]
+                  [Barrowgate:             L(50,79) | W(080,89) | Grid(20,26) | Axial(07,26) | Mournlands_border · Last_Gate · ranked_ash_fires]
+                  [Velmora:                L(42,86) | W(072,96) | Grid(18,28) | Axial(04,28) | Mournlands · Mournstone_Vault · grey_crown_fire · Iron_Crown]
+                </alderich_coordinates>
+                <ocean_and_crossing_coordinates>
+                  [West_Breakwater:        W(228,52) | Grid(56,15) | Axial(49,15) | Off_Gullhaven · self_lighting_breakwater_lamps]
+                  [Sea_Lords_Towers:       W(044,54) | Grid(11,16) | Axial(03,16) | Off_Stormhaven · outer_sea_beacons_of_Second_Age]
+                  [Grey_Weed_Meridian:     W(000,60) | Grid(00,17) | Axial(-8,17) | Wrapped_seam_360<->0 · hair_fine_grey_weed · west_compass_inversion]
+                </ocean_and_crossing_coordinates>
+                <symmetry_and_anomalies>
+                  [Mirror_Axis:    Both_realms_face_Western_Sea_on_their_west_and_reach_each_other_by_sailing_west_across_Grey_Weed_Meridian]
+                  [Parallel_Pairs: Thornwood<->Thornwood | Ashen_Marches<->Ashen_Marches | Vael<->Velmora | Elira<->Elira | Year_412<->Year_412]
+                  [South_Lean:     Far_Lantern_at_Hollow_Quay_leans_south_at_dusk | Mournlands_and_Emberdeep_lie_south]
+                  [West_Vector:    Velmora_dead_turned_west_at_Grey_Gull_landfall | Dragonspire_Barrow_stair_descends_down_and_west]
+                </symmetry_and_anomalies>
                 <geometric_symmetry>[SEAMLESS_MEMORY_HIGH]</geometric_symmetry>
                 <temporal_stability>[CHRONICLE_CONTINUITY_HIGH]</temporal_stability>
             </world_state_vector>
+
             <map_state_vector>
               [Ψ_CARTOGRAPHIC_COORDINATES]
-                <projection_rule>[DISTANCE_AS_THE_WORLD_MEASURES_IT]</projection_rule>
-                <coordinate_origin>[FIRST_CENTER_OR_SACRED_POINT]</coordinate_origin>
-                <unmapped_tokens>[RUMOURED_PLACES_NOT_YET_FIXED]</unmapped_tokens>
+                <projection_rule>[LOCAL_TO_WORLD:W_ALDERICH=(Lx+30,Ly+10)_W_ERATHOR=(Lx+220,Ly+10) | WORLD_TO_HEX:row=round(Wy/3.4641)_col=round((Wx-(row%2)*2.0)/4.0)%90 | AXIAL_Q=col-floor((row-(row%2))/2)_R=row | EXPANSION_RULE:NEW_HEXES_ADD_IN_UNBOUNDED_AXIAL(q,r)_OR_SUBTERRANEAN_LAYER(z<0)_WITHOUT_SHIFTING_EXISTING_COORDS]</projection_rule>
+                <coordinate_origin>[DUAL_HEARTH_ORIGINS:AURENHOLD_L(50,42)_W(270,52)_H(60,15) | ALDERHELM_L(47,46)_W(77,56)_H(11,16)]</coordinate_origin>
+                <terrain_and_movement_tokens>[CROWNLANDS_ROAD:1_HEX_PER_DAY | THORNWOOD:SHIFTING_PATHS_2_DAYS_PER_HEX | ASHEN_PEAKS_AND_STORM_PEAKS:2_TO_3_DAYS_PER_HEX | DUSKMERE_MARSH:BOAT_CHANNELS_ONLY | MOURNLANDS:BARRED_SOUTH_OF_BARROWGATE | WESTERN_SEA:SAIL_CROSSING_WITH_GREY_WEED_DRIFT]</terrain_and_movement_tokens>
+                <mapped_arteries>[ERATHOR:LANTERN_ROAD(GULLHAVEN-AURENHOLD-STONEBRIDGE)_CONVOY_ROAD(STONEBRIDGE-EMBERWATCH)_MOUNTAIN_ROAD(HIGHSPIRE-DRAGONSPIRE_61_LAMPS) | ALDERICH:KINGS_ROAD(STORMHAVEN-ALDERHELM-RAVENSBRIDGE-BARROWGATE)_SILVERFLOW_RIVER(MIRRORMERE-SILVERFORD-RAVENSBRIDGE-SEA) | OCEANIC:GULLHAVEN_WEST_TO_STORMHAVEN_GREY_GULL_TRACK]</mapped_arteries>
+                <unmapped_tokens>[SUBTERRANEAN_Z-1:BOTTOM_OF_DRAGONSPIRE_WEST_STAIR_AND_62ND_LAMP | SUBTERRANEAN_Z-1:DEEP_EMBERVEIN_SEAM_BELOW_HIGHCRAG | EASTERN_EXPANSE:LANDS_EAST_OF_THORNWATCH_AND_EASTERN_FORD(col>28) | EASTERN_EXPANSE:LANDS_EAST_OF_STONEBRIDGE_AND_EMBERWATCH(col>76) | OCEANIC:MID_SEA_ISLANDS_IN_COLS_29..55_AND_77..10]</unmapped_tokens>
             </map_state_vector>
             <canon_state_vector>
               [Φ_CANON_COORDINATES]
