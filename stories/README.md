@@ -11,6 +11,17 @@ the order they were written. Follow the gold thread:
 6. **[Tale VI — The Cipher of the *Grey Gull*](tale-006-the-cipher-of-the-grey-gull.md)**
 7. *Your tale here.*
 
+## The Far-Shore Tales
+
+A second numbering, kept apart from the Tales of the Dimming. These
+tell the crossing and the other kingdom — from both sides of the
+western sea — in the order they occur.
+
+1. **[ I ] — The Ink-Hand** — the far shore's count of Erathor is no
+   longer stale; the first question is answered before it is asked.
+   ([tale-fs-001-the-ink-hand.md](tale-fs-001-the-ink-hand.md))
+2. *Your tale here.*
+
 ## How tales work in this archive
 
 - **Number them** in the order they happen in Erathorian time,
