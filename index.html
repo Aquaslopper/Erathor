@@ -129,6 +129,7 @@
   <ul>
     <li><a href="#map">Atlas</a></li>
     <li><a href="#towns">Towns</a></li>
+    <li><a href="#crown">The Crown</a></li>
     <li><a href="#codex">Codex</a></li>
     <li><a href="#tale">The Tale</a></li>
     <li><a href="#quests">Quest Board</a></li>
@@ -224,27 +225,80 @@
       <article class="card"><div class="kind">Capital · Crownlands</div><h3>🏰 Aurenhold</h3>
         <p>City of Lanterns, founded around the First Flame. Palace Hill, the Lantern Quarter,
         and the great guildhalls (Levels 1–5).</p>
+        <p><b>Trade &amp; garrison:</b> the Crown Counting-House and the guild halls; Lantern Watch, 300; household knights, 120.</p>
         <p class="rumour">“Rooms, soup, and a light that will probably last the night.” — the Lantern's Rest</p></article>
       <article class="card"><div class="kind">Port · Tidewater</div><h3>🌊 Gullhaven</h3>
         <p>The starting town. Salt air, gulls, and customs officers who can be reasoned with.
         Tide guild to Lv. 2, Gale to Lv. 1.</p>
+        <p><b>Trade &amp; garrison:</b> salt, fish, leather, west goods out; grain in. Customs 36,000 lanterns a year; harbour watch, 220.</p>
         <p class="rumour">“The tide brought in a Vael door last Tuesday. It was shut. It is shut still.”</p></article>
       <article class="card"><div class="kind">Bridge-town · Ironvein</div><h3>🌉 Stonebridge</h3>
         <p>A bridge older than the kingdom that no flood has ever moved. Ironkin steelworks;
         Stone guildhall to Lv. 3.</p>
+        <p><b>Trade &amp; garrison:</b> steel, tools, mint coin out; grain southbound in. Tolls 19,500 a year; bridge garrison 180.</p>
         <p class="rumour">“The Feast flame never arrived this year. Carriers don't lie about fire.”</p></article>
       <article class="card"><div class="kind">Marsh town · Duskmere</div><h3>🐸 Duskmere</h3>
         <p>Boardwalks, black water, and priests of Mora who baptize the dead as carefully as
         the living. Fenling boats only.</p>
+        <p><b>Trade &amp; garrison:</b> fen lamp-oil — the kingdom's lanterns burn it — boats and poultices out. Channel wardens, 140.</p>
         <p class="rumour">“Something has been rearranging the channels. The Temple blames us.”</p></article>
       <article class="card"><div class="kind">Academy town · Storm Peaks</div><h3>🔭 Highspire</h3>
         <p>In the shadow of the Hollow Tower. The Conclave Academy teaches all seven schools
         to Lv. 5 — if you survive the entrance humiliation.</p>
+        <p><b>Trade &amp; garrison:</b> sorcerers, spell components and books out; grain and boots in. Storm-lamp signal watch, 60.</p>
         <p class="rumour">“The Tower's top floor has a door this year. Last year there were four.”</p></article>
       <article class="card"><div class="kind">Frontier · Ashen Marches</div><h3>🌋 Emberwatch</h3>
         <p>Miners, legionaries, and clan warriors beside the only frontier where the enemy is
         underneath. Strong doors. Stronger ale.</p>
+        <p><b>Trade &amp; garrison:</b> ash-steel and brimstone out; grain in — two months in store. Legion core 900, Marshal Una Corvath.</p>
         <p class="rumour">“The Emberdeep sent up a mine-cart, full, with nobody pushing.”</p></article>
+    </div>
+  </section>
+
+  <!-- ============ THE CROWN ============ -->
+  <section id="crown">
+    <div class="kicker">Economy · Treasury · Host · Council</div>
+    <h2>The Crown — How the Kingdom Runs</h2>
+    <p class="intro">A kingdom that shines from outside but is empty inside will never grow.
+    These are the institutions that feed Erathor, pay for it, defend it, and argue — lawfully,
+    with figures — over who may do each. Solvent on the year, starved in the winter: that is
+    the plot. Full scrolls in <a href="crown/README.md"><code>crown/</code></a>, and the same
+    figures run in <a href="tools/crown_ledger.py"><code>tools/crown_ledger.py</code></a>.</p>
+    <div class="towns">
+      <article class="card"><div class="kind">Coin · Prices · Guilds</div><h3>🪙 Economy &amp; Trade</h3>
+        <p>Flames, lanterns and bits struck at Stonebridge under Ironkin assay. Grain flows south,
+        fen lamp-oil flows to the light, steel flows everywhere — and Emberwatch pays winter prices for all three.</p>
+        <p class="rumour"><a href="crown/economy-and-trade.md">crown/economy-and-trade.md →</a></p></article>
+      <article class="card"><div class="kind">Taxes · Tolls · Debt</div><h3>💰 Treasury &amp; Finance</h3>
+        <p>Received 197,500 lanterns, spent 190,500 in 412 FY — and a strongbox of only 24,000 when winter
+        runs 13,840 short. The Ironkin Toll Loan is signed, audit clause and all.</p>
+        <p class="rumour"><a href="crown/treasury-and-finance.md">crown/treasury-and-finance.md →</a></p></article>
+      <article class="card"><div class="kind">Garrisons · Levies · Cogs</div><h3>⚔️ The Host of Erathor</h3>
+        <p>A paid core of 1,920 — Lantern Watch, knights, town garrisons, Fenling wardens, 900 legionaries
+        at Emberwatch — behind them the fyrd, the clans, the Wardens, and the Free Companies.</p>
+        <p class="rumour"><a href="crown/military-of-erathor.md">crown/military-of-erathor.md →</a></p></article>
+      <article class="card"><div class="kind">Regency · Charters · Assize</div><h3>👑 Politics, Law &amp; Succession</h3>
+        <p>Queen-Regent Elira rules for a nine-year-old who lights lamps by touch. Duke Cassian's case goes
+        to the High Assize of Aurel in the spring — seven judges, one missing king, every contract re-read.</p>
+        <p class="rumour"><a href="crown/politics-law-and-succession.md">crown/politics-law-and-succession.md →</a></p></article>
+    </div>
+
+    <div class="codex" style="margin-top:20px">
+      <h3>The Crown Ledger — turn the seasons</h3>
+      <p><em>Choose a season. The strongbox opens winter with 24,000 lanterns (1,200 flames) — under two
+      months of the kingdom's spending. Taxes arrive at harvest; soldiers are paid every month; the lanterns
+      burn fastest in the longest nights.</em></p>
+      <div class="tabs" role="tablist" aria-label="Season">
+        <button class="tabbtn ledger-season active" data-season="Winter" type="button">❄ Winter</button>
+        <button class="tabbtn ledger-season" data-season="Spring" type="button">🌱 Spring</button>
+        <button class="tabbtn ledger-season" data-season="Summer" type="button">☀ Summer</button>
+        <button class="tabbtn ledger-season" data-season="Autumn" type="button">🍂 Autumn</button>
+      </div>
+      <div id="ledgerOut" aria-live="polite"></div>
+      <p style="font-size:.92rem">Computed from the same tables as
+      <a href="tools/crown_ledger.py"><code>python3 tools/crown_ledger.py budget</code></a> ·
+      <a href="crown/treasury-and-finance.md">the Treasury scroll</a> ·
+      <a href="stories/tale-005-the-ledger-of-lamps.md">Tale V — The Ledger of Lamps</a></p>
     </div>
   </section>
 
@@ -396,6 +450,24 @@
       it, in Wren's own hand, an hour before she read it: <em>light it</em>.</p>
       <p><a class="btn" href="stories/tale-004-the-first-lantern-up.md">Read the full tale →</a></p>
     </div>
+    <div class="kicker" style="margin-top:30px">Tale V · Palace Hill, 412 FY, third winter</div>
+    <h2>The Ledger of Lamps</h2>
+    <div class="tale">
+      <p>The Council of the Ledger met in the room on Palace Hill where the maps are kept,
+      because the maps are warm — and Petra Vale, Keeper of the Crown Ledger, laid money over
+      geography in columns that were not kind. Nine thousand eight hundred and seventy-five
+      flames received; nine thousand five hundred and twenty-five spent. A surplus — and a
+      strongbox of twelve hundred flames when winter runs thirteen thousand lanterns short.</p>
+      <p>Ser Corwin Hale spoke for the nine hundred legionaries at Emberwatch, paid in full or
+      not at all. Guildspeaker Mabs Till killed the lantern tax in order that it would be done
+      properly. Mother Sella read the old rule aloud — <em>no living royal name is spoken to a
+      wick</em> — and the Queen-Regent said she had heard it. The Duke's factor laid his master's
+      silver gift on the table beside the columns, priced at one spring Assize.</p>
+      <p>Elira refused the tax, signed the Ironkin Toll Loan with its audit clause, doubled the
+      grain convoy south — and set no day for the Assize. That night the temple book entered
+      seventy-one lamps lit, nine paid for in old coin, and one as <em>owed</em>.</p>
+      <p><a class="btn" href="stories/tale-005-the-ledger-of-lamps.md">Read the full tale →</a></p>
+    </div>
   </section>
 
   <!-- ============ QUESTS ============ -->
@@ -421,6 +493,10 @@
         <p>Past the Barrow's mouth the stair goes down and west. The book asks for a lamp that does not exist. Somebody must build it.</p><p class="reward">Reward: the road that does not end here.</p></article>
       <article class="quest"><span class="no">No. 8</span><h3>The freight consultant</h3>
         <p>A stranger paid for our moth-ledgers, counted every dark street in Aurenhold, and ciphered the count for a master across the sea. Keep an eye on Alderich.</p><p class="reward">Reward: knowing what they think they know of us.</p></article>
+      <article class="quest"><span class="no">No. 9</span><h3>Ride the grain convoy south</h3>
+        <p>Emberwatch holds two months of stores. The eight-day convoy is doubled. Ride it, guard it, or watch who rides it unguarded.</p><p class="reward">Reward: the wall, fed.</p></article>
+      <article class="quest"><span class="no">No. 10</span><h3>The spring Assize</h3>
+        <p>Seven judges, a vacancy petition, a nine-year-old who lights lamps by touch. Sit in the court, or outside it.</p><p class="reward">Reward: a ruling the kingdom cannot unwrite.</p></article>
     </div>
   </section>
 
@@ -436,6 +512,7 @@
       <div class="ev"><span class="yr">409 FY</span><p><b>King Therion II</b> enters the Dragonspire Barrow and does not return.</p></div>
       <div class="ev"><span class="yr">412 FY</span><p><b>The far shore.</b> Word comes of a kingdom beyond the western sea; the <i>Grey Gull</i> sails from Gullhaven with a lantern of the Lantern Quarter and is overdue.</p></div>
       <div class="ev"><span class="yr">412 FY · third winter</span><p><b>The road up.</b> The temple book walks the sixty-one lamps of the mountain road upward. The road is found kept, the lamps are found to burn on the King's name, and the Barrow's mouth opens on a stair going down and west.</p></div>
+      <div class="ev"><span class="yr">412 FY · third winter</span><p><b>The Council of the Ledger.</b> The Regency sits on money: lantern tax refused, Ironkin Toll Loan signed, Emberwatch convoy doubled — and the temple book enters a lamp as <em>owed</em>.</p></div>
       <div class="ev"><span class="yr">409–412 FY</span><p><b>The Dimming.</b> Aurenhold's lanterns die, street by street. <em>The present year.</em></p></div>
     </div>
   </section>
@@ -452,31 +529,31 @@
   const TOWNS = {
     aurehold:{name:"Aurenhold", tag:"Capital · The Crownlands", danger:"Politics ☠☠☠",
       text:"City of Lanterns, founded 412 years ago around the tower where Erathor the First relit the First Flame. White walls — and a hundred street-lanterns that burned without oil. Until three years ago.",
-      list:["Temple of Aurel — the First Flame burns visibly lower","Great guildhalls to Lv. 5 (Tide to Lv. 3)","Inn: the Lantern's Rest — the city's best eavesdropping"],
+      list:["Temple of Aurel — the First Flame burns visibly lower","Great guildhalls to Lv. 5 (Tide to Lv. 3)","Inn: the Lantern's Rest — the city's best eavesdropping","Trade: Crown Counting-House & guild halls; grain and fen oil in","Garrison: Lantern Watch 300 · household knights 120"],
       price:"The Dimming began here, street by street."},
     gullhaven:{name:"Gullhaven", tag:"Port · Tidewater Coast", danger:"Smugglers ☠☠",
       text:"The starting town. Salt air, gulls, and customs officers who can be reasoned with. Where most parties begin, smuggled goods end, and honest work is briefly considered.",
-      list:["Inn: the Gull & Anchor — “No questions. Clean sheets.”","Guildhall: Tide Lv. 2, Gale Lv. 1 · Shrine of Mora","Captain Sef's ferry — extra for mysteries"],
+      list:["Inn: the Gull & Anchor — “No questions. Clean sheets.”","Guildhall: Tide Lv. 2, Gale Lv. 1 · Shrine of Mora","Captain Sef's ferry — extra for mysteries","Trade: salt, fish, west goods out; grain in — customs 36,000 lanterns/yr","Garrison: harbour watch & marines 220 · the harbour chain"],
       price:"A Vael door came in with the tide. It is shut still. The Grey Gull went out past the breakwater with a lantern of the Lantern Quarter, and is overdue."},
     thornrest:{name:"Thornrest", tag:"Grove-town · The Thornwood", danger:"The Wood ☠☠☠",
       text:"The Sylvari grove-town at the forest's heart — reached, if at all, by following a Warden, in daylight, politely. Humans are a recent weather event here.",
-      list:["Guests' Longhouse — “Guests. That is the courtesy word.”","No guildhall: druidic teaching, for Wardens only","Woodcraft beyond price; poison beyond purchase"],
+      list:["Guests' Longhouse — “Guests. That is the courtesy word.”","No guildhall: druidic teaching, for Wardens only","Woodcraft beyond price; poison beyond purchase","Trade: treaty barter — iron & salt in; no Crown tax, no Crown garrison"],
       price:"A child walked out of the wood with a lantern that has not gone out since."},
     stonebridge:{name:"Stonebridge", tag:"Bridge-town · Ironvein Foothills", danger:"Debts ☠☠",
       text:"Built around a bridge older than the kingdom that no flood has ever moved. Ironkin steel, ropewalks, and outfitters for the mountains.",
-      list:["Inn: the Keystone — soup like mortar, welcome like family","Guildhall: Stone Lv. 3 · Shrine of Kharr","Master Tolka Ironvein — names every stone, will not discuss one of them"],
+      list:["Inn: the Keystone — soup like mortar, welcome like family","Guildhall: Stone Lv. 3 · Shrine of Kharr","Master Tolka Ironvein — names every stone, will not discuss one of them","Trade: steel & mint coin out; grain southbound in — tolls 19,500/yr","Garrison: bridge garrison 180 · Ironkin bridge guard 80 (Council-paid)"],
       price:"This year's Feast flame arrived unlit. The carrier still swears he lit it."},
     highspire:{name:"Highspire (Spirefall)", tag:"Academy town · Storm Peaks", danger:"Study ☠☠☠",
       text:"A wind-scoured town beneath the Hollow Tower, built for students who will not survive the term in statistically encouraging numbers.",
-      list:["The Conclave Academy — all seven schools to Lv. 5","Best spell-component seller in the kingdom; boots, constantly","High Sorcerer Veska grades essays and omens alike"],
+      list:["The Conclave Academy — all seven schools to Lv. 5","Best spell-component seller in the kingdom; boots, constantly","High Sorcerer Veska grades essays and omens alike","Trade: sorcerers & spell components out; grain and boots in","Garrison: storm-lamp signal watch 60"],
       price:"The Tower's top floor changes. Do not count the floors from inside."},
     duskmere:{name:"Duskmere", tag:"Marsh town · The Duskmere", danger:"Black water ☠☠☠",
       text:"A town on stilts: boardwalks, frog-legs, Fenling boats, and priests of Mora who baptize the dead as carefully as the living.",
-      list:["Inn: the Fenlight — marsh-fire windows; no refunds if the light follows you home","Temple of Mora · Body & Tide guildhalls, Lv. 2","Widow Fen's boats — twice as many guides as living guides"],
+      list:["Inn: the Fenlight — marsh-fire windows; no refunds if the light follows you home","Temple of Mora · Body & Tide guildhalls, Lv. 2","Widow Fen's boats — twice as many guides as living guides","Trade: fen lamp-oil, boats, poultices out; grain and iron in","Garrison: Fenling channel wardens 140"],
       price:"Something has been rearranging the channels. The Sunken Temple is blamed."},
     emberwatch:{name:"Emberwatch", tag:"Frontier town · Ashen Marches", danger:"The Below ☠☠☠☠",
       text:"The town that watches the volcano: miners, legionaries, and clan warriors living beside the only frontier where the enemy is underneath.",
-      list:["Inn: the Last Wall — strong doors, stronger ale","Spirit & Flame guildhalls Lv. 2 · garrison shrine","Marshal Una Corvath — holds the wall and the town's patience"],
+      list:["Inn: the Last Wall — strong doors, stronger ale","Spirit & Flame guildhalls Lv. 2 · garrison shrine","Marshal Una Corvath — holds the wall and the town's patience","Trade: ash-steel & brimstone out; grain in — 2 months in store","Garrison: Emberwatch Legion core 900 · clan levies to 1,800"],
       price:"A mine-cart arrived from the Emberdeep full, with nobody pushing."}
   };
   const panel = document.getElementById('townPanel');
@@ -491,13 +568,82 @@
   markers.forEach(m => m.addEventListener('click', () => show(m.dataset.town)));
   show('aurehold');
 
-  document.querySelectorAll('.tabbtn').forEach(btn => {
+  document.querySelectorAll('.tabbtn[data-pane]').forEach(btn => {
     btn.addEventListener('click', () => {
-      document.querySelectorAll('.tabbtn').forEach(b => b.classList.toggle('active', b === btn));
+      document.querySelectorAll('.tabbtn[data-pane]').forEach(b => b.classList.toggle('active', b === btn));
       document.querySelectorAll('.codex .pane').forEach(p =>
         p.classList.toggle('active', p.id === 'pane-' + btn.dataset.pane));
     });
   });
+
+  /* ---------- the Crown Ledger (mirrors tools/crown_ledger.py) ---------- */
+  const LEDGER_REVENUE = [
+    ["Hearth-and-land tax, Crownlands direct", 84000],
+    ["Gullhaven customs and port dues", 36000],
+    ["Mint seigniorage and Ironvein royalty", 21000],
+    ["Lantern Road & Stonebridge bridge tolls", 19500],
+    ["Guild charters, market tolls, assize fines", 13500],
+    ["Marches land tax & ash-steel royalty (received)", 9000],
+    ["Duskmere channel & reed-bed dues", 6500],
+    ["Feast of First Light collections", 5000],
+    ["Thornwood treaty (in kind)", 3000]
+  ];
+  const LEDGER_EXPENSES = [
+    ["Road garrisons, town watches, Lantern Watch", 46000],
+    ["Emberwatch subsidy — wall & Legion core", 41000],
+    ["Lantern Order grant — oil, lighters, double watches", 28000],
+    ["Ironkin debt service", 23000],
+    ["Granaries, roads, bridge & lantern-post upkeep", 15000],
+    ["Harbour watch & the two Crown cogs", 13000],
+    ["Court, Council, High Assize & messengers", 11500],
+    ["Muster retainers & the Free Companies", 9500],
+    ["Diplomacy, Thornwood gifts, far-shore inquiry", 3500]
+  ];
+  const LEDGER_SHARE_IN = {Winter:.20, Spring:.20, Summer:.24, Autumn:.36};
+  const LEDGER_SHARE_OUT = {Winter:.28, Spring:.24, Summer:.24, Autumn:.24};
+  const LEDGER_ORDER = ["Winter","Spring","Summer","Autumn"];
+  const LEDGER_OPENING = 24000;
+  const ledgerNum = n => Math.round(n).toLocaleString('en-GB');
+  const ledgerFmt = n => {
+    const neg = n < 0; let bits = Math.round(Math.abs(n) * 10);
+    const flames = Math.floor(bits / 200); const rem = bits % 200;
+    const lanterns = Math.floor(rem / 10); const b = rem % 10;
+    const parts = [];
+    if (flames) parts.push(flames.toLocaleString('en-GB') + (flames === 1 ? ' flame' : ' flames'));
+    if (lanterns) parts.push(lanterns.toLocaleString('en-GB') + (lanterns === 1 ? ' lantern' : ' lanterns'));
+    if (b || !parts.length) parts.push(b + (b === 1 ? ' bit' : ' bits'));
+    return (neg ? '−' : '') + parts.join(' + ');
+  };
+  function ledgerSeason(season){
+    const inc = LEDGER_REVENUE.map(([name,v]) => [name, v * LEDGER_SHARE_IN[season]]);
+    const out = LEDGER_EXPENSES.map(([name,v]) => [name, v * LEDGER_SHARE_OUT[season]]);
+    const tin = inc.reduce((s,r) => s + r[1], 0), tout = out.reduce((s,r) => s + r[1], 0);
+    const yearIn = LEDGER_REVENUE.reduce((a,r) => a + r[1], 0);
+    const yearOut = LEDGER_EXPENSES.reduce((a,r) => a + r[1], 0);
+    let strongbox = LEDGER_OPENING;
+    for (const s of LEDGER_ORDER){
+      strongbox += yearIn * LEDGER_SHARE_IN[s] - yearOut * LEDGER_SHARE_OUT[s];
+      if (s === season) break;
+    }
+    return {inc, out, tin, tout, balance: tin - tout, strongbox};
+  }
+  function renderLedger(season){
+    const d = ledgerSeason(season);
+    const rows = arr => arr.map(([n,v]) => '<tr><td>' + n + '</td><td>' + ledgerNum(v) + '</td></tr>').join('');
+    document.getElementById('ledgerOut').innerHTML =
+      '<table><tr><th>Received — ' + season + ' 412 FY</th><th>Lanterns</th></tr>' + rows(d.inc) +
+      '<tr><td><b>Season income</b></td><td><b>' + ledgerNum(d.tin) + '</b></td></tr></table>' +
+      '<table><tr><th>Spent — ' + season + ' 412 FY</th><th>Lanterns</th></tr>' + rows(d.out) +
+      '<tr><td><b>Season spending</b></td><td><b>' + ledgerNum(d.tout) + '</b></td></tr></table>' +
+      '<p><b>Season balance: ' + ledgerFmt(d.balance) + '.</b> Strongbox after ' + season +
+      ' (from 24,000 at winter’s start): <b>' + ledgerFmt(d.strongbox) + '</b> (' + ledgerNum(Math.round(d.strongbox)) +
+      ' lanterns). Year received 197,500 · spent 190,500 · surplus 7,000 — solvent on the year, starved in winter.</p>';
+    document.querySelectorAll('.ledger-season').forEach(b =>
+      b.classList.toggle('active', b.dataset.season === season));
+  }
+  document.querySelectorAll('.ledger-season').forEach(btn =>
+    btn.addEventListener('click', () => renderLedger(btn.dataset.season)));
+  renderLedger('Winter');
 </script>
 </body>
 </html>

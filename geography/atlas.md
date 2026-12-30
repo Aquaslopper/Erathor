@@ -50,6 +50,23 @@ forest permits), Gullhaven **4 days**, Duskmere town **5 days**,
 Highspire **6 days** (bring a coat and a second coat), Emberwatch
 **8 days** (bring everything, and pray quietly).
 
+## Roads that carry the kingdom
+
+An atlas that shows only where places are, and not what moves
+between them, is a portrait of a kingdom asleep. In Erathor three
+flows keep it awake: **grain south** (Crownlands to Aurenhold, and
+by the eight-day convoy through Stonebridge to Emberwatch — two
+months of stores at the wall), **oil to the light** (fen lamp-oil
+from Duskmere to every street, road and signal lantern the Order
+keeps, now bought by the barrel since the Dimming), and **steel
+everywhere** (Ironvein iron to Stonebridge tools, Aurenhold
+swords, and Marcher ash-steel coming back north). The Lantern Road
+carries the tolls; Stonebridge carries the mint, the toll book and
+the granary; Gullhaven carries the customs. Signal lanterns chain
+Aurenhold to Stonebridge to Emberwatch and up the mountain road —
+a nervous system the Dimming is unbuilding lamp by lamp. Full
+tables, prices and garrisons: [`../crown/economy-and-trade.md`](../crown/economy-and-trade.md).
+
 ## The far shore
 
 Beyond the western sea lie shores no Erathorian keel has charted. In

@@ -30,6 +30,16 @@ three years ago.
 | **Dawnbrand Smithy** | Master Khaz of the Ironkin. Sells steel, buys secrets |
 | **The Lantern's Rest (inn)** | Board, beds, and the city's best eavesdropping. Retainer: *Old Bram, who saw everything and admits to nothing* |
 | **Royal Stables & Carters** | Horses, mules, and a carter named **Imogen** who has driven the Lantern Road in every weather including the supernatural kind |
+| **The Crown Counting-House** | The strongroom of the Crown Ledger, under Palace Hill; Petra Vale, Keeper, holds the key. Winter cash, harvest grain, and the Ironkin paper all pass through here |
+
+Below the Counting-House, in the Old Market, the guild halls keep
+their own books — and since the Dimming, their lamp bills. A city
+that once burned without oil now buys fen lamp-oil by the barrel,
+pays lighters double watches, and counts its dark streets twice:
+once in Sister Ivett's moth-ledgers, once in the Ledger. The two
+counts disagree about exactly one thing, and everyone avoids
+saying which. *See [`../crown/treasury-and-finance.md`](../crown/treasury-and-finance.md)
+and [`../stories/tale-005-the-ledger-of-lamps.md`](../stories/tale-005-the-ledger-of-lamps.md).*
 
 ## The Dimming, street by street
 

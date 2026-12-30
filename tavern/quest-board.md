@@ -81,6 +81,32 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
     what his masters now believe of us. *A story — and an eye kept on
     Alderich.*
 
+## 👑 The Crown's work *(economy, treasury, host & council)*
+
+20. **Ride the grain convoy south** — Emberwatch holds two months
+    of stores, Stonebridge three, and the eight-day convoy is the
+    frontier's lifeline. The Council has doubled it. *A story, or a
+    road with bad weather in it.* See
+    [`../crown/military-of-erathor.md`](../crown/military-of-erathor.md).
+21. **Audit the audit** — the Toll Loan puts an Ironkin assessor
+    beside Petra Vale's strongbox, counting lamps with Sister
+    Ivett. Count with them, or against them. *A story.*
+22. **Whose silver musters the clans?** — Duke Cassian advances
+    clan pay and calls it a gift. In a hall in the Marches, watch
+    who the levies cheer. *A story.*
+23. **The spring Assize** — seven judges, a vacancy petition no one
+    has yet dared bring to judgement, and a nine-year-old who
+    lights lamps by touch. Sit in the court, or outside it. *A
+    story, and a ruling the kingdom cannot unwrite.*
+24. **A lamp entered as owed** — the temple book has begun entering
+    lamps paid, and one as *owed*. Find the lamp, or the debtor.
+    *A story.* See
+    [Tale V](../stories/tale-005-the-ledger-of-lamps.md).
+25. **Price the dark** — run
+    [`../tools/crown_ledger.py`](../tools/crown_ledger.py) `prices`
+    for a town in winter, and write the scene where that price is
+    paid by someone who cannot. *A story, with figures.*
+
 ## ✅ Completed
 
 ~~1. **What does the second hand write next?** — *Done: [Tale II](../stories/tale-002-the-second-hand.md), What the Second Hand Writes Next.*~~

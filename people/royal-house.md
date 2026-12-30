@@ -36,4 +36,19 @@ the Crown holds.*
 The kingdom waits, lights its streets at dusk, and pretends not to
 count the dark ones.
 
+## How the Regency may lawfully spend
+
+A regency is a budget with a crown on it. Elira may spend the
+ordinary revenue (9,875 flames received in 412 FY), borrow seasonally
+against the harvest from the Ironkin Ledger Houses, muster the fyrd
+for thirty harvest-safe days, and keep the lanterns lit by honest
+purchase. She may not alienate Crown lands, debase the coin, raise a
+new tax without the Council of Charters, or spend a living royal
+name to a wick — the Order has read that rule aloud, and she has
+heard it read. The figures, the Host they pay for, and the argument
+over all of it are kept in [`../crown/`](../crown/README.md). Duke
+Cassian's counter-case — *three years missing is vacant; come,
+let the High Assize say so* — is set down there too, fairly, in
+[`../crown/politics-law-and-succession.md`](../crown/politics-law-and-succession.md).
+
 *See also: [`../lore/the-making.md`](../lore/the-making.md) · [`factions-and-guilds.md`](factions-and-guilds.md) · [`notable-figures.md`](notable-figures.md)*

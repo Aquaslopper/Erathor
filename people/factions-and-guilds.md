@@ -13,6 +13,24 @@ overlap, and they quarrel in every tavern in the kingdom.
 | **The Ashen Clans** | The Marches, their own halls, quiet | Being governed from four hundred miles away | Emberwatch & the clan-halls |
 | **The Free Companies** | Coin, comradeship, clean exits | Staying bought | Every tavern. Bring money and discretion |
 | **Duke Cassian's Party** | A throne filled, by promising the Marches rule it | The regency's legitimacy | The Marches; *not* officially a faction, obviously |
+| **The Ironkin Ledger Houses** | The Crown's paper honoured; the tolls and customs as security | Default, debasement, and uncounted lamps | Stonebridge mint; Ledger-Assessor Karga Ironvein in Council |
+| **The Council of Charters** | Old tolls unraised, new taxes refused, harvests unmustered | The Regency's convenience | Guildspeaker Mabs Till; Gullhaven, Stonebridge, Duskmere charters |
+
+## Who holds what lever *(the Crown's material base, 412 FY)*
+
+| Lever | Holder | Crown can / cannot |
+|---|---|---|
+| The strongbox & the budget | Petra Vale, Keeper of the Ledger | spends ordinary revenue; cannot survive winter without the bridge loan |
+| The Host's payroll | Ser Corwin Hale, Muster-Master | musters the paid core; levies are capped at 30 harvest-safe days |
+| The Emberwatch wall & levies | Marshal Una Corvath — paid by the Crown, *advanced* by Duke Cassian | the frontier holds; whose army the clans think they are in is open |
+| Fen lamp-oil | Duskmere's pressers and boat-companies | the Order's grant buys it; winter prices double it |
+| The bridge toll & the mint | Ironkin Council at Stonebridge | farmed, assayed and lent against — older than the kingdom's embarrassment |
+| The Flame & the Oath | Mother Sella and the Lantern Order | no coronation, and no royal name to a wick, while the Flame burns low |
+| Consent to new taxes | The Council of Charters (Mabs Till) | a lantern tax refused is a lantern tax that fails |
+
+*The workings behind this table are set down in
+[`../crown/`](../crown/README.md): economy, treasury, military,
+politics & law — and run in [`../tools/crown_ledger.py`](../tools/crown_ledger.py).*
 
 ## The old professions (party archetypes)
 

@@ -107,5 +107,27 @@
     one will say whether the coin came up the coast or down it.
     — Rolled at the Lantern's Rest, seed 412, and pinned by the Keeper.
 
+18. **The lamp-penny that died in Council.** *Unresolved.*
+    A tax of one bit a hearth to pay for relighting was proposed
+    in the third winter and refused within the hour — the
+    guildspeaker killed it herself so it would be done properly.
+    *Half the Old Market still argues the arithmetic.* — Heard at the
+    Lantern's Rest, from Old Bram, who admits to nothing (this time
+    about money).
+
+19. **The Duke's silver.** *Unresolved.*
+    Ashen clan levies at Emberwatch were paid through the winter
+    in Marches silver — a gift, his factor calls it — and Marshal
+    Corvath has begun keeping two columns in her letters: who
+    paid, and who was cheered. — Heard at the Last Wall.
+
+20. **A lamp entered as owed.** *Unresolved.*
+    The temple book, which now writes the Lantern Quarter an hour
+    ahead of the lighters, entered seventy-one lamps lit, nine
+    paid for in old coin — and one as *owed*. The Keeper of the
+    Crown Ledger laughed and called it the year's first asset.
+    — Heard at the Temple of Aurel, from a keeper who asked not
+    to be named.
+
 *Add a rumour: number it, source it, mark it Unresolved. Future
 bards are responsible for arguing with you.*
