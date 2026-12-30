@@ -1,0 +1,36 @@
+# 📜 The Royal Chronicle of Edits
+
+*In this kingdom, the history of the world and the history of this
+archive are the same document. Each entry below is a change to the
+world itself, dated by the year of its acceptance.*
+
+---
+
+## The Third Age — [Unreleased]
+
+### 412 FY — *The Dimming deepens*
+
+- The Archive opens. [`index.html`](index.html), the Interactive
+  Atlas & Codex, is raised so travellers may walk the kingdom.
+- The first rumour generator is placed in the Gullhaven tavern
+  ([`tools/tavern_rumor.py`](tools/tavern_rumor.py)).
+
+---
+
+## v1.0.0 — The Founding of the Archive *(412 FY)*
+
+*The kingdom is founded in scrolls.*
+
+- **Lore** — the making of the world, the gods and their faiths, the
+  schools of magic, and the peoples of Erathor are set down.
+- **Geography** — the Atlas, the capital Aurenhold, six towns, and
+  six dungeons & ruins are mapped.
+- **People** — the Royal House and its crisis of succession, the
+  guilds and factions, and the first notable figures are recorded.
+- **Magic & Bestiary** — the spell schools, five great artifacts,
+  and eight creatures are entered into the Codex.
+- **Stories** — Tale I, *The Last Lantern of Aurenhold*, is told.
+- **The Tavern** — the Quest Board and Rumours are pinned up for
+  future bards.
+
+*Signed: the First Chronicler, in the year the lanterns began to fail.*

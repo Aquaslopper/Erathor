@@ -1,0 +1,31 @@
+name: "🍺 Quest / Tale Notice"
+description: "Pin a notice to the Tavern Quest Board, or request a tale the kingdom needs."
+title: "[Quest] "
+labels: ["quest"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of notice
+      options:
+        - "A quest for a bard (story to tell)"
+        - "A place to map"
+        - "A person to meet"
+        - "A rumour to resolve"
+        - "A spell, artifact, or creature"
+        - "An error in the canon"
+    validations:
+      required: true
+  - type: textarea
+    id: hook
+    attributes:
+      label: The notice, as pinned to the board
+      description: "One or three sentences. Who, where, and what is wrong?"
+      placeholder: "At the Lantern's Rest: a ferryman reports a Vael door in the harbour that has started making sounds at slack water…"
+    validations:
+      required: true
+  - type: textarea
+    id: thread
+    attributes:
+      label: A thread for the next bard (optional)
+      description: "An unanswered question you are deliberately leaving open."

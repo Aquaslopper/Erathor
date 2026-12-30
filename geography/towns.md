@@ -1,0 +1,96 @@
+# 🏘️ Towns of Erathor
+*Every town keeps the same five doors: an inn, a tavern, a smithy, a
+shop, and a temple or guildhall. The wise traveller checks all five,
+in that order, and the tavern twice.*
+
+## 🌊 Gullhaven — *the starting town*
+
+A western port of salt air, gulls, and customs officers who can be
+reasoned with. Where most parties begin, smuggled goods end, and
+honest work is briefly considered.
+
+- **Inn:** The Gull & Anchor — *“No questions. Clean sheets.”*
+- **Tavern rumour:** *“The tide brought in a Vael door last Tuesday.
+  It was shut. It is shut still. Nobody's opening it.”*
+- **Shops:** sail-chandlers, a tanner, and **Packrat Priya's** general
+  store (“if it fits in a pack, I've sold it twice”)
+- **Temple/Guild:** Shrine of Mora; Guildhall of **Tide (Lv. 2)** and **Gale (Lv. 1)**
+- **Notable:** **Captain Sef**, ferryman, who charges extra for
+  mysteries and carries them for free
+
+## 🌉 Stonebridge — *where the road crosses the river*
+
+A fortified bridge-town under the Ironvein's shadow, built around a
+bridge older than the kingdom that no flood has ever moved.
+
+- **Inn:** The Keystone — beds like slabs, soup like mortar, welcome like family
+- **Tavern rumour:** *“The Feast flame never arrived this year. The
+  carrier still swears he lit it. Carriers don't lie about fire.”*
+- **Shops:** Ironkin steelworks, ropewalk, outfitters for the mountains
+- **Temple/Guild:** Shrine of Kharr; Guildhall of **Stone (Lv. 3)**
+- **Notable:** **Master Tolka Ironvein**, bridge-warden, who can
+  name every stone in the bridge and one in the Ruins of Kharum she
+  will not discuss after dark
+
+## 🐸 Duskmere — *the town on stilts*
+
+A marsh town of boardwalks, frog-legs, and priests of Mora who
+baptize the dead as carefully as the living.
+
+- **Inn:** The Fenlight — windows lit with captured marsh-fire.
+  *No refunds if the light follows you home.*
+- **Tavern rumour:** *“Something has been rearranging the channels.
+  The Fenlings blame the Sunken Temple. The Temple, presumably,
+  blames us.”*
+- **Shops:** boat-wrights, reed-and-leather goods, poultice-sellers
+- **Temple/Guild:** Temple of Mora (marsh rite); **Body (Lv. 2)**, **Tide (Lv. 2)**
+- **Notable:** **Widow Fen**, boat-guide, who has rowed more parties
+  to the Sunken Temple than any two guides living — *“guides plural,
+  love. The other one's a ghost now.”*
+
+## 🔭 Highspire Town (Spirefall) — *under the broken tower*
+
+A wind-scoured town in the shadow of the Hollow Tower, built by and
+for students who will not survive the term in statistically
+encouraging numbers.
+
+- **Inn:** The Falling Star — *“Breakage charged. Existential dread
+  complimentary.”*
+- **Tavern rumour:** *“The Tower's top floor has a door this year.
+  Last year there were four. The year before, students.”*
+- **Shops:** the best spell-component seller in the kingdom; boots,
+  constantly
+- **Temple/Guild:** Shrine of Aurel; the **Conclave Academy — all schools to Lv. 5**, if you can pass the entrance humiliation
+- **Notable:** **High Sorcerer Veska**, head of the Conclave, who
+  grades entrance essays *and* omens
+
+## 🌋 Emberwatch — *the town that watches the volcano*
+
+A palisade town at the Marches' edge: miners, legionaries, clan
+warriors, and their families, living beside the only frontier where
+the enemy is underneath.
+
+- **Inn:** The Last Wall — strong doors, stronger ale. *The singing
+  after the second bell is a clan matter.*
+- **Tavern rumour:** *“The Emberdeep sent up a mine-cart last week,
+  full, with nobody pushing. Manifest says it was empty going down.”*
+- **Shops:** ash-steel smiths, miners' outfitters, a temple shop of
+  warding charms (they sell out weekly)
+- **Temple/Guild:** Garrison shrine of Aurel & Kharr; **Spirit (Lv. 2)**, **Flame (Lv. 2)**
+- **Notable:** **Marshal Una Corvath**, garrison commander, who holds
+  the wall and the town's patience in one hand
+
+## 🌿 Thornrest — *the town you are not invited to*
+
+The Sylvari grove-town at the Thornwood's heart, reached — if at all —
+by following a Warden, in daylight, politely.
+
+- **Inn:** the Guests' Longhouse. *Guests. That is the courtesy word.*
+- **Tavern rumour:** *“A human child was found walking out of the
+  wood last spring, age twelve, holding a lantern that has not gone
+  out since. The Sylvari will not say whose it is.”*
+- **Shops:** woodcraft beyond price, poison beyond purchase
+- **Temple/Guild:** the Syl-shrines; **no guildhall** — druidic teaching only, and only for Wardens
+- **Notable:** **Warden-Prime Alyss**, who decides who leaves the wood
+
+*See also: [`atlas.md`](atlas.md) · [`aurenhold.md`](aurenhold.md) · [`dungeons-and-ruins.md`](dungeons-and-ruins.md)*
