@@ -17,7 +17,15 @@ honest work is briefly considered.
 - **Temple/Guild:** Shrine of Mora; Guildhall of **Tide (Lv. 2)** and **Gale (Lv. 1)**
 - **Notable:** **Captain Sef**, ferryman, who charges extra for
   mysteries and carries them for free — he carried the *Grey Gull*'s
-  master out past the breakwater, and waits for him
+  master out past the breakwater. In Thawmoon 413 the ship came home
+  to him without Avran aboard, and he read the far shore's open
+  letter over the clerk's shoulder in the Gull & Anchor yard. The
+  inn now keeps a board headed **"East shore — grey flames"** —
+  *Mirrormere*, the *Sea-Lords' Towers*, *Aurenhold* — with weekly
+  columns for a two-way census, and the letter pinned beside it.
+  The harbour clerk who buys moth-ledger columns there has stopped
+  buying glosses: figures only, both directions. See Far-Shore
+  [ III ] in [`../stories/`](../stories/tale-fs-003-the-open-letter.md).
 - **Trade & levies:** salt, smoked fish, leather and west goods out; grain and timber in. Customs yield 36,000 lanterns a year; harbour watch and marines, 220; the chain across the harbour mouth. See [`../crown/economy-and-trade.md`](../crown/economy-and-trade.md).
 
 ## 🌉 Stonebridge — *where the road crosses the river*

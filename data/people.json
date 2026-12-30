@@ -15,9 +15,9 @@
     },
     {
       "name": "Prince Rowan (9)",
-      "who": "Heir to the Lantern Oath",
+      "who": "Heir to the Lantern Oath; under the High Assize's protection since the first spring sitting",
       "wants": "To light the street-lanterns himself, like the stories",
-      "keeps_hidden": "He can. Sometimes the lanterns light before he touches them"
+      "keeps_hidden": "He can. Sometimes the lanterns light before he touches them. The court has ruled his gift, his touch and his name are not evidence — custody bids from palace and Marches alike were refused, and no living royal name may be spent at a wick in the court's business"
     },
     {
       "name": "Duke Cassian",
@@ -35,7 +35,7 @@
       "name": "Wren Halloway (17)",
       "who": "Lantern-lighter's apprentice, Aurenhold; now the Order's road-lighter",
       "wants": "To be taken seriously before the Quarter goes dark — and to be let up the road again",
-      "keeps_hidden": "The book writes her into the road an hour before she walks it; she has lost her mother's laugh, her mother's bread, a tune, and the smell of kindling-oil. The last line in her own hand, written before she read it, says light it"
+      "keeps_hidden": "The book wrote her into the road an hour before she walked it, until the thaw, when the sixty-first lamp was written an hour behind her; she has lost her mother's laugh, her mother's bread, a tune, the smell of kindling-oil, the harbour bells — and now the sound of thaw-water under ice. The last line in her own hand, written before she read it, still says light it"
     },
     {
       "name": "Kael Vane (26)",
@@ -47,13 +47,13 @@
       "name": "Brenna Marlow",
       "who": "Standard-bearer of the Dragonspire expedition; keeper of the mountain road (unseen)",
       "wants": "To be believed about the road — and to say the King's name whole, one more time",
-      "keeps_hidden": "She has kept the sixty-one lamps of the road for three years, alone, buying light with the King's name. Her expedition book was found on the cairn at the Barrow's mouth, the ink still wet"
+      "keeps_hidden": "She has kept the sixty-one lamps of the road for three years, alone, buying light with the King's name — a name now nearly spent, its last lamp written an hour behind the lighter. Her expedition book was found on the cairn at the Barrow's mouth, the ink still wet; the temple book's second hand is not hers, whatever the far shore's cipher calls it"
     },
     {
       "name": "Avran of Aurenhold",
-      "who": "Keeper of the River Steps lanterns; master of the Grey Gull",
+      "who": "Keeper of the River Steps lanterns; master of the Grey Gull; now keeper of the Far Lantern at the Hollow Quay in the far Crown's joint custody",
       "wants": "To learn whether any flame burns that will not die — and to come home",
-      "keeps_hidden": "He carried a lantern of the Lantern Quarter whose oil is long spent and whose wick still burns; the Grey Gull is overdue in Erathor's ledger. Maren's fair copy names the keeper in the Hollow Quay counting-house door as Avran himself, keeper since Stillmoon — but no word in his hand has reached Aurenhold, and he says the lantern does not burn on his name"
+      "keeps_hidden": "He carried a lantern of the Lantern Quarter whose oil is long spent and whose wick still burns. The Grey Gull came home to Gullhaven in Thawmoon 413 without him, lantern-box empty; he stayed. Maren's fair copy names him keeper since Stillmoon, and his three lines reached Gullhaven with the open letter — the east has asked; the flame has answered with a name; the account is open — but no letter home, and he says the lantern does not burn on his name"
     },
     {
       "name": "Perrin Ash",
@@ -64,8 +64,8 @@
     {
       "name": "Mira Quill (22)",
       "who": "Gullhaven thief, “retired” (see: every party ever)",
-      "wants": "A score big enough to retire on",
-      "keeps_hidden": "She stole a Vael door-handle from Gullhaven harbour. It gets heavier"
+      "wants": "A score big enough to retire on — and, lately, a key for the shut Vael door in Gullhaven harbour",
+      "keeps_hidden": "She stole the door's salvaged handle. It gets heavier every year, and by the week since the first west wind of the thaw; talk at the quay now names the Key of Vael, and the High Sorcerer's name was heard in it, though Veska was not in port"
     },
     {
       "name": "Brother Tomas",
@@ -101,7 +101,7 @@
       "name": "Sister Ivett",
       "who": "Keeper of the moth-ledgers, Temple of Aurel",
       "wants": "An honest count, and the Order's nerve kept",
-      "keeps_hidden": "She has begun counting lamps that are not there, and has not yet told the Queen"
+      "keeps_hidden": "She has begun counting lamps that are not there, and has not yet told the Queen. At Gullhaven she audited the clerk's bought columns against the true ledgers: figures honest, margins glossed in a steadier hand that is not hers — and paid for the reading with the sound of the harbour chains at the turn of the tide"
     },
     {
       "name": "Cleric Oren Tallow",
@@ -111,21 +111,39 @@
     },
     {
       "name": "The freight consultant (name unrecorded)",
-      "who": "Stranger out of Gullhaven, winter 412 FY; a cipher-writer with a flat accent",
+      "who": "Stranger out of Gullhaven, winter 412 FY; a cipher-writer with a flat accent — the Nightscale's ink-hand",
       "wants": "To know how long a lamp takes to die — and to be paid for knowing it",
-      "keeps_hidden": "He bought the moth-ledgers' figures, walked and counted every dark street, and sailed on the winter tide. Someone across the sea is reading what he wrote"
+      "keeps_hidden": "He bought the moth-ledgers' figures, walked and counted every dark street, and sailed on the winter tide. At the Hollow Quay the Hand collected its price in his name; in Thawmoon 413 Alderich shut the channel that carried his question and declared it a conduit, not a source. His own tally-mark in Maren's clay is a blank where the name was"
     },
     {
       "name": "Maren of the Lamp Shore",
       "who": "Lampwright of Mirrormere, far shore; keeper of the Grey Lamp of Tobin and of the weekly grey-flame tally",
       "wants": "An honest count from both shores — neither kingdom's light spent uncounted",
-      "keeps_hidden": "Her notches gathered south all winter, week by week in order; the first notch west cost her the sound of Tobin's laugh. She tallied Avran of Aurenhold under it, at his asking"
+      "keeps_hidden": "Her notches gathered south all winter, week by week in order; the first notch west cost her the sound of Tobin's laugh. She tallied Avran of Aurenhold under it, at his asking. In Thawmoon the Grey Lamp turned west beside the first question, and she entered the wedge of shadow on the counting-house wall with the same words: a count is a count"
     },
     {
       "name": "Kerrin of the Quays",
       "who": "Tally-keeper of the Nightscale at the Hollow Quay, Stormhaven; holds the counting-house keys and the Hand's silences",
       "wants": "The Hand's book balanced, its silences kept solvent",
-      "keeps_hidden": "She entered the Nightscale a debtor the spring the sale failed — one lamp, payable west — and held the ink-hand's lost name against the same account, silence owing interest"
+      "keeps_hidden": "She entered the Nightscale a debtor the spring the sale failed — one lamp, payable west — and held the ink-hand's lost name against the same account, silence owing interest. At the first question she copied out only what the Hand's boy permitted: the west's accounting, filed in Alderich as foreign speech"
+    },
+    {
+      "name": "Ysolde Mark",
+      "who": "Justiciar of the Rune at Alderhelm, far shore; keeper of Aldur's law in the Hall of the Sun",
+      "wants": "Debts entered before they are denied — and no foreign grammar seated in the far Crown's hall",
+      "keeps_hidden": "She sealed the Ward of the True Word in Thawmoon 413: no Erathorian wording as authority, every west scroll read aloud, the moth-ledger channel shut. Her court quotes our Price Law only to refuse it, correctly spelled"
+    },
+    {
+      "name": "Tola Renwick",
+      "who": "Keeper of the Tally at Alderhelm, far shore; holds the tally-sticks of the far Crown",
+      "wants": "A sealed account that is true — chest at zero, debts bound in the Rune",
+      "keeps_hidden": "At the Hollow Quay she refused the boy's a name is spent in the King's hearing and entered Aldur's own law instead; her gentler echo, a name called in, not given, was struck from the draft by the Ward she then co-sealed"
+    },
+    {
+      "name": "Joss Marrow",
+      "who": "Harbour Reeve of Stormhaven, far shore; customs, wreck and salvage in the far King's name",
+      "wants": "The far-shore cargo ruled and collected, the coast counted weekly",
+      "keeps_hidden": "Since the first question he sends Maren's lake tally a coastal count of his own — the two tallies kept in one ledger on their shore, as ours are kept in one book here"
     },
     {
       "name": "Petra Vale",

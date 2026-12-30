@@ -86,4 +86,18 @@ and a lamp that burns with no oil set down in a counting-house at **a
 quay they call the Hollow**, under a black scale. Where that quay is,
 no chart of ours will say. *(Rumour.)*
 
+In Thawmoon 413 that rumour acquired a return road. The *Grey Gull*
+came home to Gullhaven masterless — ship returned, her master Avran
+staying keeper of the far lamp in joint custody — carrying an
+unciphered open letter from Alderhelm, a boatman's sealed tally of
+their grey flames, and the far shore's first question asked aloud at
+the Hollow Quay. The letter was read at the **Gull & Anchor** and
+pinned beside a new board headed **"East shore — grey flames"**,
+which now carries *Mirrormere*, the *Sea-Lords' Towers* and
+*Aurenhold* in weekly columns. The crossing itself remains uncharted
+— grey weed, west-facing moths, a meridian no keel of ours has
+sounded — but figures now travel it in both directions, and the
+Wardens leave the blank water blank, honestly. See Far-Shore
+[ III ] in [`../stories/`](../stories/tale-fs-003-the-open-letter.md).
+
 *See also: [`aurenhold.md`](aurenhold.md) · [`towns.md`](towns.md) · [`dungeons-and-ruins.md`](dungeons-and-ruins.md) · [`../tavern/rumors.md`](../tavern/rumors.md) · [`../stories/tale-003-the-grey-gull.md`](../stories/tale-003-the-grey-gull.md) · [`../stories/tale-004-the-first-lantern-up.md`](../stories/tale-004-the-first-lantern-up.md)*

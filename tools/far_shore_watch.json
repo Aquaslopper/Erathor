@@ -1,0 +1,12 @@
+{
+  "rival": "Alderich",
+  "repo": "Aquaslopper/Alderich",
+  "last_seen_sha": "3c78c9e23d62bebaf368917d874c959f077c5f9f",
+  "last_seen_subject": "Merge pull request #11 from Aquaslopper/arena/2b6ba28d-alderich",
+  "last_seen_date": "2026-12-30T22:06:25+01:00",
+  "answered_in": [
+    "stories/tale-008-the-hour-behind.md",
+    "stories/tale-fs-003-the-open-letter.md"
+  ],
+  "note": "Head of Alderich main last answered in Erathor. Thawmoon 413 turn: the first question at the Hollow Quay, the western watch, the Ward of the True Word, the open letter and the third dossier. Run tools/far_shore_watch.py --check; on a new turn, answer it in a scroll, then --update."
+}

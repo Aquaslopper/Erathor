@@ -152,7 +152,7 @@ unwritten customs, and the Assize's docket explains itself.
 | Guilds & free towns | charters intact, tolls negotiable | charters renegotiated by a grateful sovereign — or examined by a needy one |
 | Lantern Order | a Regent who keeps the Flame politely | a king who may ask the Flame questions louder |
 | Conclave | fees, students, non-interference | the same, probably; Veska is backing the ley-lines |
-| The far shore | — | — (see below) |
+| The far shore | a two-way census of lamps; a lamp owed by the Hand, payable west | the same census, read from the other shore — and our figures already across the water |
 
 ## The far shore, politically
 
@@ -170,6 +170,49 @@ or not.
 The Order's compiled answer — what the far shore knows of us, and
 where its count is stale — is kept in
 [`../lore/the-far-shore-dossier.md`](../lore/the-far-shore-dossier.md).
+
+### Thawmoon 413: the letter, the ward, and the expiring name
+
+The far shore has now answered in the open. In Thawmoon 413
+Alderich's King put the first question to the Far Lantern at
+the Hollow Quay — *"What do you want?"* — and the Hand's boy
+answered *"A name"* into a cipher Kerrin may not read. Their
+Keeper of the Tally refused our formula in the King's hearing
+and entered their own law: under the Rune of Aldur **no name
+is spent or called in; every name entered stands bound until
+the debt is paid**. By the **Ward of the True Word** no
+Erathorian phrase, price or oath may enter their binding
+record as authority; west-shore scrolls are read aloud and
+struck before sealing; and the Nightscale's moth-ledger
+channel at the Gull & Anchor is **shut**, their cross-sea
+bearer carrying **figures only**. All of it arrived unciphered
+in an open letter, read aloud at Gullhaven with our reply
+sent back the same way — figures for their tally, doctrine
+attributed as ours and filed as foreign speech. See
+Far-Shore [ III ].
+
+For the Assize, three consequences are entered, and none of
+them moves the court's competence an inch. First, the far
+shore now knows — from bought columns, and now from its own
+counting — that the road up is kept on a spent name and the
+spending is nearly done: the sixty-first entry ran an hour
+behind its lighter in the third week of thaw, and the
+sixty-second page stands with no fuel entered under it.
+Second, both factions in Aurenhold have since been reported
+across the water as asking custody of Prince Rowan *for his
+safety*; the court refused palace and Marches alike, and
+the Flame-and-name inquiry reaffirmed it — the boy's name,
+touch and gift are not evidence in the court's business, and
+no living royal name may be spent at a wick. Third, words
+themselves are now a frontier both crowns police: walking
+copies of our own moth-ledgers have been found carrying
+margin glosses the true ledgers never held, some of which
+travelled west and were quoted back at us as intelligence.
+Until the gloss is sourced — counter, clerk or book — the
+Order's standing answer is the one the letter taught both
+shores: true figures walk; sentences are attributed; and no
+foreign crowns' grammar, theirs or ours, is entered as law
+in the other's hall.
 
 *See also: [`treasury-and-finance.md`](treasury-and-finance.md) ·
 [`military-of-erathor.md`](military-of-erathor.md) ·

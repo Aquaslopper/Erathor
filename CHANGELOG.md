@@ -121,6 +121,40 @@ world itself, dated by the year of its acceptance.*
   tolls and exports of every town are entered in
   [`geography/towns.md`](geography/towns.md); six new Crown quests
   are pinned to the board and three new rumours to the tavern wall.
+- **Alderich turns — Thawmoon 413.** The far kingdom asks the Far
+  Lantern its first question aloud (*"A name"*), seals the **Ward
+  of the True Word** (no name spent under Aldur's Rune; western
+  wording filed as attributed foreign speech), shuts the
+  moth-ledger channel at the Gull & Anchor, posts a western watch,
+  and sends an unciphered open letter west. Erathor is **alerted
+  by watch**: [`tools/far_shore_watch.py`](tools/far_shore_watch.py)
+  records the Alderich head last answered and lights a bell
+  (locally, and weekly in
+  [`.github/workflows/far-shore-watch.yml`](.github/workflows/far-shore-watch.yml))
+  when Alderich turns again.
+- **Stories** — Tale VIII, *The Hour Behind*, is told: the
+  sixty-first lamp's entry runs an hour behind its lighter for the
+  first time, the sixty-second page stands with no fuel entered
+  under it, and the Flame-and-name inquiry reaffirms Prince Rowan
+  under the court's protection. See
+  [`stories/tale-008-the-hour-behind.md`](stories/tale-008-the-hour-behind.md).
+- **Far-Shore [ III ]** — *The Open Letter* is told: the *Grey Gull*
+  comes home masterless to Gullhaven; the letter is read aloud at
+  the Gull & Anchor and pinned beside the board *East shore — grey
+  flames*; Erathor answers figures-only for the far tally, doctrine
+  attributed — and finds margin glosses writing themselves into
+  walking copies of the moth-ledgers. See
+  [`stories/tale-fs-003-the-open-letter.md`](stories/tale-fs-003-the-open-letter.md).
+- **Intelligence & law** — the Far-Shore Dossier gains its Thawmoon
+  413 addendum; the Canon Sheet, *Magic* and *Gods and Faiths*
+  enter Alderich's named gods and bound-name law as attributed
+  foreign speech; Crown politics records the Ward, the shut
+  channel and the expiring name without moving the Assize an inch.
+- **People, places, board** — Ysolde Mark, Tola Renwick and Joss
+  Marrow take their rows; Mira's handle, the Kharum golem and the
+  Fenling clay crowns are pinned as rumours 25–27 beside the
+  letter (24) and the hour behind (28); three new quests (30–32)
+  are posted to the board.
 - **Stories** — Tale VII, *The Assize of the Unlit Lamp*, is told:
   the High Assize sits at its first spring term without being
   summoned, Duke Cassian's vacancy petition is entered and left

@@ -35,6 +35,15 @@ with someone who likes you.” — miners' proverb, Emberwatch*
   written a **sixty-second lamp** at the head of that stair, and asked
   someone to light it. No one has built it yet. *Unresolved.*
 
+  **The thaw report.** In the third week of the thaw the sixty-first
+  lamp's entry was written an hour *behind* its lighter for the
+  first time in three years — the name it burns on is nearly spent,
+  and the lamp burns lower for it. The sixty-second page stands as
+  written in the winter, with no fuel entered under it this spring:
+  no name, living or otherwise, has been written against it, and the
+  Assize has forbidden spending one in its business. See
+  [`../stories/tale-008-the-hour-behind.md`](../stories/tale-008-the-hour-behind.md).
+
   Danger ☠☠☠☠, rising.
 - **Sunken Temple** — reachable only by Fenling boat, at slack water,
   with a Mora priest who is willing to lie to the marsh. Widow Fen
@@ -44,7 +53,11 @@ with someone who likes you.” — miners' proverb, Emberwatch*
   the party can read them twice.
 - **Kharum** — the golem's patrol route is timed to the minute. It has
   never varied. The kingdom's thieves consider this a challenge and
-  its scholars consider this a warning.
+  its scholars consider this a warning. *New, Thawmoon 413:* the
+  watch now disputes a second step — the golem is said to have
+  shifted off its minute and faced west while doing it, whether it
+  shifted or the watch counted from a different stone being
+  *Unresolved*. See [`../tavern/rumors.md`](../tavern/rumors.md).
 
 *Unmapped places belong to future bards: use the
 [Quest Board](../tavern/quest-board.md).*

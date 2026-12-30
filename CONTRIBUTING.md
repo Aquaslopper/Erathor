@@ -18,6 +18,7 @@ add to it — you need one good idea, placed in the right drawer.
 | A rumour | `tavern/rumors.md` — mark it *Unresolved* to invite contradiction |
 | A quest others can take up | `tavern/quest-board.md` |
 | A generator or tool | `tools/` — plain Python, no dependencies |
+| Watch the rival kingdom | `tools/far_shore_watch.py` — run `--check` (or `--local <alderich-clone>`) before you write across the sea; when it lights, Alderich has turned since the head recorded in `tools/far_shore_watch.json`. Answer the turn in a scroll, then `--update` |
 
 New towns and people are welcome as their own files, following the
 shape of an existing town in [`geography/towns.md`](geography/towns.md).

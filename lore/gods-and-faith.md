@@ -41,4 +41,26 @@ Flame will recover, and started asking *what it is leaving to do*.
 - **Thornnight** (Syl) — the one night a year the Thornwood's paths
   are said to lead somewhere. No human map has ever recorded where.
 
+## The gods of the far shore, as their letter names them
+
+In Thawmoon 413 an unciphered letter from Alderich was read
+aloud at the Gull & Anchor and pinned beside its board. It
+names its gods plainly and ours against them, and the Order
+has entered the names exactly as written — a courtesy owed
+even to a disagreement: **Solvar** of the Light, **Nox** of
+the Shadow, **Aldur** of the written law, **Mira**, **Thalor**,
+**Hesta**, **Varr** and **Lethra**, with the **Old Ones** of
+Air, Earth, Fire, Water, Spirit, Mind and Body standing
+before the gods. Their oaths bind in Aldur's Rune until kept;
+their spheres take a tithe in flesh and memory.
+
+Erathor serves neither set, and Alderich serves neither of
+ours. Our own table above stands unchanged — Aurel, Mora,
+Kharr, Syl and the Unnamed Below, with the Elemental Courts
+older than any of them — and no temple in Aurenhold has
+struck a name from it because a hall across the sea keeps a
+different roll. The letter calls that difference *a law, not
+a courtesy*. On this shore, the Order agrees with the
+sentence, if not with the gods it protects.
+
 *See also: [`magic.md`](magic.md) · [`../people/factions-and-guilds.md`](../people/factions-and-guilds.md)*
