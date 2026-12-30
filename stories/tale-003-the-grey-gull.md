@@ -14,8 +14,10 @@ ship.
 A far shore, they said. Beyond the western sea, past the last of the
 old beacon-towers of the Tidewater, where no Erathorian keel had ever
 been. A kingdom there, and its king's sigil was a tree entwined with a
-crown. In that kingdom a lamp burned grey without heat and would not go
-out, and a lake showed not the face of the gazer but the fate.
+crown. The name they gave it was Alderich, though no two tellers
+spelled it the same. In that kingdom a lamp burned grey without heat
+and would not go out, and a lake showed not the face of the gazer but
+the fate.
 
 The customs officers wrote it down as nonsense and charged the tellers
 for the paper. The priests of Mora said the sea was full of signs, and
