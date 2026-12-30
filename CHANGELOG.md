@@ -25,6 +25,10 @@ world itself, dated by the year of its acceptance.*
   Aurenhold**, and the Far Lantern are entered into the Canon Sheet, the
   Atlas, the rolls of notable figures, and the artifacts; a new rumour is
   pinned at the Gull & Anchor, and the Atlas & Codex gains the far shore.
+- **The Atlas is raised to the web.** The Interactive Atlas & Codex is
+  served from this repo by GitHub Pages at
+  [aquaslopper.github.io/Erathor](https://aquaslopper.github.io/Erathor/),
+  and the README now presents the live kingdom.
 
 ---
 
