@@ -49,6 +49,17 @@ world itself, dated by the year of its acceptance.*
 - **Tidying** — the Canon Sheet's dates are reconciled with the Chronicle
   (the Ashen War of 87 FY and the second Emberhost rising of 325 FY had
   been written as one).
+- **The Atlas is repainted as a kingdom** — the Interactive Atlas &
+  Codex is rebuilt: a generated plate of Aurenhold under the First
+  Flame for the hero, a crest of sun and lantern, a state-of-the-
+  kingdom strip (strongbox, Host, the sixty-one lamps, the overdue
+  *Grey Gull*), a compass rose and living lantern-road on the map,
+  pinned-notice quest slips, plates of the Lantern Quarter, the
+  *Grey Gull* west-bound and Emberwatch at its volcano, and a new
+  **Far Shore** section for Alderich — the counting-house lamp, the
+  Hollow Quay, Mirrormere. ([`index.html`](index.html),
+  [`assets/`](assets/)) *Four paintings were commissioned for this
+  work; no more. The Scribe counts such things.*
 - **The Atlas is raised to the web.** The Interactive Atlas & Codex is
   served from this repo by GitHub Pages at
   [aquaslopper.github.io/Erathor](https://aquaslopper.github.io/Erathor/),
