@@ -17,6 +17,8 @@
 | 412 FY, late winter | **The cipher decoded in part** — Captain Sef delivers the freight consultant's packet; the temple book enters the far counting-house lamp as *leaning south*, and the moth-ledgers are henceforth kept in two copies. See [Tale VI](tale-006-the-cipher-of-the-grey-gull.md) and the [Far-Shore Dossier](../lore/the-far-shore-dossier.md) |
 | 412 FY, late winter | **The ink-hand's packet** — the Nightscale ink-hand walks the Lantern Road with Maren's lamp tally and the far shore's updated count of Erathor; the Order's count is honest again, and the temple book answers the first question before it is asked: *it burns on a name; the name is not yours.* See [Far-Shore Tale I](tale-fs-001-the-ink-hand.md) |
 | 412 FY, third winter | **The Council of the Ledger** — the Regency Council sits on money for the first time: the lantern tax is refused, the Ironkin Toll Loan is signed with its audit clause, the Emberwatch grain convoy is doubled, and the temple book enters a lamp as *owed*. See [Tale V](tale-005-the-ledger-of-lamps.md) |
+| 412 FY, first spring sitting | **The Assize sits** — the High Assize of Aurel opens its spring term un-summoned; Duke Cassian's vacancy petition is entered, the vacancy is left unproven, the Regency stands under law, Prince Rowan is placed under the court's protection, and three inquiries — return or death, sealed succession papers, and Flame-and-name — are ordered before the first Assize of summer. See [Tale VII](tale-007-the-assize-of-the-unlit-lamp.md) |
+| 412 FY, late winter turning to first spring (Frostmoon 413 in Alderich) | **The sale that failed** — the ink-hand reaches the Hollow Quay with his name spent into the Hand's silence; the Nightscale cannot sell the asking of the far lantern, Erathor having answered first. Maren cuts the first **west** notch on her tally and tallies the keeper in the door — Avran of Aurenhold, keeper of the Far Lantern since Stillmoon — under it; Kerrin enters the Hand as owing one lamp, payable west. See [Far-Shore Tale II](tale-fs-002-the-keeper-in-the-door.md) |
 | 409–412 FY | **The Dimming** — Aurenhold's lanterns begin to die, street by street |
 
 ## The tales, in the order they happen
@@ -29,6 +31,7 @@
 | [Tale IV](tale-004-the-first-lantern-up.md) | The First Lantern Up | 412 FY, winter | Aurenhold, Highspire & the mountain road |
 | [Tale V](tale-005-the-ledger-of-lamps.md) | The Ledger of Lamps | 412 FY, third winter | Palace Hill, Aurenhold |
 | [Tale VI](tale-006-the-cipher-of-the-grey-gull.md) | The Cipher of the *Grey Gull* | 412 FY, late winter | Temple of Aurel & the road from Gullhaven |
+| [Tale VII](tale-007-the-assize-of-the-unlit-lamp.md) | The Assize of the Unlit Lamp | 412 FY, first spring sitting | Temple of Aurel & the High Assize, Aurenhold |
 
 ## The Far-Shore Tales, in the order they happen
 
@@ -37,6 +40,7 @@
 | Tale | Title | Time | Place |
 |---|---|---|---|
 | [ I ] | The Ink-Hand | 412 FY, late winter | Temple of Aurel, Aurenhold & the Lantern Road |
+| [ II ] | The Keeper in the Door | Frostmoon 413 (412 FY, late winter turning to first spring) | Hollow Quay counting-house, Stormhaven; the Lamp Shore of Mirrormere |
 
 *Add your tale's line here when you add your tale. One row, honestly
 dated, so the next bard's story can hang on it.*

@@ -94,10 +94,12 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
 22. **Whose silver musters the clans?** — Duke Cassian advances
     clan pay and calls it a gift. In a hall in the Marches, watch
     who the levies cheer. *A story.*
-23. **The spring Assize** — seven judges, a vacancy petition no one
-    has yet dared bring to judgement, and a nine-year-old who
-    lights lamps by touch. Sit in the court, or outside it. *A
-    story, and a ruling the kingdom cannot unwrite.*
+23. **The spring Assize** — seven judges, a vacancy petition now
+   entered at the first spring sitting, the vacancy unproven, and a
+   nine-year-old under the court's protection. Sit in the court, or
+   outside it. *A story, and a ruling the kingdom cannot unwrite.*
+   **Advanced in [Tale VII](../stories/tale-007-the-assize-of-the-unlit-lamp.md);
+   the judgement is still open.**
 24. **A lamp entered as owed** — the temple book has begun entering
     lamps paid, and one as *owed*. Find the lamp, or the debtor.
     *A story.* See
@@ -117,8 +119,26 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
     west: the far lantern *burns on a name; the name is not yours.*
     Under it, in Wren's own hand, the book asked the next question
     before she read it. Find the name, or find what the Hand does
-    with a debt now owed the other way. *A story.* See
-    [Far-Shore Tale I — The Ink-Hand](../stories/tale-fs-001-the-ink-hand.md).
+   with a debt now owed the other way. *A story.* See
+   [Far-Shore Tale I — The Ink-Hand](../stories/tale-fs-001-the-ink-hand.md).
+   **Advanced in [Far-Shore Tale II](../stories/tale-fs-002-the-keeper-in-the-door.md):
+   not Avran's name, says the keeper; the Hand now owes a lamp. The
+   name itself is still open.**
+
+28. **The Assize's three inquiries** — return or death from the
+   expedition of 409 FY; the sealed succession papers, Toll Loan
+   audit and frontier pay; and the Flame-and-name question under the
+   Order's seal. The Prince is under the court's protection, and no
+   living royal name may be spent at a wick. Carry one inquiry, or
+   obstruct one. *A story, with seals.* See
+   [Tale VII](../stories/tale-007-the-assize-of-the-unlit-lamp.md).
+
+29. **Call in the lamp owed west** — Kerrin of the Quays has entered
+   the Nightscale a debtor in her book: one lamp, payable west, the
+   ink-hand's lost name held against the account with its silence
+   owing interest. What is a lamp owed across the sea worth in
+   Aurenhold coin, and who may collect it? *A story.* See
+   [Far-Shore Tale II](../stories/tale-fs-002-the-keeper-in-the-door.md).
 
 ## ✅ Completed
 

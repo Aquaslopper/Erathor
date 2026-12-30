@@ -120,6 +120,42 @@ he reaches the Hollow Quay, and wants the sale big enough to buy it
 back. Whether a debt the Hand did not intend — owed, now, the other
 way — can be called in, is unresolved.*
 
+## Second addendum, first spring — the sale that failed
+
+*Received with the spring packet: Maren's fair copy of her tally,
+by hands that ask not to be named. She counts it honest and has
+sent it back across the sea as lent. What it records, against the late-winter
+addendum above:*
+
+- The ink-hand reached the Hollow Quay in **Frostmoon 413** and
+  could give Kerrin no name for the tally — only his title. The
+  Hand's silence was collected on the crossing, as it collects on
+  all its couriers.
+- Kerrin convened the three would-be buyers — the **Hall of the
+  Sun**, the **Spire of the Circle**, and the **Sanctum of Light**
+  — to sell the asking of the Far Lantern, spoken twice. At each
+  asking the lamp went white and leaned **west**; read aloud, the
+  Order's answer (already owned by Erathor) emptied the room of
+  bids. **A question answered before it is asked is a question no
+  one can sell.**
+- Maren laid her tally against Erathor's honest figures and found
+  the shapes one: light spent in order toward the south on both
+  shores. She cut the tally's first notch **west** — the price,
+  the sound of Tobin's laugh, gone; the Grey Lamp's name kept.
+  With the two lamps standing side by side, the counting-house
+  moths, all winter south-facing, **faced west**.
+- The keeper in the door is named in Maren's copy, whole:
+  **Avran of Aurenhold**, keeper of the Far Lantern since
+  Stillmoon, the *Grey Gull* riding below the quay. He asked to be
+  tallied under the west notch — *a count that leaves out the hand
+  is only half a count* — and says the lantern does **not** burn
+  on his name. No word in his own hand has yet reached Aurenhold.
+- Kerrin's Nightscale book now carries the debt the other way:
+  **one lamp owed by the Hand, payable west** — the ink-hand's
+  lost name held against the same account, *silence owing
+  interest*. What payment in lamps is worth, and whether the Hand
+  pays at all, is unresolved.
+
 ## Open questions *(threads for the next bard)*
 
 - Who is High Matron Elira of the Sanctum of Light, and why does a
@@ -133,12 +169,16 @@ way — can be called in, is unresolved.*
   cipher's reading night, did ours lean briefly **west**?
 - Was the black-scale ship a precursor of the *Grey Gull*, or an
   independent crossing — and whose was it?
-- When the Grey Lamp of Tobin and our Far Lantern stand side by
-  side, what do the moths of Gullhaven do?
+- Why did the Grey Lamp of Tobin stay leaning south while our Far
+  Lantern, beside it, leaned west?
+- What is a lamp payable west worth, when the Hand is the debtor —
+  and who in Erathor may call it in?
 
 *See also: [`the-making.md`](the-making.md) · [`canon.md`](canon.md)
 (far shore) · [`../stories/tale-006-the-cipher-of-the-grey-gull.md`](../stories/tale-006-the-cipher-of-the-grey-gull.md)
 · [`../stories/tale-fs-001-the-ink-hand.md`](../stories/tale-fs-001-the-ink-hand.md)
 (far-shore, late-winter addendum above)
+· [`../stories/tale-fs-002-the-keeper-in-the-door.md`](../stories/tale-fs-002-the-keeper-in-the-door.md)
+(first-spring addendum above)
 · [`../crown/politics-law-and-succession.md`](../crown/politics-law-and-succession.md)
 (far shore, politically)*

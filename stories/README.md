@@ -9,7 +9,8 @@ the order they were written. Follow the gold thread:
 4. **[Tale IV — The First Lantern Up](tale-004-the-first-lantern-up.md)**
 5. **[Tale V — The Ledger of Lamps](tale-005-the-ledger-of-lamps.md)**
 6. **[Tale VI — The Cipher of the *Grey Gull*](tale-006-the-cipher-of-the-grey-gull.md)**
-7. *Your tale here.*
+7. **[Tale VII — The Assize of the Unlit Lamp](tale-007-the-assize-of-the-unlit-lamp.md)**
+8. *Your tale here.*
 
 ## The Far-Shore Tales
 
@@ -20,7 +21,11 @@ western sea — in the order they occur.
 1. **[ I ] — The Ink-Hand** — the far shore's count of Erathor is no
    longer stale; the first question is answered before it is asked.
    ([tale-fs-001-the-ink-hand.md](tale-fs-001-the-ink-hand.md))
-2. *Your tale here.*
+2. **[ II ] — The Keeper in the Door** — at the Hollow Quay the Hand
+   cannot sell what Erathor has already answered; Maren cuts the
+   first west notch, and tallies Avran of Aurenhold under it.
+   ([tale-fs-002-the-keeper-in-the-door.md](tale-fs-002-the-keeper-in-the-door.md))
+3. *Your tale here.*
 
 ## How tales work in this archive
 
