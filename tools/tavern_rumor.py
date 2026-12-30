@@ -19,6 +19,8 @@ PLACES = [
     "Thornrest's outer path", "the Barrow of the Lantern Knights",
     "a waystation on the Lantern Road", "the Sunken Temple's stair",
     "the west breakwater at Gullhaven",
+    "the mountain road above Highspire", "the cairn at the Barrow's mouth",
+    "a counting-house at a quay they call the Hollow",
 ]
 
 PEOPLE = [
@@ -31,6 +33,8 @@ PEOPLE = [
     "a smuggler who insists the word is 'freight consultant'",
     "Mother Sella's moth-ledger keeper",
     "an overdue lantern-keeper of the River Steps",
+    "a road-keeper who has stopped filing reports",
+    "a keeper of the moth-ledgers with an honest count and no nerve left",
 ]
 
 TROUBLES = [

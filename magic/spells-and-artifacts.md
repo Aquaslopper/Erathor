@@ -65,7 +65,8 @@ Conclave Academy at Highspire — and learning them is a story in itself.*
 | **The Chalice of Tides** | Held to any water, makes it healing — and, once a year, shows the drinker a drowned shore | One memory of the sea, freely given, never returned |
 | **The Key of Vael** | Opens any Vael door, Spire, or seal | Nothing. That is the terrifying part. The Vael built it to be used |
 | **Crown of Thorns** | The regalia of the Ashen Marches' clan-lords | A head that has bled for the Marches. It keeps count |
-| **The Far Lantern** | A lantern of the Lantern Quarter; its oil is long spent, its wick burns with a low and steady light. Carried west from Gullhaven by Avran of Aurenhold | To be set down beside a grey lamp on a far shore. Whether it carries a soul, or feeds on the dark it is carried through, is *Unresolved* |
+| **The Far Lantern** | A lantern of the Lantern Quarter; its oil is long spent, its wick burns with a low and steady light. Carried west from Gullhaven by Avran of Aurenhold | To be set down beside a grey lamp on a far shore. The far-shore entries say it now rests in a counting-house at a quay they call the Hollow, under a black scale, and that a room of men will not say what it wants. Whether it carries a soul, or feeds on the dark it is carried through, is *Unresolved* |
+| **The Expedition Book** | The King's own campaign book of the Dragonspire expedition, waxed cover, dragon's gold cloth folded inside. Found dry on the cairn at the Barrow's mouth, the ink of its last entry still wet | To be read in the order it was written, and never aloud past the last page. It keeps a true account of every lamp, and one page that is not in Brenna Marlow's hand at all |
 
 *Borrowed artifacts must be returned to their drawer in the tale that
 borrowed them — changed, charged, or at minimum explained.*

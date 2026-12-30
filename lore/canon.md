@@ -11,6 +11,13 @@
 - Current: **Queen-Regent Elira**, ruling for **Prince Rowan** (aged 9).
   Missing: her husband **King Therion II**. Rival claimant: **Duke Cassian**
   of the Ashen Marches.
+- The temple's keepers: **Mother Sella** (Lantern-Keeper) · **Wren
+  Halloway** (lighter) · **Sister Ivett** (moth-ledgers).
+- The mountain: **Brenna Marlow** (standard-bearer, keeper of the road,
+  unseen) · **Perrin Ash** (road-keeper at Highspire) · **Cleric Oren
+  Tallow** (fourth rider, missing).
+- The *Grey Gull*'s master: **Avran of Aurenhold**. Her ferryman:
+  **Captain Sef**.
 
 ## Dates
 
@@ -22,9 +29,12 @@ year is **412 FY**.
 | ~3000 years ago | The Vael Imperium rises; the Spires are built |
 | ~2800 years ago | **The Sundering** — Vael vanish; the Spires break |
 | 412 FY — Year 0 | Erathor the First unites the valleys; Aurenhold founded; the First Flame lit |
-| 325 FY | The Ashen War — the Marches hold against the Emberhost |
+| 87 FY | **The Ashen War** — the Marches hold against the Emberhost; Emberwatch is founded |
+| 190 FY | The Storm Peaks war under Therion I; the Ruins of Kharum are sealed |
+| 325 FY | The **second Emberhost rising**, ended at the Emberdeep; Emberwatch gains its second wall |
 | 409 FY | King Therion II rides to the Dragonspire Barrow and does not return |
 | 409–412 FY | **The Dimming** — Aurenhold's lanterns begin to die |
+| 412 FY, third winter | **The road up** — the temple book walks the sixty-one lamps of the mountain road upward; the road is found kept, and the lamps burn on the King's name |
 
 ## Places (tier one — do not rename)
 
@@ -32,6 +42,11 @@ Aurenhold · Gullhaven · Stonebridge · Duskmere · Highspire ·
 Emberwatch · Thornrest — and the dungeons: Dragonspire Barrow,
 Sunken Temple of Vael, Emberdeep Mines, Ruins of Kharum, the Hollow
 Tower, Barrow of the Lantern Knights.
+
+Roads that have names: **the Lantern Road** (Aurenhold to Gullhaven,
+the Crown's own road) and **the mountain road** (Highspire to the
+Barrow, counted as **sixty-one lamps**, lamp sixty-one at the Barrow's
+mouth).
 
 ## Beyond the western sea *(foreign, rumoured)*
 
@@ -44,6 +59,13 @@ Tower, Barrow of the Lantern Knights.
   in the third winter of the Dimming. Overdue.
 - **Mirrormere** — a still lake of the far kingdom, said to show not
   faces but fates. *(Rumour.)*
+- **The Hollow Quay** — a harbour named in the far-shore entries copied
+  out of the mountain book, where a **counting-house** is said to hold a
+  lamp that burns with no oil under a black scale. *(Rumour; no chart of
+  ours shows it.)*
+- **The far lantern** — the lamp Avran carried. Where it rests, and
+  whether the keeper standing in that doorway is Avran himself, is
+  *Unresolved*.
 
 ## Schools of magic
 

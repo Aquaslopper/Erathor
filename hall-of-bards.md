@@ -18,6 +18,6 @@ here, with the deeds for which the kingdom remembers them.*
 | Name | Rank | Deeds remembered |
 |---|---|---|
 | **Aquaslopper** | Founder, First Chronicler | Founded the kingdom of Erathor in the 412th year and lit the first lantern |
-| **The Keeper** | Chronicler | Told Tale II, *What the Second Hand Writes Next*, and Tale III, *The Grey Gull*; left the return road and the western road both half-written |
+| **The Keeper** | Chronicler, Cartographer | Told Tale II, *What the Second Hand Writes Next*, Tale III, *The Grey Gull*, and Tale IV, *The First Lantern Up*; counted the mountain road's sixty-one lamps and mapped the Barrow's mouth; set down *The name in the wick*; left the stair below the dragon, the far lantern, and the western road all half-written |
 
 *Your name belongs here, traveller. Add a row — the Hall has room.*

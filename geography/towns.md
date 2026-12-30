@@ -63,7 +63,10 @@ encouraging numbers.
   constantly
 - **Temple/Guild:** Shrine of Aurel; the **Conclave Academy — all schools to Lv. 5**, if you can pass the entrance humiliation
 - **Notable:** **High Sorcerer Veska**, head of the Conclave, who
-  grades entrance essays *and* omens
+  grades entrance essays *and* omens; and **Perrin Ash**, road-keeper
+  of the storm-lamps, whose storm-store below the town has been robbed
+  a keg at a time for three summers — paid for, always, in very old
+  coin
 
 ## 🌋 Emberwatch — *the town that watches the volcano*
 

@@ -62,4 +62,11 @@ whether any flame there will not go out. She is overdue. Whether
 Alderich is a true shore, an echo, or a face the western sea has shown
 us, the Wardens' maps do not say.
 
-*See also: [`aurenhold.md`](aurenhold.md) · [`towns.md`](towns.md) · [`dungeons-and-ruins.md`](dungeons-and-ruins.md) · [`../tavern/rumors.md`](../tavern/rumors.md) · [`../stories/tale-003-the-grey-gull.md`](../stories/tale-003-the-grey-gull.md)*
+Since the mountain road was walked, the temple's book has begun to
+carry entries in a hand that is not Erathorian: a hall of a hundred
+lamps, a lake still as a held breath, a grey lamp that gives no heat,
+and a lamp that burns with no oil set down in a counting-house at **a
+quay they call the Hollow**, under a black scale. Where that quay is,
+no chart of ours will say. *(Rumour.)*
+
+*See also: [`aurenhold.md`](aurenhold.md) · [`towns.md`](towns.md) · [`dungeons-and-ruins.md`](dungeons-and-ruins.md) · [`../tavern/rumors.md`](../tavern/rumors.md) · [`../stories/tale-003-the-grey-gull.md`](../stories/tale-003-the-grey-gull.md) · [`../stories/tale-004-the-first-lantern-up.md`](../stories/tale-004-the-first-lantern-up.md)*

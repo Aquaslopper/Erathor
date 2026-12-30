@@ -56,4 +56,33 @@ overworked Spire, in a dungeon whose seals have rotted — the Below
 leaks through. That is where imps come from. That is what the
 Lanterns of Aurenhold may be lighting against.
 
-*See also: [`the-making.md`](the-making.md) · [`gods-and-faith.md`](gods-and-faith.md) · [`../geography/dungeons-and-ruins.md`](../geography/dungeons-and-ruins.md)*
+## The name in the wick
+
+The older lighters will tell you, if the temple door is shut and the
+lamps are lit, that a lamp has three things that can feed it: oil,
+wick, and a **name**.
+
+Oil is the honest way, and the way of the city. A wick is the lamp's
+patience. A name is the old way, the mountain way, the way of the
+First Flame itself — for the songs hold that Erathor the First lit the
+tower-flame at Aurenhold by saying his own name into the dark and
+being answered. A name of the blood royal, spoken aloud to a wick,
+will light a lamp that has no oil in it and hold it steady, low, and
+without heat enough to melt the snow.
+
+The price is the whole of the law, and the law is this: **a name is
+spent, not borrowed.** Every speaking wears a little off it, the way
+a thumb wears a coin flat, and the wearing does not show until the
+name is thin. The Order's ledgers record eleven hundred speakings of
+one name on the Dragonspire road in three years, and the keeper who
+made them wrote that she could not, at the last lamp, say it whole.
+
+The Order's rule is older than the Dimming and has lately been read
+aloud in the temple: *no living royal name is to be spoken to a wick.*
+The Queen-Regent has heard the rule read. She has not asked why the
+reading was ordered, which the temple takes as an answer.
+
+What a lamp burns when a name is spent has not been recorded. No
+lighter has come back to record it. — *Unresolved.*
+
+*See also: [`the-making.md`](the-making.md) · [`gods-and-faith.md`](gods-and-faith.md) · [`../geography/dungeons-and-ruins.md`](../geography/dungeons-and-ruins.md) · [`../stories/tale-004-the-first-lantern-up.md`](../stories/tale-004-the-first-lantern-up.md)*
