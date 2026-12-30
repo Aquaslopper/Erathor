@@ -13,6 +13,7 @@ add to it — you need one good idea, placed in the right drawer.
 | A creature | `bestiary/creatures.md` (add a section) |
 | A spell or artifact | `magic/spells-and-artifacts.md` |
 | A god, rite, or piece of history | `lore/` |
+| Economy, treasury, military, politics or law | `crown/` — and if you add a number, add it to `tools/crown_ledger.py` too, so the books still balance |
 | A rumour | `tavern/rumors.md` — mark it *Unresolved* to invite contradiction |
 | A quest others can take up | `tavern/quest-board.md` |
 | A generator or tool | `tools/` — plain Python, no dependencies |

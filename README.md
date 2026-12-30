@@ -30,6 +30,7 @@ lantern that has gone out.
 | 📖 [`lore/`](lore/) | How the world was made, its gods, its magic, its peoples |
 | 🏰 [`geography/`](geography/) | The kingdom, its capital, its towns, its dungeons |
 | 👑 [`people/`](people/) | The troubled Royal House, guilds & factions, notable figures |
+| 🏛️ [`crown/`](crown/) | **How the kingdom runs** — economy & trade, the Treasury Ledger, the Host, politics, law & succession. With a working model in [`tools/crown_ledger.py`](tools/crown_ledger.py) |
 | 🔮 [`magic/`](magic/) | Spell schools, spells, and cursed artifacts |
 | 🐉 [`bestiary/`](bestiary/) | Creatures of the wild, the deep, and the Below |
 | 📜 [`stories/`](stories/) | The **Chronicle** and the tales of Erathor, in order |
@@ -43,7 +44,8 @@ lantern that has gone out.
 3. Read [`stories/tale-003-the-grey-gull.md`](stories/tale-003-the-grey-gull.md) — the lantern-keeper who sailed west.
 4. Read [`stories/tale-004-the-first-lantern-up.md`](stories/tale-004-the-first-lantern-up.md) — the road up the mountain, the lamps that burn on a name, and the stair below the last dragon.
 5. Open the [Atlas](https://aquaslopper.github.io/Erathor/) (or [`index.html`](index.html)) and click the towns on the map.
-6. Glance at the [Quest Board](tavern/quest-board.md) and pick a hook of your own.
+6. Read [`crown/README.md`](crown/README.md) — how the kingdom is fed, paid, defended and argued over — and run `python3 tools/crown_ledger.py`.
+7. Glance at the [Quest Board](tavern/quest-board.md) and pick a hook of your own.
 
 ---
 
@@ -112,7 +114,9 @@ Ideas waiting for a bard, a game-master, or a builder:
 - **A classic-style RPG ruleset** — classes, spell guilds, and dungeon
   crawling in the spirit of the old west-coast computer epics
 - **Generators** — more tools like the rumour generator: tavern names,
-  dungeon rooms, dragon hoards, cursed artifacts
+  dungeon rooms, dragon hoards, cursed artifacts *(the Crown Ledger
+  — budget, markets, musters and seasons — is built:
+  [`tools/crown_ledger.py`](tools/crown_ledger.py))*
 - **An anthology** — many voices, one kingdom: every contributor a
   traveller with a tale to tell by lantern-light
 - **The far shore** — the kingdom of Alderich across the western sea,

@@ -18,6 +18,7 @@ honest work is briefly considered.
 - **Notable:** **Captain Sef**, ferryman, who charges extra for
   mysteries and carries them for free — he carried the *Grey Gull*'s
   master out past the breakwater, and waits for him
+- **Trade & levies:** salt, smoked fish, leather and west goods out; grain and timber in. Customs yield 36,000 lanterns a year; harbour watch and marines, 220; the chain across the harbour mouth. See [`../crown/economy-and-trade.md`](../crown/economy-and-trade.md).
 
 ## 🌉 Stonebridge — *where the road crosses the river*
 
@@ -32,6 +33,7 @@ bridge older than the kingdom that no flood has ever moved.
 - **Notable:** **Master Tolka Ironvein**, bridge-warden, who can
   name every stone in the bridge and one in the Ruins of Kharum she
   will not discuss after dark
+- **Trade & levies:** Ironvein steel, tools, mint coin and ropework out; Crownlands grain southbound in. Tolls 19,500 lanterns a year; bridge garrison 180, Ironkin bridge guard 80 (Council-paid).
 
 ## 🐸 Duskmere — *the town on stilts*
 
@@ -48,6 +50,7 @@ baptize the dead as carefully as the living.
 - **Notable:** **Widow Fen**, boat-guide, who has rowed more parties
   to the Sunken Temple than any two guides living — *“guides plural,
   love. The other one's a ghost now.”*
+- **Trade & levies:** fen lamp-oil — the kingdom's lanterns burn it — reeds, boats and poultices out; grain, iron and salt in. Channel dues 6,500 lanterns; Fenling channel wardens, 140.
 
 ## 🔭 Highspire Town (Spirefall) — *under the broken tower*
 
@@ -67,6 +70,7 @@ encouraging numbers.
   of the storm-lamps, whose storm-store below the town has been robbed
   a keg at a time for three summers — paid for, always, in very old
   coin
+- **Trade & levies:** trained sorcerers, spell components and books out; grain and boots in. Small Crown contribution; storm-lamp signal watch, 60. The Tower wardens are Conclave-paid.
 
 ## 🌋 Emberwatch — *the town that watches the volcano*
 
@@ -83,6 +87,7 @@ the enemy is underneath.
 - **Temple/Guild:** Garrison shrine of Aurel & Kharr; **Spirit (Lv. 2)**, **Flame (Lv. 2)**
 - **Notable:** **Marshal Una Corvath**, garrison commander, who holds
   the wall and the town's patience in one hand
+- **Trade & levies:** ash-steel, brimstone and cheese out; grain above all in — two months in store, and the eight-day convoy is the town's lifeline. Legion core 900; clan levies up to 1,800 more, paid — by whom is the argument.
 
 ## 🌿 Thornrest — *the town you are not invited to*
 
@@ -96,5 +101,6 @@ by following a Warden, in daylight, politely.
 - **Shops:** woodcraft beyond price, poison beyond purchase
 - **Temple/Guild:** the Syl-shrines; **no guildhall** — druidic teaching only, and only for Wardens
 - **Notable:** **Warden-Prime Alyss**, who decides who leaves the wood
+- **Trade & levies:** woodcraft, dyes and treaty escort out; Ironvein iron and salt in. No Crown tax, no Crown garrison: the treaty is valued at 3,000 lanterns in kind, and the Wardens keep their own wood.
 
 *See also: [`atlas.md`](atlas.md) · [`aurenhold.md`](aurenhold.md) · [`dungeons-and-ruins.md`](dungeons-and-ruins.md)*

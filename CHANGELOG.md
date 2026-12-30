@@ -53,6 +53,28 @@ world itself, dated by the year of its acceptance.*
   served from this repo by GitHub Pages at
   [aquaslopper.github.io/Erathor](https://aquaslopper.github.io/Erathor/),
   and the README now presents the live kingdom.
+- **The kingdom is filled in** — the Crown drawer is raised
+  ([`crown/`](crown/README.md)): **Economy & Trade** (coin, prices,
+  guilds, the three great flows), **Treasury & Finance** (the Crown
+  Ledger for 412 FY: 197,500 lanterns received, 190,500 spent, a
+  24,000-lantern strongbox and a winter deficit), **the Military of
+  Erathor** (the Host's paid core of 1,920, levies, the Emberwatch
+  convoy, signal lanterns), and **Politics, Law & Succession** (the
+  Regency Council, the Council of Charters, Duke Cassian's case for
+  the High Assize, five laws in one kingdom). A working model of all
+  four is placed in the archives ([`tools/crown_ledger.py`](tools/crown_ledger.py):
+  `budget`, `prices`, `trade`, `muster`, `simulate`).
+- **Stories** — Tale V, *The Ledger of Lamps*, is told: the Council
+  of the Ledger sits on Palace Hill, refuses the lantern tax, signs
+  the Ironkin Toll Loan, doubles the Emberwatch convoy, and the
+  temple book enters a lamp as *owed*. See
+  [`stories/tale-005-the-ledger-of-lamps.md`](stories/tale-005-the-ledger-of-lamps.md).
+- **People** — **Petra Vale** (Keeper of the Crown Ledger), **Ser
+  Corwin Hale** (Muster-Master), **Mabs Till** (Guildspeaker) and
+  **Ledger-Assessor Karga Ironvein** take their rows; the garrisons,
+  tolls and exports of every town are entered in
+  [`geography/towns.md`](geography/towns.md); six new Crown quests
+  are pinned to the board and three new rumours to the tavern wall.
 
 ---
 

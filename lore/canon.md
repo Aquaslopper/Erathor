@@ -48,6 +48,24 @@ the Crown's own road) and **the mountain road** (Highspire to the
 Barrow, counted as **sixty-one lamps**, lamp sixty-one at the Barrow's
 mouth).
 
+## Crown institutions & coin *(412 FY)*
+
+- Coin: **flame** (gold) = 20 **lanterns** (silver) = 200 **bits**
+  (copper). Struck at Stonebridge under Ironkin assay. All Ledger,
+  price and payroll figures use these.
+- **The Crown Ledger** — revenue received 197,500 lanterns, spent
+  190,500, strongbox 24,000 in winter 412 FY. Keeper: **Petra Vale**.
+  See [`../crown/treasury-and-finance.md`](../crown/treasury-and-finance.md).
+- **The Host** — paid core 1,920 (Lantern Watch 300, household
+  knights 120, bridge garrison 180, harbour watch 220, channel
+  wardens 140, signal watch 60, Emberwatch Legion 900). Muster-Master:
+  **Ser Corwin Hale**. See [`../crown/military-of-erathor.md`](../crown/military-of-erathor.md).
+- **The Regency Council** sits with the Guildspeaker (**Mabs Till**,
+  for the Council of Charters) and the Ironkin Ledger-Assessor
+  (**Karga Ironvein**). The High Assize of Aurel is competent to hear
+  a vacancy petition; none has yet been brought to judgement.
+  See [`../crown/politics-law-and-succession.md`](../crown/politics-law-and-succession.md).
+
 ## Beyond the western sea *(foreign, rumoured)*
 
 - **Alderich** — the far kingdom across the western sea, as its own
