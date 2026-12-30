@@ -29,11 +29,7 @@ jobs:
       - name: Assemble the Pages artifact
         run: |
           mkdir -p .pages
-          shopt -s dotglob
           for entry in *; do
-            case "$entry" in
-              .git|.github) continue ;;
-            esac
             cp -R "$entry" .pages/
           done
           ls -la .pages
