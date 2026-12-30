@@ -42,5 +42,12 @@
    not exist yet. This year's students are advised not to count
    floors from inside. — Heard at the Falling Star, Highspire.
 
+9. **The book writes the road.** *Unresolved.*
+   The Quarter's lantern-book, kept in two hands at the Temple of
+   Aurel, has begun writing entries for lanterns no lighter in
+   Aurenhold has ever lit — down a mountain, in order. The last
+   entry is a name. — Heard at the Lantern's Rest, from a lighter
+   who asked not to be named.
+
 *Add a rumour: number it, source it, mark it Unresolved. Future
 bards are responsible for arguing with you.*

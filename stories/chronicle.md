@@ -19,6 +19,7 @@
 | Tale | Title | Time | Place |
 |---|---|---|---|
 | [Tale I](tale-001-the-last-lantern.md) | The Last Lantern of Aurenhold | 412 FY, winter | Aurenhold |
+| [Tale II](tale-002-the-second-hand.md) | What the Second Hand Writes Next | 412 FY, winter | Aurenhold |
 
 *Add your tale's line here when you add your tale. One row, honestly
 dated, so the next bard's story can hang on it.*

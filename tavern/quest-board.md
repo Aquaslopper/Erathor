@@ -8,14 +8,18 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
 
 ## 🔥 The Dimming (the kingdom's own quest)
 
-1. **What does the second hand write next?** — Continue Tale I.
-   The book in two hands, the Flame burning higher. *A story.*
-2. **The King's return road** — Kael Vane rode it. Write the
+1. **The King's return road** — Kael Vane rode it. Write the
    expedition, or the standard-bearer's descent, or the cleric who
    never came back. *A story, from any one voice.*
-3. **A lantern that must not go out** — Prince Rowan's gift is
+2. **A lantern that must not go out** — Prince Rowan's gift is
    becoming public. Who offers to teach him? Who offers to *use*
    him? *A story.*
+3. **The return road, half-written** — The temple book has begun
+   writing the Dragonspire return road, lantern by lantern, and has
+   written one name: Brenna Marlow, the standard-bearer, unseen in
+   Aurenhold since the expedition returned. Find her — or read what
+   the second hand writes when it reaches the end of the road.
+   *A story.*
 
 ## 🗺️ New places to map
 
@@ -45,6 +49,10 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
 12. **Roll the rumour generator** — run
     [`../tools/tavern_rumor.py`](../tools/tavern_rumor.py), take the
     rumour it gives you, and pin the better version to the board.
+
+## ✅ Completed
+
+~~1. **What does the second hand write next?** — *Done: [Tale II](../stories/tale-002-the-second-hand.md), What the Second Hand Writes Next.*~~
 
 *Completed quests are moved to the bottom, struck through, and
 entered in the [Chronicle](../stories/chronicle.md) — where everyone
