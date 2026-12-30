@@ -3,6 +3,8 @@
 > *A fantasy kingdom in the classic style — knights, clerics, sorcerers,
 > elementals, ancient ruins, haunted dungeons, and a throne that is not
 > yet secure. Built in the open, one scroll at a time.*
+>
+> Rival Kingdom: https://github.com/Aquaslopper/Alderich
 
 🌐 **The kingdom is live.** Open the Interactive Atlas & Codex in your
 browser at **[aquaslopper.github.io/Erathor](https://aquaslopper.github.io/Erathor/)**
