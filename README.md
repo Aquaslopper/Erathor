@@ -33,8 +33,9 @@ lantern that has gone out.
 **New here? Take this path:**
 
 1. Read [`stories/tale-001-the-last-lantern.md`](stories/tale-001-the-last-lantern.md) — 10 minutes, the heart of the present mystery.
-2. Open the [Atlas (`index.html`)](index.html) and click the towns on the map.
-3. Glance at the [Quest Board](tavern/quest-board.md) and pick a hook of your own.
+2. Read [`stories/tale-002-the-second-hand.md`](stories/tale-002-the-second-hand.md) — what the second hand writes next.
+3. Open the [Atlas (`index.html`)](index.html) and click the towns on the map.
+4. Glance at the [Quest Board](tavern/quest-board.md) and pick a hook of your own.
 
 ---
 

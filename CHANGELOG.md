@@ -14,6 +14,9 @@ world itself, dated by the year of its acceptance.*
   Atlas & Codex, is raised so travellers may walk the kingdom.
 - The first rumour generator is placed in the Gullhaven tavern
   ([`tools/tavern_rumor.py`](tools/tavern_rumor.py)).
+- **Stories** — Tale II, *What the Second Hand Writes Next*, is told:
+  the temple book begins the return road, and writes one name.
+  See [`stories/tale-002-the-second-hand.md`](stories/tale-002-the-second-hand.md).
 
 ---
 

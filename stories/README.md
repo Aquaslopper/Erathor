@@ -4,7 +4,8 @@ The stories of the kingdom, told in the order they occurred — not
 the order they were written. Follow the gold thread:
 
 1. **[Tale I — The Last Lantern of Aurenhold](tale-001-the-last-lantern.md)**
-2. *Your tale here.*
+2. **[Tale II — What the Second Hand Writes Next](tale-002-the-second-hand.md)**
+3. *Your tale here.*
 
 ## How tales work in this archive
 
