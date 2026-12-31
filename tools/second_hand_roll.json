@@ -1,0 +1,88 @@
+{
+  "roll": "The Roll of Unclaimed Hands",
+  "keeper": "Sister Ivett, Temple of Aurel",
+  "ordered": "412 FY, Bloommoon, by the High Assize of Aurel at its first summer term — see stories/tale-009-the-road-below.md",
+  "rule": "A line found in a copy that leaves a room (a walking copy, a clerk's copy, a quest scroll carried west) is an entry, and an entry in Erathor is a debt. It is entered with the copy it was found in, the line itself, and the grammar it was written in, marked unclaimed. No margin is scraped. No gloss is sold.",
+  "covered_files": [
+    "stories/tale-008-the-hour-behind.md",
+    "stories/tale-fs-003-the-open-letter.md",
+    "stories/tale-009-the-road-below.md",
+    "stories/tale-fs-004-the-account-of-the-road.md",
+    "lore/the-far-shore-dossier.md"
+  ],
+  "entries": [
+    {
+      "n": 1,
+      "copy": "the walking copy of the moth-ledgers kept at the Gull & Anchor",
+      "line": "No name left to spend, and no road below to carry it",
+      "grammar": "erathorian",
+      "where": "Gullhaven, the Gull & Anchor, 412 FY third week of thaw",
+      "entered_by": "Sister Ivett",
+      "mark": "unclaimed"
+    },
+    {
+      "n": 2,
+      "copy": "Sister Ivett's walking book of the moth-ledgers",
+      "line": "One lamp owed to the road",
+      "grammar": "erathorian",
+      "where": "Temple of Aurel, 412 FY third week of thaw",
+      "entered_by": "Sister Ivett",
+      "mark": "unclaimed"
+    },
+    {
+      "n": 3,
+      "copy": "the walking copy carried west aboard the Grey Gull",
+      "line": "figures only",
+      "grammar": "erathorian",
+      "where": "the crossing, Thawmoon 413",
+      "entered_by": "Sister Ivett",
+      "mark": "unclaimed"
+    },
+    {
+      "n": 4,
+      "copy": "the temple book's own sixty-second page",
+      "line": "the road does not end here",
+      "grammar": "erathorian",
+      "where": "Temple of Aurel, written in the winter, read in the third week of thaw",
+      "entered_by": "Sister Ivett",
+      "mark": "unclaimed"
+    },
+    {
+      "n": 5,
+      "copy": "the walking copy of the far shore's quest scroll, The Westward Lamps",
+      "line": "The lamp owed west is entered. It is not spent",
+      "grammar": "alduric",
+      "where": "the Hollow Quay, Stormhaven, received Seedmoon 413 behind an unbroken seal",
+      "entered_by": "Sister Ivett",
+      "mark": "unclaimed, and entered as found"
+    },
+    {
+      "n": 6,
+      "copy": "the duplicate of the Harbour Reeve's weekly coast count",
+      "line": "entered, not spent",
+      "grammar": "alduric",
+      "where": "Stormhaven harbour house, received Seedmoon 413 behind an unbroken seal",
+      "entered_by": "Sister Ivett",
+      "mark": "unclaimed, and entered as found"
+    },
+    {
+      "n": 7,
+      "copy": "the watch-roll of the far shore's Last Gate",
+      "line": "entered, not spent",
+      "grammar": "alduric",
+      "where": "the Last Gate, in the gap left for the dead for nineteen years, received Seedmoon 413",
+      "entered_by": "Sister Ivett",
+      "mark": "unclaimed, and entered as found"
+    },
+    {
+      "n": 8,
+      "copy": "Sister Ivett's walking book of the moth-ledgers",
+      "line": "the account is kept",
+      "grammar": "erathorian",
+      "where": "Temple of Aurel, Bloommoon 412 FY, the night the answer to Alderich was copied out",
+      "entered_by": "Sister Ivett",
+      "mark": "unclaimed"
+    }
+  ],
+  "note": "Eight entries, seven distinct lines of the steadier hand, in two grammars, entered as found. Three of them were written in a foreign Rune on a shore that is not ours and brought home behind unbroken seals — the seals are ours and the writing is not, and the roll holds both facts without joining them. The High Assize's finding: the hand at Aurenhold is the book's own steadier hand, the hand at the Hollow Quay is Avran of Aurenhold's, and the two are two hands who have learned the same account. Whether the hand at Aurenhold is only the book, or whether something at the foot of the stair is teaching both alphabets, is Unresolved. Run tools/second_hand_roll.py --check; a line found in a covered scroll and not on this roll is a debt unwritten."
+}

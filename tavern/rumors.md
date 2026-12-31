@@ -213,5 +213,59 @@
    Heard in the Temple of Aurel, from a keeper who asked not to be
    named (the Hand's habits are catching, both shores).
 
+29. **The summer Assize's ruling.** *Confirmed — see
+   [Tale IX](../stories/tale-009-the-road-below.md).* The High Assize
+   sat its first summer term and judged the three inquiries. The King
+   remains **delayed** and the inquiry stands open until the stair
+   below the Barrow is walked lower; the sealed succession papers stay
+   sealed under the court's own seal; and Flame-and-name affirms that
+   a name is spent, not borrowed — **no living royal name to a wick**
+   — while ordering the **sixty-second lamp built on fen oil**, with
+   no name spoken to its wick. The road below the Barrow is to be paid
+   for in oil and in counting, not in names. — Heard in the Temple of
+   Aurel, from a keeper who read the judgement aloud twice.
+
+30. **The roll of unclaimed hands.** *Unresolved.* The Assize has
+   ordered a roll kept in the Temple of Aurel, under its seal at both
+   ends: every line found in a copy that leaves a room — a walking
+   copy, a clerk's copy, a quest scroll carried west — is entered on
+   it with the copy, the line and the grammar it was written in,
+   marked *unclaimed*. No margin scraped, no gloss sold. Eight entries
+   stand on it in two grammars, three of them written in a foreign
+   Rune and brought home behind unbroken seals. Who writes in both
+   alphabets is still open; the roll is the answer to everything else.
+   — Heard at the Lantern's Rest, from a keeper who will not say
+   whether the roll is a comfort.
+
+31. **Sixty-one steps, and a sixty-second begun.** *Unresolved — see
+   [Tale IX](../stories/tale-009-the-road-below.md).* The counted
+   walk of the stair below the Barrow: one hundred and eight steps to
+   the first landing, the stair running down and west, the air changing
+   at the sixty-first step, the oil lamp's flame leaning west below it
+   — and on the landing's wall, in no clerk's hand, **sixty-one cut
+   marks complete and a sixty-second begun and not finished**, the
+   same arithmetic as the road above. — Heard at the Falling Star,
+   Highspire, from a road-keeper who has stopped filing reports.
+
+32. **A shadow that does not return.** *Unresolved.* On the stair
+   below the Barrow the counted party's lamp cast a shadow that leaned
+   **west** and did not move when they moved the lamp — and where it
+   fell, the flame did not warm the stone. Measured against the
+   compass: west by west-south-west, the same angle the far shore
+   reports of the wedge of dark on its counting-house wall. — Heard at
+   the Temple of Aurel, from a clerk who counted the angle twice and
+   got the same number twice.
+
+33. **The far shore's quest on the Lantern Road.** *Unresolved.*
+   Alderich has posted a charge at its Hall of the Sun to walk the
+   stair down and west beneath our Barrow: a crew with a lamp lit at a
+   foreign hearth, a bound name, and four questions to answer with
+   figures. Erathor has answered with its own count of the head of the
+   stair — and the far shore's register now stands at our Bloommoon
+   answer, **one moon late, with the reason entered**, because the
+   answer was the Assize's judgement and a court cannot be hurried by
+   a register. — Heard at the Gull & Anchor, from Captain Sef, who
+   charged nothing extra for the reason.
+
 *Add a rumour: number it, source it, mark it Unresolved. Future
 bards are responsible for arguing with you.*

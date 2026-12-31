@@ -21,6 +21,10 @@
 | 412 FY, late winter turning to first spring (Frostmoon 413 in Alderich) | **The sale that failed** — the ink-hand reaches the Hollow Quay with his name spent into the Hand's silence; the Nightscale cannot sell the asking of the far lantern, Erathor having answered first. Maren cuts the first **west** notch on her tally and tallies the keeper in the door — Avran of Aurenhold, keeper of the Far Lantern since Stillmoon — under it; Kerrin enters the Hand as owing one lamp, payable west. See [Far-Shore Tale II](tale-fs-002-the-keeper-in-the-door.md) |
 | 412 FY, third week of thaw (Thawmoon 413 across the sea) | **The hour behind** — the sixty-first lamp's entry is written an hour behind its lighter for the first time, the name nearly spent; the sixty-second page stands with no fuel entered under it; the Flame-and-name inquiry hears the Order's evidence and reaffirms the Prince under the court's protection, custody refused to palace and Marches alike. See [Tale VIII](tale-008-the-hour-behind.md) |
 | Thawmoon 413 (412 FY, third week of thaw) | **The open letter** — Alderich asks the Far Lantern its first question aloud (*"A name"*), seals the Ward of the True Word, shuts the moth-ledger channel, and sends an unciphered letter west aboard the *Grey Gull*, home masterless to Gullhaven. Read aloud at the Gull & Anchor and pinned beside the board *East shore — grey flames*; Erathor answers figures-only for their tally, doctrine attributed, and finds glosses writing themselves in the margins of walking copies. See [Far-Shore Tale III](tale-fs-003-the-open-letter.md) |
+| Seedmoon 413 (412 FY, the bloom's first weeks) | **The Assay of the Two Tables** *(across the sea)* — Alderich weighs our figures on its own beam, seals a copy-ward over every copy that leaves its counting-rooms, enters what is found written rather than erasing it, opens a register of Erathor's turns at the Hollow Quay, and posts a quest scroll to walk the stair down and west beneath the Barrow. Three of its sealed copies come home glossed. See [Far-Shore Tale IV](tale-fs-004-the-account-of-the-road.md) |
+| 412 FY, Bloommoon | **The summer Assize** — the High Assize sits its first summer term and judges the three inquiries: the King remains *delayed* and the inquiry stands open until the stair below the Barrow is walked lower; the sealed succession papers stay sealed under the court's own seal; and Flame-and-name affirms that a name is spent, not borrowed, orders the **sixty-second lamp built on fen oil with no name to its wick**, and orders the **Roll of Unclaimed Hands** kept in the Temple of Aurel. See [Tale IX](tale-009-the-road-below.md) |
+| 412 FY, Bloommoon | **The counted walk** — the head of the stair below the Barrow is counted and walked, in daylight, on an oil-fed lamp with no name: one hundred and eight steps to the first landing, the stair running down and west, the air changing at the sixty-first step, the flame leaning west below it, sixty-one cut marks complete and a sixty-second begun, a clay tree-and-crown carried up out of the stair's water, and a shadow that does not move when the lamp moves. See [Tale IX](tale-009-the-road-below.md) |
+| 412 FY, Bloommoon | **The account of the road** — Erathor answers Alderich's Seedmoon turn in two packets plus the roll: the figures weighed on Erathor's beam, the finding on the two hands (the book at Aurenhold, the keeper at the Hollow Quay), the count of the stair's head, and the answer that arrives one moon after the turn their register named, with the reason entered. See [Far-Shore Tale IV](tale-fs-004-the-account-of-the-road.md) |
 | 409–412 FY | **The Dimming** — Aurenhold's lanterns begin to die, street by street |
 
 ## The tales, in the order they happen
@@ -35,6 +39,7 @@
 | [Tale VI](tale-006-the-cipher-of-the-grey-gull.md) | The Cipher of the *Grey Gull* | 412 FY, late winter | Temple of Aurel & the road from Gullhaven |
 | [Tale VII](tale-007-the-assize-of-the-unlit-lamp.md) | The Assize of the Unlit Lamp | 412 FY, first spring sitting | Temple of Aurel & the High Assize, Aurenhold |
 | [Tale VIII](tale-008-the-hour-behind.md) | The Hour Behind | 412 FY, third week of thaw | The mountain road, the Barrow's mouth & the Temple of Aurel |
+| [Tale IX](tale-009-the-road-below.md) | The Road Below | 412 FY, Bloommoon | The High Assize of Aurel, the Barrow's mouth & the stair's first landing |
 
 ## The Far-Shore Tales, in the order they happen
 
@@ -45,6 +50,7 @@
 | [ I ] | The Ink-Hand | 412 FY, late winter | Temple of Aurel, Aurenhold & the Lantern Road |
 | [ II ] | The Keeper in the Door | Frostmoon 413 (412 FY, late winter turning to first spring) | Hollow Quay counting-house, Stormhaven; the Lamp Shore of Mirrormere |
 | [ III ] | The Open Letter | Thawmoon 413 (412 FY, third week of thaw) | Gullhaven (the Gull & Anchor) & the Temple of Aurel; reported from the Hollow Quay, Stormhaven |
+| [ IV ] | The Account of the Road | 412 FY, Bloommoon (answering Alderich's Seedmoon 413 turn) | Gullhaven, the Temple of Aurel & the High Assize; the stair's first landing; reported from the Hollow Quay |
 
 *Add your tale's line here when you add your tale. One row, honestly
 dated, so the next bard's story can hang on it.*

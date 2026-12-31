@@ -1,0 +1,26 @@
+name: Second-Hand Roll
+
+# The High Assize ordered the Roll of Unclaimed Hands kept in the
+# Temple of Aurel: a line found in a copy that leaves a room is an
+# entry, and an entry in Erathor is a debt. This check walks the
+# scrolls in which walking copies and unclaimed lines are written down
+# (tools/second_hand_roll.json) and fails when a gloss is found that is
+# not entered on the roll, or when an entry stands with no copy behind
+# it. A green run means every debt on the roll is paid in writing.
+on:
+  schedule:
+    - cron: "41 9 * * 1" # Mondays, after the far-shore watch's bell
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  roll:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Erathor
+        uses: actions/checkout@v4
+
+      - name: Walk the roll of unclaimed hands
+        run: python3 tools/second_hand_roll.py --check

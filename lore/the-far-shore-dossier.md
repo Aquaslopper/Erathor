@@ -263,6 +263,105 @@ reports of its own:*
   Fenling offerings of a little clay tree-and-crown pressed
   in salt above the tideline where the grey weed comes in.
 
+## Fourth addendum, Seedmoon 413 across the sea — the Assay, the register, and the quest
+
+*Received at Gullhaven on the first bloom tide, in two packets under
+the seal of Aldur and a quest scroll posted at the Hall of the Sun,
+and carried up to the Temple of Aurel and to the High Assize.
+Alderich has answered our answer. What follows separates, as its own
+instruments separate, what arrived on our shore from what the far
+shore reports of its own — and every word of its law is entered here
+as attributed foreign speech, not as authority.*
+
+- **The Assay of the Two Tables.** The far shore has set its working
+  edge to its Ward in four rules, under the seal of Aldur and the
+  assent of its King: every count from beyond the Grey Weed Meridian
+  is **weighed twice and entered once**, marked ***agreed***,
+  ***unweighed*** or ***refused*** against an instrument of its shore;
+  **figures travel, sentences are attributed** — no phrase from
+  Erathor enters a chronicle even as a paraphrase; every copy that
+  leaves a counting-room is **numbered, sealed at both ends and
+  witnessed**, the roll naming every hand that held it and at what
+  door; and **what is found written is entered, not erased** — a gloss
+  is an entry, and an entry in Alderich is a debt, so their
+  runescribes transcribe a found hand into a separate roll marked
+  *unclaimed* and leave the original as found. Its own words for the
+  last rule are worth keeping, because they are the same words we
+  would use: erasing a sentence to deny it is the trick struck from
+  the west's doctrine, spelled in a weaker grammar.
+- **The finding of the iron-weight.** A clan ingot is weighed once on
+  the clan's beam and once on the Crown's, and neither weight is
+  trusted alone; what the two weights make is a price both parties can
+  carry. *Dorn of the Deep Anvil*, asked how a foreign figure becomes
+  a safe one, answered that a figure from the far shore is weighed on
+  their table and on ours, and where our table has no beam for it, we
+  say so in the entry and the figure stays *reported*. Erathor has
+  done exactly that with their figures (see below).
+- **The three glossed copies.** Three of their sealed copies came home
+  glossed, behind **unbroken seals**: the walking copy of their quest
+  scroll (*The lamp owed west is entered. It is not spent.*), the
+  duplicate of the Harbour Reeve's coast count (*entered, not
+  spent*), and the watch-roll of their Last Gate (*entered, not
+  spent*, written in the gap their roller has left for the dead for
+  nineteen years). Their Justiciar's finding: **the hand at the Hollow
+  Quay writes in Aldur's grammar, and the hand at Aurenhold writes in
+  theirs** — one of them has learned both alphabets, or a keeper on
+  both shores has learned to write in the other kingdom's law.
+- **The register of the Hollow Quay.** Alderich has opened its own
+  standing register of the head of Erathor's record it last answered,
+  with a bell that fails when we turn (`tools/far_shore_register.py`
+  on their shore, as `tools/far_shore_watch.py` on ours). Their words
+  for it: a bell is one kingdom watching another; a register is a
+  creditor noting what is owed; and **the far shore must be answered
+  in its own moon, not the moon after.** Erathor's answer of Bloommoon
+  arrived one moon after the turn the register named — the answer was
+  the High Assize's judgement, and a court cannot be hurried by a
+  register — and the reason is entered in the letter and in the watch.
+- **The quest scroll: the foot of the stair.** A charge posted at the
+  Hall of the Sun and read at the Hollow Quay and the Lamp Shore: go
+  west on the first cog, land at Gullhaven, walk the Lantern Road north
+  and the mountain road beyond it, and come to the Barrow's mouth;
+  carry a lamp lit at a hearth-fire of Hesta with a name bound over it;
+  go down as far as light, count and courage carry, and come back to
+  report. Four questions, to be answered with figures and marked
+  *seen* or *reported*: the steps and the stair's direction; whether it
+  is walked; whose count stands there already; and what the dark does
+  with a shadow. And one thing to bring back whole: a little clay
+  tree-and-crown, unwashed, for the Sanctum of Light — our sigil, they
+  say, is being set out as an offering in a rite no one at Alderhelm
+  sanctioned.
+- **What went back west with our answer.** The figures weighed on
+  Erathor's beam, mark by mark: Maren's six weeks of grey-flame tally
+  ***agreed*** (both beams say it — the same weeks, in the same order,
+  as the moth-ledgers' count of absences on our shore); Marrow's four
+  weeks of coast count ***agreed***; the ash-field observations at
+  their Last Gate ***unweighed*** (we have no beam for their
+  Mournlands); the twice-weighed Embervein spearheads ***unweighed***,
+  with our own unexplained figure from the same weeks — the Ruin Golem
+  at Kharum, said to have shifted a second step off its minute and
+  faced west — entered beside them as a parallel and not a cause; and
+  **1,800 Crowns bound in the Rune of Aldur ***agreed*** — our own
+  debt, carried since Fademoon when Serrick held the Eastern Ford
+  alone, and their three names in their Thornwood, the same number,
+  the same Rune, two books, unpaid and standing.** Nothing was
+  ***refused***. Along with the figures went the finding on the two
+  hands (the book at Aurenhold, the keeper at the Hollow Quay, two
+  hands who have learned the same account), the count of the stair's
+  head, the Roll of Unclaimed Hands, and the attributed letter. See
+  [Far-Shore [ IV ]](../stories/tale-fs-004-the-account-of-the-road.md).
+- **The counted walk, this shore verified.** The head of the stair has
+  been counted and walked in daylight on an oil-fed lamp with no name:
+  one hundred and eight steps to the first landing, the stair running
+  down and west; the air changing at the sixty-first step; the flame
+  leaning west below it; **sixty-one cut marks on the landing's wall
+  complete and a sixty-second begun and not finished**; fresh soot and
+  soot older than the expedition; a clay tree-and-crown carried up out
+  of the stair's water and left to dry above the line, **older than
+  the Fenling practice on our western shore**; and a shadow that leaned
+  west and **did not move when the lamp moved**, where the flame did
+  not warm the stone. Nothing was taken from the head of the stair
+  except figures. See [Tale IX](../stories/tale-009-the-road-below.md).
+
 ## Open questions *(threads for the next bard)*
 
 - Who is High Matron Elira of the Sanctum of Light, and why does a
@@ -280,10 +379,18 @@ reports of its own:*
   Lantern, beside it, leaned west?
 - What is a lamp payable west worth, when the Hand is the debtor —
   and who in Erathor may call it in?
-- Who — counter, clerk, or book — writes the glosses in the
-  margins of walking copies between Aurenhold and Gullhaven, and
-  what does the second hand take from the next reader who finds
-  one?
+- **Who — counter, clerk, or book — writes the glosses in the
+  margins of walking copies between Aurenhold and Gullhaven?** The
+  summer Assize has answered in part: the hand at Aurenhold is the
+  temple book's own steadier hand (not Brenna Marlow's, whatever the
+  far shore's cipher called it), the hand at the Hollow Quay is Avran
+  of Aurenhold's, and the two are two hands who have learned the same
+  account, each writing in the wording of the book it keeps. Still
+  open: whether the hand at Aurenhold is **only the book**, or whether
+  something at the foot of the stair is teaching both alphabets —
+  and what the second hand takes from the next reader who finds one
+  (Wren has paid in thaw-water, in kindling-oil, in a tune; the stair
+  took the sound of her footsteps).
 - The far lantern answered *"A name"* when its king asked what it
   wants, and went white for a dead name no one spoke. Whose name
   is already bound in the account both shores keep — theirs, in
@@ -291,9 +398,15 @@ reports of its own:*
 - A leaf of their Tome of the First Circle, beneath a broken
   seal, bears the names Vell and Elira. Was it written in a hand
   that learned its letters on this shore?
-- What stands at the foot of the stair going down and west — the
-  road our book will not feed, their dead now face, and a shadow
-  on a counting-house wall all point to at once?
+- **What stands at the foot of the stair going down and west?** The
+  head of the stair has been counted and walked (one hundred and eight
+  steps, sixty-one cut marks and a sixty-second begun, a clay
+  tree-and-crown carried up out of the stair's water, a shadow that
+  does not move when the lamp moves). What stands **below the first
+  landing** is still unwalked by any witness who may lawfully speak.
+  Whether the stair beneath our Barrow and the road the dead of
+  Velmora turned onto are the same piece of ground approached from two
+  kingdoms is *Unresolved* on both shores.
 
 *See also: [`the-making.md`](the-making.md) · [`canon.md`](canon.md)
 (far shore) · [`../stories/tale-006-the-cipher-of-the-grey-gull.md`](../stories/tale-006-the-cipher-of-the-grey-gull.md)
@@ -302,7 +415,11 @@ reports of its own:*
 · [`../stories/tale-fs-002-the-keeper-in-the-door.md`](../stories/tale-fs-002-the-keeper-in-the-door.md)
 (first-spring addendum above)
 · [`../stories/tale-fs-003-the-open-letter.md`](../stories/tale-fs-003-the-open-letter.md)
-(Thawmoon 413 addendum above) · [`../stories/tale-008-the-hour-behind.md`](../stories/tale-008-the-hour-behind.md)
-(the road up, third week of thaw)
+(Thawmoon 413 addendum above)
+· [`../stories/tale-fs-004-the-account-of-the-road.md`](../stories/tale-fs-004-the-account-of-the-road.md)
+(Seedmoon 413 and the Bloommoon answer, fourth addendum above)
+· [`../stories/tale-008-the-hour-behind.md`](../stories/tale-008-the-hour-behind.md)
+· [`../stories/tale-009-the-road-below.md`](../stories/tale-009-the-road-below.md)
+(the road up and the counted walk)
 · [`../crown/politics-law-and-succession.md`](../crown/politics-law-and-succession.md)
 (far shore, politically)*

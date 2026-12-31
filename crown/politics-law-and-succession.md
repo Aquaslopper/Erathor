@@ -214,6 +214,60 @@ shores: true figures walk; sentences are attributed; and no
 foreign crowns' grammar, theirs or ours, is entered as law
 in the other's hall.
 
+### Bloommoon 412 FY — the summer Assize's judgement
+
+The court sat its first summer term with the far shore's Seedmoon
+packet before it — the Assay of the Two Tables, the register of the
+Hollow Quay, the quest scroll, and the fourth dossier — and judged the
+three inquiries it had ordered in the spring. The judgement, entered
+in the court's own hand:
+
+1. **Return or death — the inquiry stands open.** No body, no return,
+   no witness who has come back from the Barrow's mouth to speak. The
+   court will not declare the King dead, and will not declare the
+   throne vacant, while a stair beneath the Barrow remains unwalked by
+   any witness who may lawfully speak. **The head of that stair has
+   been counted and walked once, in daylight, on an oil-fed lamp with
+   no name** — one hundred and eight steps to the first landing, the
+   air changing at the sixty-first step, sixty-one cut marks complete
+   and a sixty-second begun — and the inquiry stands open until the
+   stair is walked lower. The King remains **delayed**.
+2. **The sealed succession papers — sealed still.** The papers of the
+   Ironkin houses remain sealed under the **Assize's own seal**, and
+   Karga Ironvein's two re-engrossed drafts remain in the court's
+   chest. No draft, no re-engrossment and no name is to be read into
+   the succession while the throne stands delayed. A flame that burns
+   low is not a declaration, and a court that cannot light a lamp is
+   not a coroner. The Regency commission continues.
+3. **Flame-and-name — affirmed, and the road paid for in oil.** A name
+   is spent, not borrowed, and no living royal name is spoken to a
+   wick. Prince Rowan remains under the court's protection; his name,
+   his touch and his gift are not evidence, and his custody is refused
+   to palace and Marches alike. **The sixty-second lamp is ordered
+   built on fen oil, honestly purchased, with no name spoken to its
+   wick**, and carried to the head of the stair by the counted party:
+   the road below the Barrow is a road the kingdom will pay for in oil
+   and in counting, not in names. And **the Roll of Unclaimed Hands is
+   ordered kept** in the Temple of Aurel — a line found in a copy that
+   leaves a room is an entry, and an entry in Erathor is a debt; no
+   margin is scraped, no gloss is sold.
+
+The Duke's proctor asked, through all of it, one question: if the
+court will not let a foreign law sit in its hall, why does it enter
+the far shore's lines in its own roll? The Presiding Judge's answer is
+entered with the judgement: *because the lines are found in our
+copies. A line found in a copy that leaves our room is ours to keep,
+whatever grammar it is written in. We do not scrape it, we do not sell
+it, and we do not pretend we did not find it. That is not their rule.
+It is ours, and it is older.*
+
+The answer that went west to Alderich — the weighing of its figures on
+our beam, the finding on the two hands, the count of the stair's head
+and the roll — is told in
+[Far-Shore [ IV ]](../stories/tale-fs-004-the-account-of-the-road.md);
+the counted walk itself is told in
+[Tale IX](../stories/tale-009-the-road-below.md).
+
 *See also: [`treasury-and-finance.md`](treasury-and-finance.md) ·
 [`military-of-erathor.md`](military-of-erathor.md) ·
 [`economy-and-trade.md`](economy-and-trade.md) ·
