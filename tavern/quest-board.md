@@ -25,9 +25,13 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
    down and west. Beneath it: *light it.* Somebody must build it.
    *A story, and a climb.* **Advanced in
    [Tale VIII](../stories/tale-008-the-hour-behind.md): the page
-   stands as written in the winter, but no fuel is entered under it
-   this spring, and the Assize forbids spending a living name to
-   feed it. Still open — somebody must still build it.**
+   stands as written in the winter, no fuel entered under it, and the
+   Assize forbids spending a living name to feed it. Advanced again in
+   [Tale IX](../stories/tale-009-the-road-below.md): the summer Assize
+   has **ordered it built on fen oil, with no name spoken to its
+   wick**, and the lampwright has built it in the Lantern Quarter. It
+   now waits to be carried down and set at the head of the stair.
+   Still open — it must burn.**
 5. **What the temple spends when the name is spent** — Lamps on the
    mountain burn on the King's name, one speaking to a wick, and the
    name is thinner each year. The Order will not say it aloud. *A story,
@@ -40,7 +44,15 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
 
 7. **Below the last dragon** — the Barrow's mouth has been described,
    and the stair past it goes down and west. Map the stair.
-   (Danger ☠☠☠☠. It will not stay unmapped.)
+   (Danger ☠☠☠☠. It will not stay unmapped.) **Advanced in
+   [Tale IX](../stories/tale-009-the-road-below.md): the head of the
+   stair has been counted and walked, in daylight, on an oil-fed lamp
+   with no name — one hundred and eight steps to the first landing, the
+   air changing at the sixty-first, sixty-one cut marks complete and a
+   sixty-second begun, a clay tree-and-crown carried up out of the
+   stair's water, and a shadow that does not move when the lamp moves.
+   The stair below the first landing is still unwalked by any witness
+   who may lawfully speak. Still open.**
 8. **A town of your own** — follow the five doors in
    [`../geography/towns.md`](../geography/towns.md). Inn, tavern,
    smithy, shop, temple. *A place.*
@@ -107,12 +119,6 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
 22. **Whose silver musters the clans?** — Duke Cassian advances
     clan pay and calls it a gift. In a hall in the Marches, watch
     who the levies cheer. *A story.*
-23. **The spring Assize** — seven judges, a vacancy petition now
-   entered at the first spring sitting, the vacancy unproven, and a
-   nine-year-old under the court's protection. Sit in the court, or
-   outside it. *A story, and a ruling the kingdom cannot unwrite.*
-   **Advanced in [Tale VII](../stories/tale-007-the-assize-of-the-unlit-lamp.md);
-   the judgement is still open.**
 24. **A lamp entered as owed** — the temple book has begun entering
     lamps paid, and one as *owed*. Find the lamp, or the debtor.
     *A story.* See
@@ -138,18 +144,6 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
    not Avran's name, says the keeper; the Hand now owes a lamp. The
    name itself is still open.**
 
-28. **The Assize's three inquiries** — return or death from the
-   expedition of 409 FY; the sealed succession papers, Toll Loan
-   audit and frontier pay; and the Flame-and-name question under the
-   Order's seal. The Prince is under the court's protection, and no
-   living royal name may be spent at a wick. Carry one inquiry, or
-   obstruct one. *A story, with seals.* See
-   [Tale VII](../stories/tale-007-the-assize-of-the-unlit-lamp.md).
-   **Flame-and-name has now heard the Order's evidence by category
-   ([Tale VIII](../stories/tale-008-the-hour-behind.md)); return or
-   death and the sealed papers still walk. Judgement sits at the
-   summer Assize.**
-
 29. **Call in the lamp owed west** — Kerrin of the Quays has entered
    the Nightscale a debtor in her book: one lamp, payable west, the
    ink-hand's lost name held against the account with its silence
@@ -157,7 +151,13 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
    Aurenhold coin, and who may collect it? *A story.* See
    [Far-Shore Tale II](../stories/tale-fs-002-the-keeper-in-the-door.md).
    **The entry stands in Erathor's reply of Thawmoon 413 — the debt
-   was restated to Alderhelm by name. Collection is still open.**
+   was restated to Alderhelm by name. Advanced in
+   [Tale IX](../stories/tale-009-the-road-below.md) and
+   [Far-Shore [ IV ]](../stories/tale-fs-004-the-account-of-the-road.md):
+   the Roll of Unclaimed Hands now holds the two accounts apart — the
+   lamp owed *to the road* (Erathor's entry) and the lamp owed *by the
+   Hand* (the far shore's entry) are not the same lamp, and each book
+   keeps its own. Collection is still open.**
 
 30. **Carry the figures west** — the *Grey Gull* sails the crossing
     again, masterless, lantern-box empty, with Erathor's reply in
@@ -183,10 +183,54 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
     itself, and what it takes from the reader who finds it.
     *A story, with figures.* See
     [Far-Shore Tale III](../stories/tale-fs-003-the-open-letter.md).
+    **Advanced in [Tale IX](../stories/tale-009-the-road-below.md) and
+    [Far-Shore [ IV ]](../stories/tale-fs-004-the-account-of-the-road.md):
+    the Roll of Unclaimed Hands is ordered kept, and the Assize has
+    named the hands in part — the hand at Aurenhold is the book's own
+    steadier hand (not Brenna Marlow's, whatever the far shore's cipher
+    called it), the hand at the Hollow Quay is Avran of Aurenhold's,
+    and the two are two hands who have learned the same account. What
+    teaches both alphabets — whether the hand at Aurenhold is only the
+    book, or something at the foot of the stair — is still open.**
+
+33. **Meet the far shore at the foot of the stair** — Alderich has
+    posted a charge at its Hall of the Sun: a crew with a lamp lit at
+    a foreign hearth, a bound name, and four questions to answer with
+    figures. Erathor has answered with its own count of the head of
+    the stair — one hundred and eight steps, the air changing at the
+    sixty-first, sixty-one cut marks and a sixty-second begun, a
+    shadow that does not move when the lamp moves. When their crew
+    comes west, meet them at the Barrow's mouth with a count in hand
+    and leave our sentences at home. *A story, with a count.* See
+    [Tale IX](../stories/tale-009-the-road-below.md) and
+    [Far-Shore [ IV ]](../stories/tale-fs-004-the-account-of-the-road.md).
+
+34. **Carry the lamp down** — the sixty-second lamp is built in the
+    Lantern Quarter, on fen oil, with no name spoken to its wick, and
+    it is waiting for the next counted walk. Carry it down the stair,
+    set it at the head, and see whether oil burns where a name was
+    spent — and what the stair does to a flame that is not fed by one.
+    *A story, and a climb.* See
+    [Tale IX](../stories/tale-009-the-road-below.md).
+
+35. **What writes in both alphabets** — the roll holds eight entries
+    in two grammars, and the Assize has named the hands in part: the
+    book at Aurenhold and the keeper at the Hollow Quay, two hands who
+    have learned the same account. Find whether the hand at Aurenhold
+    is only the book, or whether something at the foot of the stair is
+    teaching both alphabets — and whether the stair beneath the Barrow
+    and the road the dead of Velmora turned onto are the same ground
+    approached from two kingdoms. *A story, with a roll.* See
+    [Tale IX](../stories/tale-009-the-road-below.md) and
+    [Far-Shore [ IV ]](../stories/tale-fs-004-the-account-of-the-road.md).
 
 ## ✅ Completed
 
 ~~1. **What does the second hand write next?** — *Done: [Tale II](../stories/tale-002-the-second-hand.md), What the Second Hand Writes Next.*~~
+
+~~23. **The spring Assize** — *Done: [Tale IX](../stories/tale-009-the-road-below.md), The Road Below. The summer Assize sat its first summer term and judged the three inquiries: the King remains delayed, the sealed succession papers stay sealed under the court's own seal, and Flame-and-name orders the sixty-second lamp built on oil with no name to its wick.*~~
+
+~~28. **The Assize's three inquiries** — *Done: [Tale IX](../stories/tale-009-the-road-below.md), The Road Below. All three judged at the summer term: the inquiry on return or death stands open until the stair is walked lower, the sealed succession papers stay sealed, and Flame-and-name affirms a name is spent, not borrowed.*~~
 
 *Completed quests are moved to the bottom, struck through, and
 entered in the [Chronicle](../stories/chronicle.md) — where everyone

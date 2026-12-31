@@ -1,12 +1,12 @@
 {
   "rival": "Alderich",
   "repo": "Aquaslopper/Alderich",
-  "last_seen_sha": "3c78c9e23d62bebaf368917d874c959f077c5f9f",
-  "last_seen_subject": "Merge pull request #11 from Aquaslopper/arena/2b6ba28d-alderich",
-  "last_seen_date": "2026-12-30T22:06:25+01:00",
+  "last_seen_sha": "ea38fa7001f201b43e5c7ebea4499b0b8624a926",
+  "last_seen_subject": "Merge pull request #12 from Aquaslopper/arena/935d0e9d-alderich",
+  "last_seen_date": "2026-12-31T11:16:55Z",
   "answered_in": [
-    "stories/tale-008-the-hour-behind.md",
-    "stories/tale-fs-003-the-open-letter.md"
+    "stories/tale-009-the-road-below.md",
+    "stories/tale-fs-004-the-account-of-the-road.md"
   ],
-  "note": "Head of Alderich main last answered in Erathor. Thawmoon 413 turn: the first question at the Hollow Quay, the western watch, the Ward of the True Word, the open letter and the third dossier. Run tools/far_shore_watch.py --check; on a new turn, answer it in a scroll, then --update."
+  "note": "Head of Alderich main last answered in Erathor. Seedmoon 413 turn: the Assay of the Two Tables, the copy-ward, the register of the Hollow Quay, the fourth dossier, and the quest scroll to walk the stair. Answered in Erathor in Bloommoon 412 FY — one moon after the turn their register named, with the reason entered, because the answer was the High Assize's judgement: Tale IX The Road Below (the three inquiries judged, the sixty-second lamp ordered built on oil, the Roll of Unclaimed Hands) and Far-Shore [ IV ] The Account of the Road (the figures weighed on Erathor's beam, the finding on the two hands, the count of the stair's head). Run tools/far_shore_watch.py --check; on a new turn, answer it in a scroll, then --update."
 }

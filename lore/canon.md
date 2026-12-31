@@ -39,6 +39,10 @@ year is **412 FY**.
 | 412 FY, first spring sitting | **The Assize sits** — Duke Cassian's vacancy petition is entered at the High Assize's spring term; the vacancy is unproven, the Regency stands pending three inquiries (return or death; sealed succession papers; Flame-and-name), and Prince Rowan is under the court's protection. See Tale VII |
 | 412 FY, third week of thaw (Thawmoon 413 across the sea) | **The hour behind** — the sixty-first lamp's entry is written an hour behind the lighter for the first time; the sixty-second page stands as written in the winter, with no fuel entered under it; the Flame-and-name inquiry reaffirms the Prince's protection and refuses custody bids from palace and Marches alike. See Tale VIII |
 | Thawmoon 413 (412 FY, third week of thaw) | **The open letter** — Alderich asks the Far Lantern its first question (*"A name"*), seals the Ward of the True Word, shuts the moth-ledger channel, and sends an unciphered letter west aboard the masterless *Grey Gull*. Read aloud at the Gull & Anchor; Erathor answers figures-only, plus an attributed letter. See Far-Shore [ III ] |
+| Seedmoon 413 (412 FY, the bloom's first weeks) | **The Assay of the Two Tables** *(Alderich, attributed foreign speech)* — Alderich weighs our figures on its own beam and marks them agreed, unweighed or refused; seals a copy-ward over every copy that leaves its counting-rooms; enters what is found written rather than erasing it; opens a register of Erathor's turns at the Hollow Quay; and posts a quest scroll to walk the stair down and west beneath the Barrow. Three of its sealed copies come home glossed. See Far-Shore [ IV ] |
+| 412 FY, Bloommoon | **The summer Assize** — the High Assize sits its first summer term and judges the three inquiries: the King remains **delayed** and the inquiry stands open until the stair is walked lower; the sealed succession papers stay sealed under the court's own seal; and Flame-and-name affirms that a name is spent, not borrowed, **orders the sixty-second lamp built on fen oil with no name to its wick**, and orders the **Roll of Unclaimed Hands** kept in the Temple of Aurel. See [Tale IX](../stories/tale-009-the-road-below.md) |
+| 412 FY, Bloommoon | **The counted walk** — the head of the stair below the Barrow is counted and walked, in daylight, on an oil-fed lamp with no name: one hundred and eight steps to the first landing, the stair running down and west, the air changing at the sixty-first step, the flame leaning west below it, sixty-one cut marks complete and a sixty-second begun, a clay tree-and-crown carried up out of the stair's water, and a shadow that does not move when the lamp moves. See [Tale IX](../stories/tale-009-the-road-below.md) |
+| 412 FY, Bloommoon | **The account of the road** — Erathor answers Alderich's Seedmoon turn in two packets (figures weighed on Erathor's beam; doctrine attributed) plus the roll: the hand at Aurenhold is the book's own steadier hand, the hand at the Hollow Quay is Avran's, and the two are two hands who have learned the same account. The answer arrives one moon after the turn their register named, and the reason is entered. See Far-Shore [ IV ] |
 
 ## Places (tier one — do not rename)
 
@@ -64,6 +68,19 @@ mouth).
   knights 120, bridge garrison 180, harbour watch 220, channel
   wardens 140, signal watch 60, Emberwatch Legion 900). Muster-Master:
   **Ser Corwin Hale**. See [`../crown/military-of-erathor.md`](../crown/military-of-erathor.md).
+- **The Roll of Unclaimed Hands** *(ordered 412 FY, Bloommoon)* —
+  kept in the Temple of Aurel by **Sister Ivett**, under the seal of
+  the High Assize at the first leaf and the last. A line found in a
+  copy that leaves a room — a walking copy, a clerk's copy, a quest
+  scroll carried west — is an entry, and an entry in Erathor is a
+  debt: every such line is entered with the copy it was found in, the
+  line itself, and the grammar it was written in, marked
+  *unclaimed*. No margin is scraped and no gloss is sold. The roll is
+  shown to the court at every term. Eight entries stand on it in two
+  grammars (three written in a foreign Rune on a shore that is not
+  ours, behind unbroken seals). The instrument that checks it is
+  [`../tools/second_hand_roll.py`](../tools/second_hand_roll.py).
+  See [`../stories/tale-009-the-road-below.md`](../stories/tale-009-the-road-below.md).
 - **The Regency Council** sits with the Guildspeaker (**Mabs Till**,
   for the Council of Charters) and the Ironkin Ledger-Assessor
   (**Karga Ironvein**). The High Assize of Aurel is competent to hear
@@ -145,11 +162,51 @@ mouth).
   channel at the Gull & Anchor **shut**; their cross-sea bearer
   carries **figures only**. Erathor mirrored the discipline, not
   the law: true figures walk, glosses stay in the temple.
+- **The Assay of the Two Tables** *(Alderich law, Seedmoon 413;
+  attributed foreign speech)* — Alderich's working edge of its Ward:
+  every count arriving from beyond the Grey Weed Meridian is weighed
+  against an instrument of its shore and carried into its record as
+  ***agreed***, ***unweighed*** or ***refused***; figures travel and
+  sentences are attributed; every copy that leaves its counting-rooms
+  is numbered, sealed in Aldur's rune at the first leaf and the last,
+  and witnessed; and what is found written is **entered, not erased**
+  — a gloss is an entry, and an entry in Alderich is a debt. Erathor
+  weighed the far shore's figures on its own beam in answer (see
+  Far-Shore [ IV ]) and keeps its own roll by the same principle,
+  under its own law.
+- **The Hollow Quay register** *(Alderich instrument, Seedmoon 413)*
+  — the far shore's standing record of the head of Erathor's record it
+  last answered, with a bell that fails when Erathor turns, so that a
+  turn across the water is *caught* and not merely heard of. Erathor
+  answers it with its own far-shore watch
+  ([`../tools/far_shore_watch.py`](../tools/far_shore_watch.py)) and
+  with the roll; the answer of Bloommoon arrived one moon after the
+  turn the register named, and the reason is entered.
+- **The quest scroll: the foot of the stair** *(Alderich charge,
+  Seedmoon 413)* — a crew to walk the stair down and west beneath the
+  Dragonspire Barrow, carrying a lamp lit at a hearth-fire of Hesta
+  with a bound name, answering four questions with figures (steps and
+  direction; whether the stair is walked; whose count stands there
+  already; what the dark does with a shadow), and bringing back one of
+  the little clay tree-and-crowns whole and unwashed for the Sanctum
+  of Light. Erathor has answered with its own counted walk of the
+  stair's head and has taken nothing from the head of the stair
+  except figures. See Far-Shore [ IV ].
 - **The walking copies** — moth-ledger copies that leave the
   temple room have been found carrying margin glosses, in a
   steadier hand, that the true ledgers never held (chief among
   them: *"No name left to spend, and no road below to carry
-  it"*). Counter, clerk or book: *Unresolved.* See Far-Shore [ III ].
+  it"*). **The summer Assize has answered the question:** the hand at
+  Aurenhold is the temple book's own steadier hand — not Brenna
+  Marlow's, whatever the far shore's cipher called it — the hand at
+  the Hollow Quay is **Avran of Aurenhold's**, and the two are two
+  hands who have learned the same account, each writing in the
+  wording of the book it keeps. Whether the hand at Aurenhold is only
+  the book, or whether something at the foot of the stair is teaching
+  both alphabets: *Unresolved.* Every gloss found is now entered on
+  the **Roll of Unclaimed Hands** — entered, not erased. See
+  Far-Shore [ III ], [ IV ] and
+  [`../stories/tale-009-the-road-below.md`](../stories/tale-009-the-road-below.md).
 - **The Far-Shore Dossier** — the Order's compiled intelligence on
   Alderich (Stormhaven, the Hollow Quay counting-house, Kerrin of
   the Quays, the Nightscale, the Grey Lamp of Tobin, Mirrormere),

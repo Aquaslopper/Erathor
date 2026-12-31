@@ -25,7 +25,7 @@
     {
       "number": 4,
       "title": "The sixty-second lamp",
-      "text": "— The book has written a lamp that does not exist: past the Barrow's mouth, at the head of a stair that goes down and west. Beneath it: light it. Somebody must build it. A story, and a climb. Advanced in Tale VIII: the page stands as written in the winter, but no fuel is entered under it this spring, and the Assize forbids spending a living name to feed it. Still open — somebody must still build it."
+      "text": "— The book has written a lamp that does not exist: past the Barrow's mouth, at the head of a stair that goes down and west. Beneath it: light it. Somebody must build it. A story, and a climb. Advanced in Tale VIII: the page stands as written in the winter, no fuel entered under it, and the Assize forbids spending a living name to feed it. Advanced again in Tale IX: the summer Assize has ordered it built on fen oil, with no name spoken to its wick, and the lampwright has built it in the Lantern Q"
     },
     {
       "number": 5,
@@ -40,7 +40,7 @@
     {
       "number": 7,
       "title": "Below the last dragon",
-      "text": "— the Barrow's mouth has been described, and the stair past it goes down and west. Map the stair. (Danger ☠☠☠☠. It will not stay unmapped.)"
+      "text": "— the Barrow's mouth has been described, and the stair past it goes down and west. Map the stair. (Danger ☠☠☠☠. It will not stay unmapped.) Advanced in Tale IX: the head of the stair has been counted and walked, in daylight, on an oil-fed lamp with no name — one hundred and eight steps to the first landing, the air changing at the sixty-first, sixty-one cut marks complete and a sixty-second begun, a clay tree-and-crown carried up out of the stair's water, and a shadow that does not move when the"
     },
     {
       "number": 8,
@@ -118,11 +118,6 @@
       "text": "— Duke Cassian advances clan pay and calls it a gift. In a hall in the Marches, watch who the levies cheer. A story."
     },
     {
-      "number": 23,
-      "title": "The spring Assize",
-      "text": "— seven judges, a vacancy petition now entered at the first spring sitting, the vacancy unproven, and a nine-year-old under the court's protection. Sit in the court, or outside it. A story, and a ruling the kingdom cannot unwrite. Advanced in Tale VII; the judgement is still open."
-    },
-    {
       "number": 24,
       "title": "A lamp entered as owed",
       "text": "— the temple book has begun entering lamps paid, and one as owed. Find the lamp, or the debtor. A story. See Tale V."
@@ -143,14 +138,9 @@
       "text": "— the ink-hand carried the temple book's answer west: the far lantern burns on a name; the name is not yours. Under it, in Wren's own hand, the book asked the next question before she read it. Find the name, or find what the Hand does with a debt now owed the other way. A story. See Far-Shore Tale I — The Ink-Hand. Advanced in Far-Shore Tale II: not Avran's name, says the keeper; the Hand now owes a lamp. The name itself is still open."
     },
     {
-      "number": 28,
-      "title": "The Assize's three inquiries",
-      "text": "— return or death from the expedition of 409 FY; the sealed succession papers, Toll Loan audit and frontier pay; and the Flame-and-name question under the Order's seal. The Prince is under the court's protection, and no living royal name may be spent at a wick. Carry one inquiry, or obstruct one. A story, with seals. See Tale VII. Flame-and-name has now heard the Order's evidence by category (Tale VIII); return or death and the sealed papers still walk. Judgement sits at the summer Assize."
-    },
-    {
       "number": 29,
       "title": "Call in the lamp owed west",
-      "text": "— Kerrin of the Quays has entered the Nightscale a debtor in her book: one lamp, payable west, the ink-hand's lost name held against the account with its silence owing interest. What is a lamp owed across the sea worth in Aurenhold coin, and who may collect it? A story. See Far-Shore Tale II. The entry stands in Erathor's reply of Thawmoon 413 — the debt was restated to Alderhelm by name. Collection is still open."
+      "text": "— Kerrin of the Quays has entered the Nightscale a debtor in her book: one lamp, payable west, the ink-hand's lost name held against the account with its silence owing interest. What is a lamp owed across the sea worth in Aurenhold coin, and who may collect it? A story. See Far-Shore Tale II. The entry stands in Erathor's reply of Thawmoon 413 — the debt was restated to Alderhelm by name. Advanced in Tale IX and [Far-Shore [ IV ]](../stories/tale-fs-004-the-account-of-the-road.md): the Roll of U"
     },
     {
       "number": 30,
@@ -165,7 +155,22 @@
     {
       "number": 32,
       "title": "The glossed copy",
-      "text": "— walking copies of the moth-ledgers leave the temple clean and arrive at the Gull & Anchor with margin glosses in a steadier hand that no clerk will claim — one of them travelled west and was quoted back at Alderhelm as intelligence. Audit a copy. Find where the margin writes itself, and what it takes from the reader who finds it. A story, with figures. See Far-Shore Tale III."
+      "text": "— walking copies of the moth-ledgers leave the temple clean and arrive at the Gull & Anchor with margin glosses in a steadier hand that no clerk will claim — one of them travelled west and was quoted back at Alderhelm as intelligence. Audit a copy. Find where the margin writes itself, and what it takes from the reader who finds it. A story, with figures. See Far-Shore Tale III. Advanced in Tale IX and [Far-Shore [ IV ]](../stories/tale-fs-004-the-account-of-the-road.md): the Roll of Unclaimed Ha"
+    },
+    {
+      "number": 33,
+      "title": "Meet the far shore at the foot of the stair",
+      "text": "— Alderich has posted a charge at its Hall of the Sun: a crew with a lamp lit at a foreign hearth, a bound name, and four questions to answer with figures. Erathor has answered with its own count of the head of the stair — one hundred and eight steps, the air changing at the sixty-first, sixty-one cut marks and a sixty-second begun, a shadow that does not move when the lamp moves. When their crew comes west, meet them at the Barrow's mouth with a count in hand and leave our sentences at home. A "
+    },
+    {
+      "number": 34,
+      "title": "Carry the lamp down",
+      "text": "— the sixty-second lamp is built in the Lantern Quarter, on fen oil, with no name spoken to its wick, and it is waiting for the next counted walk. Carry it down the stair, set it at the head, and see whether oil burns where a name was spent — and what the stair does to a flame that is not fed by one. A story, and a climb. See Tale IX."
+    },
+    {
+      "number": 35,
+      "title": "What writes in both alphabets",
+      "text": "— the roll holds eight entries in two grammars, and the Assize has named the hands in part: the book at Aurenhold and the keeper at the Hollow Quay, two hands who have learned the same account. Find whether the hand at Aurenhold is only the book, or whether something at the foot of the stair is teaching both alphabets — and whether the stair beneath the Barrow and the road the dead of Velmora turned onto are the same ground approached from two kingdoms. A story, with a roll. See Tale IX and [Far"
     }
   ]
 }

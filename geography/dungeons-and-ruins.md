@@ -33,7 +33,12 @@ with someone who likes you.” — miners' proverb, Emberwatch*
   any report describes** — only a stair, going down and west, and a
   dark that the lamps agree not to enter. The book of the temple has
   written a **sixty-second lamp** at the head of that stair, and asked
-  someone to light it. No one has built it yet. *Unresolved.*
+  someone to light it. **The summer Assize of Bloommoon has ordered it
+  built on fen oil, with no name spoken to its wick**; it stands built
+  in the Lantern Quarter, waiting for the next counted walk. The road
+  below the Barrow is to be paid for in oil and in counting, not in
+  names. See
+  [`../stories/tale-009-the-road-below.md`](../stories/tale-009-the-road-below.md).
 
   **The thaw report.** In the third week of the thaw the sixty-first
   lamp's entry was written an hour *behind* its lighter for the
@@ -43,6 +48,32 @@ with someone who likes you.” — miners' proverb, Emberwatch*
   no name, living or otherwise, has been written against it, and the
   Assize has forbidden spending one in its business. See
   [`../stories/tale-008-the-hour-behind.md`](../stories/tale-008-the-hour-behind.md).
+
+  **The counted walk.** In Bloommoon the head of the stair was counted
+  and walked, in daylight, by three sworn before the court, on an
+  oil-fed lamp with no name: **one hundred and eight steps to the first
+  landing**, the stair running **down and west** and turning twice, the
+  **air changing at the sixty-first step** (above it the Barrow's air,
+  below it air that is still and wet and carries no echo), and the
+  **flame leaning west below the sixty-first step** and standing
+  straight above it. The stair is **walked**: fresh soot on the upper
+  lip of the first landing, soot older than the expedition below it,
+  cut marks in the stone, water-lines at three levels. On the landing's
+  wall, in no clerk's hand: **sixty-one cut marks complete, and a
+  sixty-second begun and not finished** — the arithmetic of the road
+  above, kept below. Set above the stair's water-line, dry and crusted
+  with salt on its upper face only, a **little clay tree-and-crown
+  pressed in salt** — the same shape the Fenlings leave above the
+  tideline on the western shore, and **older than their practice**: it
+  was carried up out of the stair's water, not left going down, and
+  the shape did not travel from either shore's teaching. The lamp's
+  **shadow leaned west and did not move when the lamp moved** — west by
+  west-south-west, the same angle the far shore reports of the wedge of
+  dark on its counting-house wall — and where the shadow fell the flame
+  did not warm the stone. The stair took the sound of the party's own
+  footsteps. The stair **below the first landing** remains unwalked by
+  any witness who may lawfully speak. See
+  [`../stories/tale-009-the-road-below.md`](../stories/tale-009-the-road-below.md).
 
   Danger ☠☠☠☠, rising.
 - **Sunken Temple** — reachable only by Fenling boat, at slack water,

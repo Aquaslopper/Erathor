@@ -164,6 +164,87 @@ world itself, dated by the year of its acceptance.*
   before the first Assize of summer. See
   [`stories/tale-007-the-assize-of-the-unlit-lamp.md`](stories/tale-007-the-assize-of-the-unlit-lamp.md).
 
+### 412 FY, Bloommoon — *The summer Assize, and the account of the road*
+
+- **Alderich's Seedmoon 413 turn arrives, and Erathor answers it.**
+  The far shore's reply — the **Assay of the Two Tables** (weighed
+  twice, entered once; figures travel, sentences attributed; the
+  copy-ward; what is found written is entered, not erased), the
+  **register of the Hollow Quay** (a creditor's ledger of Erathor's
+  turns, with a bell that fails when we turn), the **quest scroll to
+  walk the stair** beneath the Barrow, and a **fourth dossier**
+  reporting three of its sealed copies come home glossed — is read at
+  Gullhaven and carried to the Assize. Erathor answers in two packets
+  plus a roll, one moon after the turn their register named, **with
+  the reason entered**: the answer was the court's judgement, and a
+  court cannot be hurried by a register. See
+  [`stories/tale-fs-004-the-account-of-the-road.md`](stories/tale-fs-004-the-account-of-the-road.md).
+- **Stories** — Tale IX, *The Road Below*, is told: the High Assize
+  sits its first summer term and judges the three inquiries. The King
+  remains **delayed** and the inquiry stands open until the stair
+  below the Barrow is walked lower; the sealed succession papers stay
+  sealed under the court's own seal and the Regency commission
+  continues; and Flame-and-name affirms that a name is spent, not
+  borrowed, **orders the sixty-second lamp built on fen oil with no
+  name to its wick**, and orders the **Roll of Unclaimed Hands** kept
+  in the Temple of Aurel. See
+  [`stories/tale-009-the-road-below.md`](stories/tale-009-the-road-below.md).
+- **The counted walk.** The head of the stair below the Barrow is
+  counted and walked, in daylight, by three sworn before the court on
+  an oil-fed lamp with no name: **one hundred and eight steps** to the
+  first landing, the stair running down and west, the **air changing
+  at the sixty-first step**, the flame leaning west below it,
+  **sixty-one cut marks complete and a sixty-second begun** on the
+  landing's wall in no clerk's hand, a **clay tree-and-crown carried
+  up out of the stair's water** (older than the Fenling practice on
+  our western shore — found, not taught), and a **shadow that does not
+  move when the lamp moves**. Nothing is taken from the head of the
+  stair except figures.
+- **The finding on the two hands.** The Assize answers the far
+  shore's question: the hand at Aurenhold is the temple book's own
+  steadier hand — not Brenna Marlow's, whatever the far shore's cipher
+  called it — the hand at the Hollow Quay is **Avran of Aurenhold's**,
+  and the two are two hands who have learned the same account, each
+  writing in the wording of the book it keeps. Whether the hand at
+  Aurenhold is only the book, or whether something at the foot of the
+  stair is teaching both alphabets, is left *Unresolved*.
+- **The Roll of Unclaimed Hands** — a new Crown instrument, ordered by
+  the Assize and kept by Sister Ivett in the Temple of Aurel under the
+  court's seal at both ends: every line found in a copy that leaves a
+  room is entered with the copy, the line and the grammar it was
+  written in, marked *unclaimed*. No margin is scraped; no gloss is
+  sold. Eight entries stand on it in two grammars, three of them
+  written in a foreign Rune behind unbroken seals. The instrument that
+  checks it is [`tools/second_hand_roll.py`](tools/second_hand_roll.py),
+  with its state in [`tools/second_hand_roll.json`](tools/second_hand_roll.json)
+  and its bell in
+  [`.github/workflows/second-hand-roll.yml`](.github/workflows/second-hand-roll.yml).
+- **The far-shore watch stands down.** The watch is updated to record
+  Alderich's Seedmoon 413 head (`ea38fa7`) as the turn answered, in
+  [`tools/far_shore_watch.json`](tools/far_shore_watch.json); the
+  bell will light again only when Alderich turns once more.
+- **The weighing, on Erathor's beam.** The far shore's figures are
+  weighed against our own instruments and entered mark by mark:
+  Maren's grey-flame tally and Marrow's coast count **agreed** (the
+  same weeks, in the same order, as our moth-ledgers' count of
+  absences); the ash-field observations and the twice-weighed
+  Embervein spearheads **unweighed** (no beam for their Mournlands, no
+  Embervein iron on our shore); **1,800 Crowns bound in the Rune of
+  Aldur agreed** — our debt at the Eastern Ford since Fademoon and
+  their three names in the Thornwood, the same number, the same Rune,
+  two books, unpaid and standing. Nothing was refused.
+- **People, places, board** — Judge **Liora Vey**, Clerk **Saren
+  Voss** and lampwright **Rook Hali** take their rows; the Dragonspire
+  Barrow's stair is mapped to its first landing in
+  [`geography/dungeons-and-ruins.md`](geography/dungeons-and-ruins.md);
+  the Assize's judgement is set down in
+  [`crown/politics-law-and-succession.md`](crown/politics-law-and-succession.md);
+  the Canon Sheet, the Far-Shore Dossier and the Chronicle take the
+  new dates and the new instruments; five new rumours (29–33) are
+  pinned to the tavern wall; the spring Assize and the three
+  inquiries are carried to the board's Completed list, three new
+  quests (33–35) are posted, and the old ones are advanced.
+
 ---
 
 ## v1.0.0 — The Founding of the Archive *(412 FY)*

@@ -78,9 +78,24 @@ only across the sea; and the *Grey Gull* came home without her
 master. Erathor answered the same way — figures for their tally,
 our sentences attributed as ours — because the kingdoms serve
 different gods, and that is a law on both shores. *See Far-Shore
-[ III ](stories/tale-fs-003-the-open-letter.md).* The far-shore
-watch ([`tools/far_shore_watch.py`](tools/far_shore_watch.py)) rings
-when Alderich turns again.
+[ III ](stories/tale-fs-003-the-open-letter.md).*
+
+Alderich has since answered in kind: an **Assay of the Two Tables**
+weighing our figures on its own beam, a copy-ward over every copy
+that leaves its counting-rooms, a register of Erathor's turns, and a
+quest scroll to walk the stair down and west beneath the Dragonspire
+Barrow. Erathor's answer — in Bloommoon, one moon after the turn
+their register named, with the reason entered — is the **summer
+Assize's judgement** (Tale IX, *The Road Below*: the three inquiries
+judged, the sixty-second lamp ordered built on fen oil with no name to
+its wick, the Roll of Unclaimed Hands ordered kept) and Far-Shore
+[ IV ], *The Account of the Road*: the far shore's figures weighed on
+Erathor's beam, the finding on the two hands, and the count of the
+stair's head. The far-shore watch
+([`tools/far_shore_watch.py`](tools/far_shore_watch.py)) rings when
+Alderich turns again; the roll
+([`tools/second_hand_roll.py`](tools/second_hand_roll.py)) keeps every
+line found in a copy that leaves a room, entered and not erased.
 
 ---
 
@@ -135,9 +150,12 @@ Ideas waiting for a bard, a game-master, or a builder:
 - **The far shore** — the kingdom of Alderich across the western sea,
   and the road between; the *Grey Gull* is home masterless and Avran
   stays keeper of the joint-custody Far Lantern, their open letter
-  is pinned at the Gull & Anchor, and the margin glosses in our
-  walking copies are still writing themselves *(the far-shore watch
-  is built: [`tools/far_shore_watch.py`](tools/far_shore_watch.py))*
+  is pinned at the Gull & Anchor, the far shore's quest to walk the
+  stair beneath the Barrow is answered with our count of its head, and
+  the margin glosses in our walking copies are entered on the roll
+  rather than erased *(the far-shore watch is built:
+  [`tools/far_shore_watch.py`](tools/far_shore_watch.py); the roll of
+  unclaimed hands: [`tools/second_hand_roll.py`](tools/second_hand_roll.py))*
 
 The throne is empty. The map is unfinished. The lanterns are going out.
 
