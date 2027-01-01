@@ -11,7 +11,12 @@ the order they were written. Follow the gold thread:
 6. **[Tale VI — The Cipher of the *Grey Gull*](tale-006-the-cipher-of-the-grey-gull.md)**
 7. **[Tale VII — The Assize of the Unlit Lamp](tale-007-the-assize-of-the-unlit-lamp.md)**
 8. **[Tale VIII — The Hour Behind](tale-008-the-hour-behind.md)**
-9. *Your tale here.*
+9. **[Tale IX — The Road Below](tale-009-the-road-below.md)**
+10. **[Tale X — The Axeonwardens](tale-010-the-axeonwardens.md)** —
+    the far shore amends its sealed scripture, and Erathor's answer
+    is not an oath but a guild: the true and honest keeper of the
+    Axeon, with a roll that keeps both shores' claims and a watch
+    that rings on either shore's amendment.
 
 ## The Far-Shore Tales
 
@@ -31,7 +36,12 @@ western sea — in the order they occur.
    home aboard the masterless *Grey Gull*; Erathor answers in
    figures only, and finds its own margins writing back.
    ([tale-fs-003-the-open-letter.md](tale-fs-003-the-open-letter.md))
-4. *Your tale here.*
+4. **[ IV ] — The Account of the Road** — Erathor answers the
+   Seedmoon turn one moon late, with the reason entered: the figures
+   weighed on its own beam, the finding on the two hands, the count
+   of the stair's head, and the Roll of Unclaimed Hands opened.
+   ([tale-fs-004-the-account-of-the-road.md](tale-fs-004-the-account-of-the-road.md))
+5. *Your tale here.*
 
 ## How tales work in this archive
 

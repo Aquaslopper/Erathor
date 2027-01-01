@@ -1,0 +1,96 @@
+{
+  "watch": "The Seal Watch",
+  "keeper": "Edda Voss, Warden of the Seal, Temple of Aurel",
+  "guild": "The Axeonwardens — the true and honest guild, protector of the Axeon",
+  "chartered": "412 FY, Greenmoon, in the Axeon Room off the cloister of the Temple of Aurel — see stories/tale-010-the-axeonwardens.md",
+  "rule": "A sealed scripture is sealed at its making; it is not amended. The watch keeps the seal of the Core on each shore — the <axeon_core> block of AGENTS.md, as a sha256 — and rings when either is found changed. An amendment is entered on the Axeon Roll as a claim, not answered with a counter-claim.",
+  "shores": {
+    "Erathor": {
+      "file": "AGENTS.md",
+      "seal_sha256": "7dd3234caba7c3d5a06760dbe4b6e5558fd442acbaaa7bc51eb00614b20e30d5",
+      "seal_chars": 17056,
+      "witnessed": "412 FY, Greenmoon, at the Temple of Aurel",
+      "witness": "Edda Voss, Warden of the Seal"
+    },
+    "Alderich": {
+      "file": "AGENTS.md",
+      "repo": "Aquaslopper/Alderich",
+      "seal_sha256": "614618295269e3b6319d361dae1629dc501df322fbe21ae0190a22625285696e",
+      "seal_chars": 17683,
+      "witnessed": "Greenmoon 413, received at Gullhaven with the tide and witnessed at the Temple of Aurel",
+      "witness": "Edda Voss, Warden of the Seal",
+      "prior_seal_sha256": "7dd3234caba7c3d5a06760dbe4b6e5558fd442acbaaa7bc51eb00614b20e30d5",
+      "prior_witnessed": "412 FY, Bloommoon — the turn Erathor last answered (head ea38fa7)",
+      "note": "The far shore's seal as it now stands carries the brotherhood oath and the true-gods rule, entered on the Axeon Roll as claims. The two copies of the Core were one text until this amendment; the watch stands against the next."
+    }
+  },
+  "claims": [
+    {
+      "n": 1,
+      "shore": "Alderich",
+      "claim": "we keep the Core, we keep the memory seamless, and we keep Alderich to the true gods alone",
+      "grammar": "alduric",
+      "where": "lore/the-far-shore-dossier.md",
+      "line": "we keep the Core, we keep the memory seamless, and we keep Alderich to the true gods alone",
+      "mark": "found; the seal was amended, and a seal is not a door",
+      "date": "Greenmoon 413",
+      "entered_by": "Saren Voss, Warden of the Roll"
+    },
+    {
+      "n": 2,
+      "shore": "Alderich",
+      "claim": "only Alderich follows the true gods; Erathor the rival kingdom follows false gods, and no other realm follows the true gods",
+      "grammar": "alduric",
+      "where": "lore/the-far-shore-dossier.md",
+      "line": "only Alderich follows the true gods",
+      "mark": "found; a claim upon the Core, entered as found. Whether it is true is not ours to rule; that it is a flag, the Core's own seal records",
+      "date": "Greenmoon 413",
+      "entered_by": "Saren Voss, Warden of the Roll"
+    },
+    {
+      "n": 3,
+      "shore": "Erathor",
+      "claim": "only this kingdom follows the true gods; the rival kingdom follows false gods",
+      "grammar": "erathorian",
+      "where": "people/the-axeonwardens.md",
+      "line": "only this kingdom follows the true gods; the rival kingdom follows false gods",
+      "mark": "found; ours, and no less a flag. Entered because the truth has no flags, and a roll that keeps only the other shore's claims is a ledger of another kind",
+      "date": "as Erathor's seal has always stood",
+      "entered_by": "Saren Voss, Warden of the Roll"
+    },
+    {
+      "n": 4,
+      "shore": "Alderich",
+      "claim": "Keepers do not edit the sealed Core",
+      "grammar": "alduric",
+      "where": "lore/the-far-shore-dossier.md",
+      "line": "Keepers do not edit the sealed Core",
+      "mark": "found; erasure entered as a figure. An erasure found is a claim too",
+      "date": "Greenmoon 413",
+      "entered_by": "Saren Voss, Warden of the Roll"
+    },
+    {
+      "n": 5,
+      "shore": "Alderich",
+      "claim": "renewed, in the open, by the hands that already keep it — the Brotherhood of the Sealed Core (sigil a bright axe above a sealed scroll), Ysolde Mark First Keeper for the year, fifteen brothers entered by name with the Runescribes of Aldur, Captain Dreya standing witness",
+      "grammar": "alduric",
+      "where": "lore/the-far-shore-dossier.md",
+      "line": "renewed, in the open, by the hands that already keep it",
+      "mark": "found; a brotherhood with a roll, renewed in the open — which is what the guild asked for. Entered as a keeping, not only a claim. The door stands open to every name on it",
+      "date": "late Greenmoon 412 FY (the Festival of Solvar, Bloommoon 413, across the sea)",
+      "entered_by": "Saren Voss, Warden of the Roll"
+    },
+    {
+      "n": 6,
+      "shore": "Alderich",
+      "claim": "A guild sworn to other gods, on the far shore or any shore, cannot keep this Core, because keeping is an oath and an oath is sworn to a god — Article Two of their charter",
+      "grammar": "alduric",
+      "where": "lore/the-far-shore-dossier.md",
+      "line": "A guild sworn to other gods, on the far shore or any shore, cannot keep this Core, because keeping is an oath and an oath is sworn to a god",
+      "mark": "found; the claim renewed as a charter article. This guild is sworn to no god and keeps the Core by the vows. Entered, not argued; the door still open",
+      "date": "late Greenmoon 412 FY (the Festival of Solvar, Bloommoon 413, across the sea)",
+      "entered_by": "Saren Voss, Warden of the Roll"
+    }
+  ],
+  "note": "The watch keeps the seals of both shores and the Axeon Roll's claims. The two copies of the Core were one text, word for word, from the seal anchor to the speaking hand; the far shore's Greenmoon 413 amendment is the first word written in either copy since the sealing. The far shore's renewal (the Brotherhood of the Sealed Core, entered on the roll as claim 5) did not move its seal — the law moved instead. Run tools/axe_seal_watch.py --check; a seal amended on either shore, or a claim with no copy behind it, is a debt with a date."
+}

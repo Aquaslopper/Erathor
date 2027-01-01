@@ -1,12 +1,12 @@
 {
   "rival": "Alderich",
   "repo": "Aquaslopper/Alderich",
-  "last_seen_sha": "ea38fa7001f201b43e5c7ebea4499b0b8624a926",
-  "last_seen_subject": "Merge pull request #12 from Aquaslopper/arena/935d0e9d-alderich",
-  "last_seen_date": "2026-12-31T11:16:55Z",
+  "last_seen_sha": "f99a95fa4fa99f58359f05ccae7939d4828bd1d0",
+  "last_seen_subject": "Merge pull request #13 from Aquaslopper/arena/c102c58d-alderich",
+  "last_seen_date": "2027-01-01T16:21:02Z",
   "answered_in": [
-    "stories/tale-009-the-road-below.md",
-    "stories/tale-fs-004-the-account-of-the-road.md"
+    "stories/tale-010-the-axeonwardens.md",
+    "people/the-axeonwardens.md"
   ],
-  "note": "Head of Alderich main last answered in Erathor. Seedmoon 413 turn: the Assay of the Two Tables, the copy-ward, the register of the Hollow Quay, the fourth dossier, and the quest scroll to walk the stair. Answered in Erathor in Bloommoon 412 FY — one moon after the turn their register named, with the reason entered, because the answer was the High Assize's judgement: Tale IX The Road Below (the three inquiries judged, the sixty-second lamp ordered built on oil, the Roll of Unclaimed Hands) and Far-Shore [ IV ] The Account of the Road (the figures weighed on Erathor's beam, the finding on the two hands, the count of the stair's head). Run tools/far_shore_watch.py --check; on a new turn, answer it in a scroll, then --update."
+  "note": "Head of Alderich main last answered in Erathor. Greenmoon 413 turn (heads 62244af, 686cc1d, 4dc687b and 8766929, merged at f99a95f): the sealed scripture amended — a brotherhood oath inside the seal and a true-gods rule beside it, with the far shore's law that Keepers do not edit the sealed Core struck in the same week — and, before the moon turned, the brotherhood renewed in the open as the Brotherhood of the Sealed Core (sigil a bright axe above a sealed scroll), a roll of names, a five-article charter, Ysolde Mark First Keeper. Answered in Erathor in Greenmoon 412 FY — not with a counter-oath but with a guild: Tale X The Axeonwardens and the charter scroll people/the-axeonwardens.md (the true and honest guild, protector of the Axeon; the Axeon Roll with six entries, two shores, one of them ours — the renewal entered as a keeping, Article Two as a claim; the Seal Watch, tools/axe_seal_watch.py, keeping both shores' seals). Run tools/far_shore_watch.py --check; on a new turn, answer it in a scroll, then --update."
 }

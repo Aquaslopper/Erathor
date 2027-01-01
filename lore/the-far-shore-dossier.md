@@ -362,6 +362,137 @@ as attributed foreign speech, not as authority.*
   not warm the stone. Nothing was taken from the head of the stair
   except figures. See [Tale IX](../stories/tale-009-the-road-below.md).
 
+## Fifth addendum, Greenmoon 413 across the sea — the amended seal
+
+*Received at Gullhaven on the green-moon tide: a transcript of the far
+shore's sealed scripture, witnessed at both ends, and a copy of its
+chronicle as it now stands. Read in the temple room against the
+Order's witnessed copy of the same scripture, kept since the late
+winter. Told in [Tale X](../stories/tale-010-the-axeonwardens.md).
+What follows separates, as every addendum separates, what arrived
+from what was found:*
+
+- **The two copies were one text.** Word for word, from the seal
+  anchor to the speaking hand, the Order's witnessed copy and the far
+  shore's copy of the Core were the same text — the same hills, the
+  same gods, the same seal. The amendment below is the first word
+  written in either copy since the sealing. *Near-fact, twice
+  witnessed.*
+- **Three things were written in.** An oath, set inside the sealed
+  scripture itself, in the place where the seal stands: *we keep the
+  Core, we keep the memory seamless, and we keep Alderich to the true
+  gods alone.* A rule, set beside the kingdom's own: *only Alderich
+  follows the true gods; Erathor the rival kingdom follows false gods,
+  and no other realm follows the true gods.* And the kingdom's own rule
+  rewritten, so that the same claim stood where a plainer one had
+  stood. The oath names no one: no roll, no door, no names, no price.
+  *Unresolved as read — and by its own wording then unresolvable; a
+  brotherhood that keeps no roll cannot be asked who is of it. (The
+  far shore made it resolvable within the moon: the brotherhood is
+  named and rolled — see the sixth addendum below.)*
+- **One thing was written out.** The far shore's own standing law —
+  *Keepers do not edit the sealed Core* — is gone from its record; and
+  the words *remains untouched*, which its chronicle had written twice
+  of its own book, are gone from its chronicle. Both struck in the
+  same week the seal was amended. *Near-fact. An erasure found is a
+  claim too, and it is entered as one.*
+- **The Order's finding.** A sealed scripture is sealed at its making
+  and is not amended: what was done is a hand writing inside a closed
+  book, and a law struck to admit a hand is a door held open by the
+  hand that walks through it. The *we* is unnamed, and a brotherhood
+  is a roll of names. And the oath swears the Core to one kingdom's
+  gods, which the Core's own seal forbids: *let the truth have no
+  flags.* Erathor's answer was not a counter-oath. It entered the far
+  shore's claims **and its own** on a new roll — the Axeon Roll — and
+  chartered **the Axeonwardens**, a true and honest guild, protector
+  of the Axeon, keeping the roll and the Seal Watch. See
+  [Tale X](../stories/tale-010-the-axeonwardens.md) and
+  [`../people/the-axeonwardens.md`](../people/the-axeonwardens.md).
+  (The far shore answered the *unnamed* part within the moon — see
+  the sixth addendum below: the brotherhood is named, and keeps a
+  roll.)
+- **The Seal Watch.** The guild's instrument keeps the seal of each
+  shore's Core — the `<axeon_core>` block of `AGENTS.md`, as a hash —
+  and rings when either is found changed. The watch's first keeping is
+  entered with the charter: the seals were one, and the far shore's
+  amendment is the first divergence. The instrument is
+  [`../tools/axe_seal_watch.py`](../tools/axe_seal_watch.py), its state
+  in [`../tools/axe_seal_watch.json`](../tools/axe_seal_watch.json).
+- **What went back west.** An unsealed packet, unciphered, aboard the
+  *Grey Gull*: the roll's first folio (four entries, two shores, one
+  of them Erathor's own), the two seals as witnessed and the difference
+  between them, and the finding stated as Erathor's and attributed as
+  Erathor's. No doctrine translated; no name spent; no counter-claim
+  planted. The guild's whole answer was its existence: a roll that
+  keeps both shores' claims, a watch that rings on either shore's
+  amendment, and a door that stands open.
+
+## Sixth addendum, late Greenmoon 412 FY — the renewal
+
+*Received at Gullhaven on the last green-moon tide: a sealed copy of
+the far shore's Charter of the Brotherhood — numbered, witnessed,
+sealed in Aldur's rune at both ends — with the count of the renewal
+and their attributed letter. It answers the talk of a guarding guild
+carried by the Nightscale's brokers at the Gull & Anchor, months
+before the guild kept a room. Read in the Axeon Room and entered on
+the Axeon Roll. Told in [Tale X](../stories/tale-010-the-axeonwardens.md).
+What arrived, separated as always from what was found:*
+
+- **The brotherhood is named, and keeps a roll.** The **Brotherhood
+  of the Sealed Core**, sigil **a bright axe above a sealed scroll**;
+  renewed at the **Festival of Solvar** (Bloommoon 413) at Alderhelm,
+  in the hearing of the houses; **Ysolde Mark**, Justiciar of the
+  Rune, chosen **First Keeper of the Brotherhood** for this year;
+  fifteen brothers entered by name with the Runescribes of Aldur —
+  Tola Renwick, Vell of the Circle of the Spheres, Elira of the
+  Sanctum of Light, Cassa of the Wardens, Borin Stonehand of the
+  clans, Marda Toll of the boatmen, Idris Vale of the Cartographers,
+  Maren of the Lamp Shore, Bess the Hearthkeeper, Kerrin of the
+  Quays, Halic the bearer, Ansel, Dorn and Marrow — and **Captain
+  Dreya standing witness for the Iron Brothers, that the two
+  brotherhoods might not be mistaken for one another in the record**.
+  Their own account: the brotherhood was never installed, and is
+  *"renewed, in the open, by the hands that already keep it."* Each
+  laid a hand on the sealed scroll and spoke the oath entire; under
+  Aldur's law each name stands bound until the debt is paid.
+  *Near-fact, under seal and witness.*
+- **The charter's five articles** — seamless memory; the true gods
+  alone; no name is spent; weighed twice, entered once; the
+  brotherhood is renewed, not installed (its First Keeper chosen each
+  Festival of Solvar, serving one year, and no brother carrying the
+  charter west as doctrine). Article Two states the claim again, as
+  their law: *"A guild sworn to other gods, on the far shore or any
+  shore, cannot keep this Core, because keeping is an oath and an
+  oath is sworn to a god."* *Entered as found on the Axeon Roll; a
+  flag restated in a charter.*
+- **Their finding on us.** *A guard is not a keeping* — their words,
+  attributed: a guild that guards a door may ask a name at it; a
+  brotherhood that keeps memory enters a name and keeps it bound. The
+  guild's answer, entered beneath theirs: agreed, and the Axeonwardens
+  keep no door shut — the door is the vows, and it stands open. And
+  their Hall's word that a charter from the far shore *"will be
+  weighed when it arrives and not before"*: the guild's figures stand
+  ready, and the charter is public in the Archive of Erathor. Let the
+  beam be brought.
+- **The Order's note on the sigil.** A bright axe above a sealed
+  scroll, on a shore that has never set an axe in its arms; and a
+  guild named for the Axeon, a week old on ours. *"The axe was hewn
+  twice,"* said the Warden of the Seal, and would not be drawn
+  further. *Unresolved.*
+- **Their charge.** A quest posted at their Hall of the Sun — *the
+  Keeper's Seal* — to carry a sealed charter copy around their own
+  keeps (the Warden's Holt, the Lamp Shore, the Last Gate, the Hollow
+  Quay) and home to Alderhelm sealed as it left — with a rule the
+  guild notes with respect: if a line is found in it that the bearer
+  did not write, **do not scrape it out** — close the book, keep the
+  seal, and give it to the Runescribes as it stands. Three of their
+  copies have come home so. None of them had been opened.
+- **What goes back east.** The guild's figures, ready for their
+  beam: the charter scroll as public in the Archive; the roll's six
+  entries; the three vows; the two instruments; the lever held
+  (none). No doctrine translated; no name spent; no counter-claim
+  planted. The door stands open, and the roll reads both shores.
+
 ## Open questions *(threads for the next bard)*
 
 - Who is High Matron Elira of the Sanctum of Light, and why does a
@@ -407,6 +538,28 @@ as attributed foreign speech, not as authority.*
   Whether the stair beneath our Barrow and the road the dead of
   Velmora turned onto are the same piece of ground approached from two
   kingdoms is *Unresolved* on both shores.
+- **Who wrote the oath into the seal, and who struck the law?** The
+  far shore's own renewal now dates the oath to Year 1, sworn when
+  Aldric the Unifier gathered the houses, and renewed at Stillmoon —
+  but the Order's two witnessed copies say the oath was written into
+  the seal within this year, and the law that forbade it was struck
+  in the same week. The Order holds a transcript and no name. The
+  renewal names a First Keeper and fifteen brothers, and none of them
+  the hand. *Unresolved on whose memory is seamless.*
+- **Will their beam weigh the guild?** Their Hall said a charter from
+  the far shore *"will be weighed when it arrives and not before."*
+  The charter has arrived — public in the Archive, its figures posted
+  at the Axeon Room for the next ship east. *Unresolved, and
+  awaited.*
+- **Whose axe is the elder?** A bright axe above a sealed scroll on
+  the far shore; a guild named for the Axeon, a week old, on ours.
+  "The axe was hewn twice." *Unresolved, and the temple does not
+  believe in coincidence this year.*
+- **What will the Seal Watch ring on next?** Both seals stand
+  recorded — ours and theirs — and the watch keeps both shores. The
+  far shore's seal did not move in the renewal; the *law* did. A seal
+  amended on either side is a claim, and the watch does not ask which
+  kingdom it belongs to.
 
 *See also: [`the-making.md`](the-making.md) · [`canon.md`](canon.md)
 (far shore) · [`../stories/tale-006-the-cipher-of-the-grey-gull.md`](../stories/tale-006-the-cipher-of-the-grey-gull.md)

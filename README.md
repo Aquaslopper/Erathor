@@ -91,7 +91,21 @@ judged, the sixty-second lamp ordered built on fen oil with no name to
 its wick, the Roll of Unclaimed Hands ordered kept) and Far-Shore
 [ IV ], *The Account of the Road*: the far shore's figures weighed on
 Erathor's beam, the finding on the two hands, and the count of the
-stair's head. The far-shore watch
+stair's head. And in the green moon the far shore made its quietest
+move: it amended its own **sealed scripture** — a brotherhood oath
+inside the seal, a true-gods rule beside it, its own law against
+editing the Core struck in the same week — and then, before Erathor's
+answer could arrive, renewed the brotherhood in the open, named and
+rolled. Erathor's answer is not a counter-oath: **the Axeonwardens**
+(Tale X, and the charter scroll
+[`people/the-axeonwardens.md`](people/the-axeonwardens.md)) — the true
+and honest guild, protector of the Axeon, chartered by no crown,
+holding no lever, selling nothing, sworn to no god, and open to any
+hand of any shore that keeps the three vows. Its **Axeon Roll** keeps
+both shores' claims entered as found — the far shore's renewal
+*included* — and its **Seal Watch**
+([`tools/axe_seal_watch.py`](tools/axe_seal_watch.py)) rings when
+either shore's Core is amended. The far-shore watch
 ([`tools/far_shore_watch.py`](tools/far_shore_watch.py)) rings when
 Alderich turns again; the roll
 ([`tools/second_hand_roll.py`](tools/second_hand_roll.py)) keeps every

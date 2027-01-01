@@ -245,6 +245,104 @@ world itself, dated by the year of its acceptance.*
   inquiries are carried to the board's Completed list, three new
   quests (33–35) are posted, and the old ones are advanced.
 
+### 412 FY, Greenmoon — *The amended seal, and the guild with no lever*
+
+- **Alderich turns once more, and this time no packet comes.** The
+  far-shore watch lights in the green moon and names the far shore's
+  new head — *Clarify kingdom and true gods* — and the turn is a
+  quiet one: no bearer, no quest scroll, no letter read aloud in the
+  Gull & Anchor yard. The far shore has amended its own **sealed
+  scripture** and let the change travel by itself. A witnessed
+  transcript arrives on the green-moon tide, is read in the temple
+  room against the Order's copy, and is entered in the **Fifth
+  addendum** of the
+  [Far-Shore Dossier](lore/the-far-shore-dossier.md).
+- **The amendment, as found.** Three things written in, one written
+  out: a **brotherhood oath** set inside the seal (*"we keep the
+  Core, we keep the memory seamless, and we keep Alderich to the
+  true gods alone"* — the *we* unnamed); a **true-gods rule** beside
+  the kingdom's own (*only Alderich follows the true gods; Erathor
+  the rival kingdom follows false gods*); and the far shore's own
+  law that **Keepers do not edit the sealed Core**, struck from its
+  record in the same week — with the words *remains untouched*
+  struck twice from its chronicle. The Order's witnessed copy and
+  the far shore's copy of the Core were **one text, word for word**,
+  until this hand.
+- **The finding.** Mother Sella reads it by three reasons: **a seal
+  is not a door** (a sealed scripture is sealed at its making and is
+  not amended, and a law struck to admit a hand is a door held open
+  by the hand that walks through it); **a brotherhood is a roll of
+  names** (a brotherhood that keeps no roll is a sentence with a
+  secret in it); and **the truth has no flags** (the Core's own seal
+  says so, and a Core cannot be kept *for* one kingdom's gods).
+  Erathor's own sealed claim is entered beside the far shore's: a
+  roll that keeps only the other side's claims is a ledger of
+  another kind.
+- **The Axeonwardens are chartered** — the true and honest guild,
+  protector of the Axeon: free, unchartered by any crown, holding no
+  lever, selling nothing, answering to no seal but the Core's own,
+  and open to any hand of any shore that will keep the three vows.
+  The charter scroll stands in
+  [`people/the-axeonwardens.md`](people/the-axeonwardens.md); the
+  guild takes its row in
+  [`people/factions-and-guilds.md`](people/factions-and-guilds.md)
+  and its room in the Temple of Aurel.
+- **Two instruments are set.** The **Axeon Roll** (Warden of the
+  Roll: Saren Voss, clerk of the High Assize) keeps every claim made
+  upon the Core entered as found, with the hand, the date and the
+  grammar it was written in — its first folio stands in four
+  entries, two shores, one of them Erathor's own. The **Seal Watch**
+  (Warden of the Seal: Edda Voss, keeper of the Order's witnessed
+  copies) keeps the seal of each shore's Core — the `<axeon_core>`
+  block of `AGENTS.md`, as a hash — and rings when either is found
+  changed. The instrument is
+  [`tools/axe_seal_watch.py`](tools/axe_seal_watch.py), its state in
+  [`tools/axe_seal_watch.json`](tools/axe_seal_watch.json), and its
+  weekly bell in
+  [`.github/workflows/axe-seal-watch.yml`](.github/workflows/axe-seal-watch.yml).
+  See [Tale X](stories/tale-010-the-axeonwardens.md).
+- **Stories** — Tale X, *The Axeonwardens*, is told: the reading of
+  the two copies, the finding by three reasons, the chartering, the
+  packet west unsealed, and the watch's first keeping. See
+  [`stories/tale-010-the-axeonwardens.md`](stories/tale-010-the-axeonwardens.md).
+- **The answer goes west** — unsealed, unciphered, aboard the *Grey
+  Gull*: the roll's first folio, the two seals as witnessed and the
+  difference between them, and the finding stated as Erathor's and
+  attributed as Erathor's. No doctrine translated; no name spent; no
+  counter-claim planted. The guild's whole answer was its existence:
+  a roll that keeps both shores' claims, a watch that rings on
+  either shore's amendment, and a door that stands open.
+- **The renewal arrives before the moon turns.** The far shore,
+  having heard the talk of a guarding guild sold by the Nightscale's
+  brokers, does not wait for the guild to exist: it **renews the
+  brotherhood in the open** at the Festival of Solvar — **the
+  Brotherhood of the Sealed Core** (sigil a bright axe above a
+  sealed scroll), **Ysolde Mark** First Keeper for the year, fifteen
+  brothers entered by name with the Runescribes of Aldur, Captain
+  Dreya standing witness, a five-article charter sealed. The sealed
+  copy comes into Gullhaven on the last green-moon tide and is read
+  in the Axeon Room. The guild's answer: the renewal is entered on
+  the Axeon Roll **as a keeping** (*a brotherhood with a roll,
+  renewed in the open — which is what the guild asked for; the door
+  stands open to every name on it*), and Article Two — *a guild
+  sworn to other gods cannot keep this Core* — is entered beneath it
+  **as a claim**. Six entries now, two shores, one of them ours.
+  And on the sigil: *"The axe was hewn twice,"* said the Warden of
+  the Seal, and would not be drawn further.
+- **The far-shore watch is answered** — the watch is updated to
+  record Alderich's head (`f99a95f`, the amended seal and the
+  renewal together) as the turn answered, with the guild's charter
+  scroll entered as the answer.
+- **People, canon, board** — **Edda Voss** takes her row in the
+  rolls of notable figures; Saren Voss's row is re-entered as
+  **Warden of the Roll**; the Canon Sheet takes the Greenmoon dates,
+  the named brotherhood and its charter, and the two new
+  instruments; the Far-Shore Dossier takes its fifth and sixth
+  addenda and four new open questions; four new rumours (34–37) are
+  pinned to the tavern wall; four new quests (36–39) are posted at
+  the tavern; and the Atlas's far-shore shelf takes the amended
+  seal, the renewal, and the guild.
+
 ---
 
 ## v1.0.0 — The Founding of the Archive *(412 FY)*

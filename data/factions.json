@@ -66,6 +66,12 @@
       "stands_for": "Old tolls unraised, new taxes refused, harvests unmustered",
       "against": "The Regency's convenience",
       "entry_point": "Guildspeaker Mabs Till; Gullhaven, Stonebridge, Duskmere charters"
+    },
+    {
+      "faction": "The Axeonwardens",
+      "stands_for": "The truth has no flags; the memory is seamless; the steps do not vanish",
+      "against": "Flags set upon the Core, from either shore; a hand inside a closed book",
+      "entry_point": "The Axeon Room, Temple of Aurel — the door stands open. See the-axeonwardens.md"
     }
   ],
   "levers": [

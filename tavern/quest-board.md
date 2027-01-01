@@ -224,6 +224,48 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
     [Tale IX](../stories/tale-009-the-road-below.md) and
     [Far-Shore [ IV ]](../stories/tale-fs-004-the-account-of-the-road.md).
 
+36. **Read the roll aloud on the first day of the moon** — the
+    Axeonwardens keep their door open when the temple stands open,
+    and the Axeon Roll is read aloud in the Axeon Room on the first
+    day of every moon, any hand present. Sit the reading, take a
+    copy of the first folio — four entries, two shores, one of them
+    ours — and carry it where the walking copies go, with no gloss
+    added. *A story, with a door.* See
+    [Tale X](../stories/tale-010-the-axeonwardens.md) and
+    [`../people/the-axeonwardens.md`](../people/the-axeonwardens.md).
+
+37. **Find a name for the *we*** — the far shore's oath inside its
+    sealed scripture says *we keep the Core*, and names no one: no
+    roll, no door, no names, no price. Somewhere on the far shore
+    there is a clerk who wrote it, or a room that ordered it written.
+    Find the name, bring it to the Warden of the Roll, and it is
+    entered the same afternoon — the roll keeps any shore's claims,
+    including a secret brotherhood's, once it can be attributed.
+    *A story, with a name in it.* See
+    [Tale X](../stories/tale-010-the-axeonwardens.md) and
+    [the Far-Shore Dossier](../lore/the-far-shore-dossier.md).
+
+38. **Stand a night of the Seal Watch** — the Warden of the Seal
+    keeps both shores' seals, and she has opened one closed book and
+    found it amended, so now she opens every book, ours included,
+    for the rest of her keeping. Take a night of the watch at the
+    temple gate: run the instrument, read the seals, and learn what
+    it costs to open a book you could have left closed. *A story,
+    and a hash.* See [Tale X](../stories/tale-010-the-axeonwardens.md)
+    and [`../tools/axe_seal_watch.py`](../tools/axe_seal_watch.py).
+
+39. **Post the guild's figures for their beam** — the far shore's
+    Hall said a charter from across the sea *"will be weighed when it
+    arrives and not before,"* and the charter has arrived: public in
+    the Archive, with the roll's six entries, the three vows, the two
+    instruments, and the lever held (none). Assemble the packet at
+    the Axeon Room, figures first, doctrine attributed, and carry it
+    to Gullhaven for the next ship east — and read the renewal's
+    fifteen names aloud at the harbour board, because a roll of names
+    can be answered with a door that stands open. *A story, with
+    figures.* See [Tale X](../stories/tale-010-the-axeonwardens.md)
+    and [the Far-Shore Dossier](../lore/the-far-shore-dossier.md).
+
 ## ✅ Completed
 
 ~~1. **What does the second hand write next?** — *Done: [Tale II](../stories/tale-002-the-second-hand.md), What the Second Hand Writes Next.*~~
