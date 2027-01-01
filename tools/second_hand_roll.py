@@ -54,6 +54,7 @@ KNOWN_GLOSSES = [
     "The lamp owed west is entered. It is not spent",
     "entered, not spent",
     "the account is kept",
+    "Received in oil",
 ]
 
 

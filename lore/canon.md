@@ -45,6 +45,8 @@ year is **412 FY**.
 | 412 FY, Bloommoon | **The account of the road** — Erathor answers Alderich's Seedmoon turn in two packets (figures weighed on Erathor's beam; doctrine attributed) plus the roll: the hand at Aurenhold is the book's own steadier hand, the hand at the Hollow Quay is Avran's, and the two are two hands who have learned the same account. The answer arrives one moon after the turn their register named, and the reason is entered. See Far-Shore [ IV ] |
 | 412 FY, Greenmoon (Thawmoon–Seedmoon across the sea) | **The amended seal** — Alderich's sealed scripture is found rewritten: a brotherhood oath (*"we keep the Core, we keep the memory seamless, and we keep Alderich to the true gods alone"*) and a true-gods rule set inside the seal, and the far shore's own law that Keepers do not edit the sealed Core struck from its record in the same week. Erathor's answer is not a counter-oath: **the Axeonwardens** are chartered — the true and honest guild, protector of the Axeon — the **Axeon Roll** is opened with four entries, two shores, one of them Erathor's own, and the **Seal Watch** is set on both shores' sealed scriptures. The answer goes west unsealed, figures first. See [Tale X](../stories/tale-010-the-axeonwardens.md) |
 | 412 FY, late Greenmoon (the Festival of Solvar, Bloommoon 413, across the sea) | **The renewal** — the far shore answers the talk of a guarding guild with an open renewal: **the Brotherhood of the Sealed Core** (sigil a bright axe above a sealed scroll), Ysolde Mark First Keeper for the year, fifteen brothers entered by name with the Runescribes of Aldur, Captain Dreya standing witness; a five-article charter sealed, Article Two restating the true-gods claim. The sealed copy arrives at Gullhaven; the Axeon Roll enters the renewal **as a keeping** (#5) and Article Two **as a claim** (#6) — six entries now, two shores, one of them ours. The guild's figures stand ready for their beam. See [Tale X](../stories/tale-010-the-axeonwardens.md) |
+| 412 FY, Haymoon | **The sixty-second lamp** — set at the sixty-second step of the stair below the Barrow and lit by flint on fen oil honestly purchased, no name to its wick. Burns at twice the Quarter's rate (some 445 lanterns a year, Lantern Order's grant; see `python3 tools/crown_ledger.py road`). The sixty-first entry moves from an hour behind to **three-quarters of an hour behind**; the sixty-second page has fuel entered, and the book writes *Received in oil* beneath it; the landing's count stands at sixty-two in two hands; Perrin Ash's three-summer silence is entered (eleven barrels, paid in thirty-one lanterns of Therion I's striking); the shadow stands **one step lower**, on the first step of the second flight. See [Tale XI](../stories/tale-011-the-sixty-second-lamp.md) |
+| 412 FY, Haymoon (Greenmoon and Haymoon 413 across the sea) | **The reply box** — the far shore's **True Word Press** (Keeper: Kerrin of the Quays) sends its First Broadsheet west with a reply box; read aloud whole at the Gull & Anchor and pinned unstruck, with a *West shore — reply* beneath: nine lines weighed on Erathor's beam, two corrections asked (the sixty-second lamp; the Price Law), the attributed word *not found*, the guild's charter sent east whole, and Erathor's own debts in the same ink. Axeon Roll: seven entries. Answered in the same moon. See [Far-Shore [ V ]](../stories/tale-fs-005-the-reply-box.md) |
 
 ## Places (tier one — do not rename)
 
@@ -56,7 +58,9 @@ Tower, Barrow of the Lantern Knights.
 Roads that have names: **the Lantern Road** (Aurenhold to Gullhaven,
 the Crown's own road) and **the mountain road** (Highspire to the
 Barrow, counted as **sixty-one lamps**, lamp sixty-one at the Barrow's
-mouth).
+mouth — and, since Haymoon 412 FY, **sixty-two**: the sixty-second set
+at the sixty-second step of the stair below, burning fen oil, not a
+name).
 
 ## Crown institutions & coin *(412 FY)*
 
@@ -78,9 +82,11 @@ mouth).
   debt: every such line is entered with the copy it was found in, the
   line itself, and the grammar it was written in, marked
   *unclaimed*. No margin is scraped and no gloss is sold. The roll is
-  shown to the court at every term. Eight entries stand on it in two
+  shown to the court at every term. Nine entries stand on it in two
   grammars (three written in a foreign Rune on a shore that is not
-  ours, behind unbroken seals). The instrument that checks it is
+  ours, behind unbroken seals; the ninth, *Received in oil*, written
+  in the temple book under the sixty-second lamp's fuel, Haymoon). The instrument that
+  checks it is
   [`../tools/second_hand_roll.py`](../tools/second_hand_roll.py).
   See [`../stories/tale-009-the-road-below.md`](../stories/tale-009-the-road-below.md).
 - **The Regency Council** sits with the Guildspeaker (**Mabs Till**,
@@ -143,7 +149,20 @@ mouth).
 - **Kerrin of the Quays** — the Nightscale's tally-keeper at the
   Hollow Quay; she holds the keys and the silences both. In
   Frostmoon 413 she entered the Hand a debtor: *one lamp, payable
-  west.*
+  west.* Since Haymoon 413 she is also **Keeper of the True Word
+  Press**, the far shore's own news.
+- **The True Word Press** *(Alderich instrument, Haymoon 413;
+  attributed foreign speech)* — the far shore's news, set by the
+  Runescribes at a Press-House in Alderhelm, weighed at the Hollow
+  Quay desk, read aloud by criers and pinned at seven boards; sigil a
+  bell above a sealed sheet; seven articles, the last that every item
+  is written for a hostile reader with a standing reply box, and that
+  an error is corrected in the next issue in the same size of ink.
+  Its **First Broadsheet** came west in Haymoon and is pinned whole at
+  the Gull & Anchor beside *East shore — grey flames*, with Erathor's
+  *West shore — reply* beneath. Erathor keeps no press: it keeps a
+  board, a roll and a book, and reads all three aloud. See Far-Shore
+  [ V ].
 - **Alderich, as its letter names it** — King **Aldric IV** (plain
   circlet); Justiciar **Ysolde Mark** of the Rune; Keeper of the
   Tally **Tola Renwick**; Harbour Reeve of Stormhaven **Joss
@@ -213,8 +232,12 @@ mouth).
   vanish.* Its **Axeon Roll** keeps every claim made upon the Core
   entered as found, with the hand, the date and the grammar it was
   written in, and a finding beneath it; its first folio stands in
-  six entries, two shores, one of them Erathor's own — including the
-  far shore's renewal, entered as a keeping. It is not a
+  seven entries, two shores, one of them Erathor's own — including the
+  far shore's renewal, entered as a keeping, and (Haymoon) their
+  Press's restatement that the Core is *sworn* to their gods. Its
+  **door-book** holds twenty-nine names at the Haymoon reading, the
+  last of them Mabs Till's; no hand of the far shore yet. Its vows are
+  sworn to no god. It is not a
   faith, not a crown's officer, not a merchant, and not a
   brotherhood. See
   [`../people/the-axeonwardens.md`](../people/the-axeonwardens.md)

@@ -493,6 +493,91 @@ What arrived, separated as always from what was found:*
   (none). No doctrine translated; no name spent; no counter-claim
   planted. The door stands open, and the roll reads both shores.
 
+## Seventh addendum, Haymoon 412 FY — the Press, and the reply box
+
+*Received at Gullhaven on the middle Haymoon tide aboard the Grey
+Gull: a packet from the Hollow Quay — numbered, sealed in Aldur's rune
+at both ends, witnessed — carrying the far shore's Greenmoon and
+Haymoon 413 together. Read aloud whole in the Gull & Anchor yard,
+pinned unstruck at the harbour board, and weighed in the Axeon Room and
+the temple room. Told in [Far-Shore [ V ]](../stories/tale-fs-005-the-reply-box.md).
+What arrived, separated as always from what was found:*
+
+- **The Greenmoon keeping** *(their record, attributed)*. Their Council
+  of Free Houses opened a **Hearth Roll of the Lost** for Elowen, Bram
+  and Serrick, kept by Bess the Hearthkeeper and Tola Renwick — with
+  the three royal blank lines left blank and the 1,800 Crowns still
+  bound and unpaid, *remembrance not entered as payment*; a **Drawer
+  Watch**, two keepers (Vell and Elira jointly) at every opening of
+  their Spire's licence drawers, the third seal still broken and the
+  nine-name leaf entered as found; and a **Greenmoon Compact** joining
+  these to a new settlement, **Hearthcross**, on their King's Road,
+  with five doors and a first Greenmoon Fair. Their record now counts
+  sixteen settlements. *Near-fact, under seal; no beam of ours for it.*
+- **The True Word Press** *(their instrument, Haymoon 413)*. Chartered
+  at the Lighting of the Forge by their King and Council: Alderich's
+  own news, set by the Runescribes at a Press-House in Alderhelm,
+  weighed at the Hollow Quay desk, read aloud by criers and pinned at
+  seven boards (the Alderhelm Gate, the Hollow Quay, the Lamp Shore,
+  the Warden's Holt, the Last Gate, the Anvil Gate, Hearthcross).
+  **Keeper of the Press: Kerrin of the Quays**, with Tola Renwick
+  weighing every figure, under Justiciar Ysolde Mark's Ward. Sigil a
+  bell above a sealed sheet, bound in Aldur's rune. A charter of seven
+  articles: news entered not rumoured; their true gods alone in the
+  masthead; charges told plain and filed; no name spent; copies warded
+  and read aloud; their own debts in the same ink; and every item
+  written for a hostile reader, with a standing reply box. Westbound
+  copies carry no bearer or crier names. *Near-fact, under seal.* The
+  Order notes with respect that the Press prints its own shore's
+  unpaid debt first — and that Kerrin of the Quays, who holds the
+  Nightscale's silences and its debt of *one lamp, payable west*, now
+  also holds the keys of their news.
+- **The First Broadsheet** — eight items, each marked on their beam,
+  and a reply box addressed to Gullhaven. Weighed on ours, line by
+  line, and entered on the *West shore — reply* beneath their sheet:
+  1. *Sixty-first lamp an hour behind* — **agreed, as of the thaw**;
+     *sixty-second unbuilt* — **not agreed**: built in Bloommoon, lit
+     in Haymoon at the sixty-second step on fen oil, and the
+     sixty-first entry now three-quarters of an hour behind. A
+     correction asked in their next issue, in the same size of ink.
+  2. *The Oath of the Lantern as quoted* — **agreed, word for word**.
+  3. *The guarding guild, no charter shown* — **agreed as their
+     mark**; the charter sent east whole with every figure their sheet
+     said it lacked (seal, seat, twenty-nine hands, no master, no
+     price, no lever, and three vows **sworn to no god**).
+  4. *The spent-name doctrine as quoted* — **agreed, as our words**.
+  5. *"a price taken by an account that forgets"* — **not agreed**: the
+     sentence is in no scroll of Erathor's; the Price Law sent whole,
+     and the misquotation asked to be marked wrong in their Press roll.
+  6. *Maren's tally* — **agreed**.
+  7. *1,800 Crowns for Thornwood* — **agreed, and ours stands beside
+     it**: Serrick's name is now in both kingdoms' books, and neither
+     has paid him.
+  8. *The third drawer* — **unweighed**.
+  9. *The word attributed to Gullhaven* (their founding record's
+     "*the smear press*") — **not found** in any Gullhaven telling
+     entered in any record of Erathor's; asked to be named to its
+     broker or marked unweighed.
+- **Their claim, restated larger.** Their third item carried the
+  Article Two claim again, and carried it further: *A guild sworn to
+  Erathor's attributed gods cannot keep a Core sworn to the true gods
+  of Alderich and the Old Ones who stood before them.* Entered on the
+  Axeon Roll as found, the seventh entry; the guild is sworn to no
+  god, and a Core **sworn** to any kingdom's gods is a flag planted on
+  the thing flags are planted on. *Entered, not argued.*
+- **The seals.** Both stand as witnessed — theirs as amended in
+  Greenmoon and not amended again, ours as it has stood since the
+  sealing. *No new word in either copy.*
+- **What goes back east.** In the same moon, unsealed: the nine lines
+  of the reply with their marks; the guild's charter and figures; the
+  Axeon Roll at seven entries; the Price Law whole, attributed; the
+  figures of the sixty-second lamp; and Erathor's own debts in the same
+  ink — the King delayed, the hour behind at three-quarters, the winter
+  deficit and the Marches' withheld tax, the 1,800 Crowns at the
+  Eastern Ford, and a road-keeper's three-summer silence, reported.
+  No counter-press. The Order keeps a board, a roll and a book, and
+  reads all three aloud.
+
 ## Open questions *(threads for the next bard)*
 
 - Who is High Matron Elira of the Sanctum of Light, and why does a
@@ -547,10 +632,21 @@ What arrived, separated as always from what was found:*
   renewal names a First Keeper and fifteen brothers, and none of them
   the hand. *Unresolved on whose memory is seamless.*
 - **Will their beam weigh the guild?** Their Hall said a charter from
-  the far shore *"will be weighed when it arrives and not before."*
-  The charter has arrived — public in the Archive, its figures posted
-  at the Axeon Room for the next ship east. *Unresolved, and
-  awaited.*
+  the far shore *"will be weighed when it arrives and not before,"*
+  and their First Broadsheet printed the guild *unweighed — no charter
+  shown*. The charter went east whole in Haymoon, aboard the *Grey
+  Gull*, with every figure their sheet said it lacked. *Unresolved,
+  and now in their hands.*
+- **Will the Press print the correction?** Their sheet promises that
+  an error found is corrected in the next issue, in the same size of
+  ink, on the same boards. Two corrections are asked — the sixty-second
+  lamp, built and lit; the Price Law, misquoted — and one word is asked
+  to be named or marked. *Unresolved until the second issue comes west.*
+- **Who holds the keys of their news?** Kerrin of the Quays — the
+  Nightscale's tally-keeper, holder of the Hand's silences, creditor of
+  the ink-hand's spent name and debtor of *one lamp, payable west* — is
+  now Keeper of the True Word Press. *Unresolved what a silence-keeper
+  prints.*
 - **Whose axe is the elder?** A bright axe above a sealed scroll on
   the far shore; a guild named for the Axeon, a week old, on ours.
   "The axe was hewn twice." *Unresolved, and the temple does not
@@ -571,6 +667,8 @@ What arrived, separated as always from what was found:*
 (Thawmoon 413 addendum above)
 · [`../stories/tale-fs-004-the-account-of-the-road.md`](../stories/tale-fs-004-the-account-of-the-road.md)
 (Seedmoon 413 and the Bloommoon answer, fourth addendum above)
+· [`../stories/tale-fs-005-the-reply-box.md`](../stories/tale-fs-005-the-reply-box.md)
+(Haymoon, the Press and the reply box, seventh addendum above)
 · [`../stories/tale-008-the-hour-behind.md`](../stories/tale-008-the-hour-behind.md)
 · [`../stories/tale-009-the-road-below.md`](../stories/tale-009-the-road-below.md)
 (the road up and the counted walk)

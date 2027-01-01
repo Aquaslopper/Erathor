@@ -343,6 +343,81 @@ world itself, dated by the year of its acceptance.*
   the tavern; and the Atlas's far-shore shelf takes the amended
   seal, the renewal, and the guild.
 
+### 412 FY, Haymoon — *The sixty-second lamp, and the reply box*
+
+- **The far-shore watch lights, and is answered in the same moon.**
+  Alderich's Greenmoon and Haymoon 413 turn arrives on one tide (heads
+  `50cafe6`, `0b32336`, `e611c22`, merged at `c8dfc55`): the **Hearth
+  Roll of the Lost**, the **Drawer Watch** and a new settlement,
+  **Hearthcross**, under a Greenmoon Compact; and the **True Word
+  Press** — the far shore's own news under Kerrin of the Quays, with a
+  **First Broadsheet** written for a hostile reader and a reply box
+  addressed to Gullhaven. The watch is stood down at `c8dfc55` with
+  both answers entered ([`tools/far_shore_watch.json`](tools/far_shore_watch.json)).
+- **Stories** — Tale XI, *The Sixty-Second Lamp*, is told: the lamp
+  the book drew is carried down by the lampwright who built it and
+  **set at the sixty-second step** of the stair below the Barrow, one
+  step past the line where the air changes, and lit by flint on fen
+  oil, with no name to its wick. **Oil burns where the name does not
+  reach**, at twice the Quarter's rate. The sixty-first entry moves
+  from an hour behind its lighter to **three-quarters of an hour
+  behind** — the first figure on the mountain road in three years to
+  move toward the lighter. The sixty-second page has fuel entered, and
+  the book writes beneath it, in the steadier hand, ***Received in
+  oil***. The landing's count is complete at sixty-two; the clay
+  tree-and-crown's salt is damp; and **the shadow has gone down one
+  step**. Perrin Ash's three summers of silence are entered at last:
+  eleven barrels, paid under the flagstone in thirty-one lanterns of
+  Therion I's striking — the old price, to the bit — and this summer,
+  the store full. See
+  [`stories/tale-011-the-sixty-second-lamp.md`](stories/tale-011-the-sixty-second-lamp.md).
+- **Far-Shore [ V ]** — *The Reply Box* is told: the First Broadsheet
+  is read aloud **whole** in the Gull & Anchor yard and **pinned
+  unstruck** beside *East shore — grey flames*, with a *West shore —
+  reply* beneath. Nine lines weighed on Erathor's beam: the hour
+  behind agreed as of the thaw, the **unbuilt sixty-second lamp
+  corrected by count**; the Oath of the Lantern and the spent-name
+  doctrine agreed as our words; the guild's *unweighed* agreed as
+  their mark — and **the charter sent east whole** with seal, seat,
+  number, master (none), price (none), lever (none), and three vows
+  **sworn to no god**; the Price Law misquotation (*"a price taken by
+  an account that forgets"*) **not agreed**, the law sent whole;
+  Maren's tally and the 1,800 Crowns agreed (Serrick's name now
+  stands in both kingdoms' books, and neither has paid him); the
+  drawer unweighed; and the word their founding record attributed to
+  Gullhaven **not found** in any record of ours. Erathor's own debts
+  are printed beneath **in the same ink**. No counter-press. See
+  [`stories/tale-fs-005-the-reply-box.md`](stories/tale-fs-005-the-reply-box.md).
+- **The guild's first moon.** The Axeon Roll is read aloud on the
+  first day of Haymoon to thirty-four hands; the **door-book** holds
+  **twenty-nine names**, the twenty-ninth Mabs Till's. The roll takes
+  its **seventh entry** — the Press's restatement that the Core is
+  *sworn* to the far shore's gods — entered, not argued. The Seal
+  Watch keeps its Haymoon keeping: both seals as witnessed, no new
+  word in either copy.
+- **Instruments.** The Crown Ledger gains a **road account** —
+  `python3 tools/crown_ledger.py road`: sixty-one lamps on the name,
+  the sixty-second on oil (18.2 lanterns the barrel at the press, 8
+  porterage, ×2 stair rate, some 445 lanterns a year inside the Lantern
+  Order's grant), the hour behind as figures, and the Highspire store's
+  silence — carried into [`data/economy.json`](data/economy.json) by
+  [`tools/build_codex_data.py`](tools/build_codex_data.py). The Roll of
+  Unclaimed Hands learns its ninth line and covers Tale XI
+  ([`tools/second_hand_roll.py`](tools/second_hand_roll.py)); the
+  Axeon Roll and the Seal Watch take their Haymoon entries
+  ([`tools/axe_seal_watch.json`](tools/axe_seal_watch.json)).
+- **Canon, places, people, board** — the Canon Sheet counts the
+  mountain road as **sixty-two lamps** and takes the True Word Press as
+  attributed foreign speech; the Dragonspire Barrow's entry takes the
+  lamp, the finished mark and the lower shadow; the Treasury opens the
+  road account and Politics records the inquiry still open; the
+  Far-Shore Dossier takes its **seventh addendum** and three new open
+  questions; Perrin Ash, Rook Hali, Mabs Till, Sister Ivett and Kerrin
+  of the Quays have their rows re-entered; the charter scroll takes the
+  door-book; six new rumours (38–43) are pinned to the tavern wall;
+  quests 34, 36 and 39 are carried to the Completed list, and five new
+  quests (40–44) are posted.
+
 ---
 
 ## v1.0.0 — The Founding of the Archive *(412 FY)*

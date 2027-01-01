@@ -268,6 +268,37 @@ and the roll — is told in
 the counted walk itself is told in
 [Tale IX](../stories/tale-009-the-road-below.md).
 
+### The lamp lit, and the inquiry still open *(Haymoon 412 FY)*
+
+The court's order was carried out in Haymoon: the sixty-second lamp was
+set at the sixty-second step of the stair and lit by flint on fen oil,
+its fuel entered in a clerk's hand on the sixty-second page. The four
+sworn witnesses — Wren Halloway, Perrin Ash, Saren Voss and the
+lampwright Rook Hali — reported seven figures at the temple gate,
+entered by category in chambers. Two bear on the law. **The sixty-first
+entry moved** from an hour behind its lighter to three-quarters of an
+hour behind — evidence that oil can carry a part of the road's burden
+without any name being spent, which is the principle Flame-and-name
+laid down. And **the shadow on the stair stands one step lower**, on
+the first step of the second flight — below the landing, where the
+court's oath ends.
+
+The inquiry on return or death therefore **stands open**, as the
+summer judgement said it would, *until the stair is walked lower*; no
+petition to swear witnesses past the first landing has yet been
+entered. The Presiding Judge added one note to the record, in her own
+hand, on the road-keeper's late report of oil bought from his store at
+the price of Therion I's reign: *whoever was buying that oil knew what
+it cost in the reign of the King who sealed Kharum — and paid it.* She
+named no one. See [Tale XI](../stories/tale-011-the-sixty-second-lamp.md).
+
+The far shore's True Word Press printed, in its First Broadsheet, that
+Erathor's crown *rests on lights going out*. The Regency's answer went
+east as a figure and not a doctrine: the Oath of the Lantern has held
+the Crown through three winters of dimming, a vacancy petition and
+three inquiries, and the Regency stands under law. See
+[Far-Shore [ V ]](../stories/tale-fs-005-the-reply-box.md).
+
 *See also: [`treasury-and-finance.md`](treasury-and-finance.md) ·
 [`military-of-erathor.md`](military-of-erathor.md) ·
 [`economy-and-trade.md`](economy-and-trade.md) ·

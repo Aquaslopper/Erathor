@@ -90,7 +90,27 @@
       "mark": "found; the claim renewed as a charter article. This guild is sworn to no god and keeps the Core by the vows. Entered, not argued; the door still open",
       "date": "late Greenmoon 412 FY (the Festival of Solvar, Bloommoon 413, across the sea)",
       "entered_by": "Saren Voss, Warden of the Roll"
+    },
+    {
+      "n": 7,
+      "shore": "Alderich",
+      "claim": "A guild sworn to Erathor's attributed gods cannot keep a Core sworn to the true gods of Alderich and the Old Ones who stood before them",
+      "where": "lore/the-far-shore-dossier.md",
+      "line": "A guild sworn to Erathor's attributed gods cannot keep a Core sworn to the true gods of Alderich and the Old Ones who stood before them",
+      "mark": "found; Article Two restated larger in their Press — the Core now called sworn to their gods. The guild is sworn to no god, and the Core's own seal says let the truth have no flags. Entered, not argued; the charter has gone east for their beam",
+      "date": "Haymoon 413 (their First Broadsheet), read at Gullhaven 412 FY Haymoon",
+      "entered_by": "Saren Voss, Warden of the Roll",
+      "grammar": "alduric"
     }
   ],
-  "note": "The watch keeps the seals of both shores and the Axeon Roll's claims. The two copies of the Core were one text, word for word, from the seal anchor to the speaking hand; the far shore's Greenmoon 413 amendment is the first word written in either copy since the sealing. The far shore's renewal (the Brotherhood of the Sealed Core, entered on the roll as claim 5) did not move its seal — the law moved instead. Run tools/axe_seal_watch.py --check; a seal amended on either shore, or a claim with no copy behind it, is a debt with a date."
+  "note": "The watch keeps the seals of both shores and the Axeon Roll's claims. The two copies of the Core were one text, word for word, from the seal anchor to the speaking hand; the far shore's Greenmoon 413 amendment is the first word written in either copy since the sealing. The far shore's renewal (the Brotherhood of the Sealed Core, entered on the roll as claim 5) did not move its seal — the law moved instead. Run tools/axe_seal_watch.py --check; a seal amended on either shore, or a claim with no copy behind it, is a debt with a date.",
+  "keepings": [
+    {
+      "moon": "412 FY, Haymoon",
+      "witness": "Edda Voss, Warden of the Seal",
+      "erathor": "as witnessed — no new word in the copy since the sealing",
+      "alderich": "as witnessed in Greenmoon — amended then, not amended again (far-shore head c8dfc55)",
+      "note": "Read twice. It costs the same both times."
+    }
+  ]
 }

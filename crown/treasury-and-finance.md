@@ -131,6 +131,35 @@ weather, the Duke, or a late convoy can put a hand. The Treasury's
 whole craft, in 412 FY, is keeping all six arrows flying at once
 with 1,200 flames of slack.
 
+## The road account *(opened Haymoon 412 FY)*
+
+The mountain road had never had a line in any ledger: sixty-one lamps
+burning on the King's name cost no coin, and the Treasury does not
+count what it cannot buy. The **sixty-second lamp** — set at the
+sixty-second step of the stair below the Barrow on the summer Assize's
+order — burns fen oil, honestly purchased, and so the road has an
+account at last, kept inside the Lantern Order's grant with Petra
+Vale's mark beside the Order's:
+
+| Item | Figure |
+|---|---|
+| Fen oil at the Duskmere press, summer rate | 18 lanterns 2 bits the barrel |
+| Porterage — fen-boat, Crown cart, mule to the crest | 8 lanterns the barrel |
+| First purchase (four barrels) | 72 lanterns 8 bits + 32 porterage |
+| Stair rate | ×2 — a barrel lasts three weeks below the line, six in the Quarter |
+| A year's keeping | 17 barrels, some **445 lanterns** — about 1.6% of the Order's 28,000 |
+
+No new line is added to the Crown's bill; the figure is entered so that
+no one may say the light below is free. Entered beside it, late, at
+the road-keeper's own report: **eleven barrels** taken from the
+Highspire store over three summers and paid for under the flagstone in
+**thirty-one lanterns of Therion I's striking** — the old price, to the
+bit. The Treasury has assayed the coin (sound, Stonebridge, under
+Ironkin assay, 190s FY), returned it to the Order's store, and cannot
+say whose purse it came from. The working model is
+`python3 tools/crown_ledger.py road`. See
+[Tale XI](../stories/tale-011-the-sixty-second-lamp.md).
+
 *See also: [`economy-and-trade.md`](economy-and-trade.md) ·
 [`military-of-erathor.md`](military-of-erathor.md) ·
 [`politics-law-and-succession.md`](politics-law-and-succession.md) ·

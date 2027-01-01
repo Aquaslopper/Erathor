@@ -31,7 +31,11 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
    has **ordered it built on fen oil, with no name spoken to its
    wick**, and the lampwright has built it in the Lantern Quarter. It
    now waits to be carried down and set at the head of the stair.
-   Still open — it must burn.**
+   Still open — it must burn.** **It burns:
+   [Tale XI](../stories/tale-011-the-sixty-second-lamp.md) — set at the
+   sixty-second step, lit by flint on fen oil, no name; the book wrote
+   *Received in oil* beneath its fuel entry. Still open, because Rook
+   Hali has begun a sixty-third "for practice."**
 5. **What the temple spends when the name is spent** — Lamps on the
    mountain burn on the King's name, one speaking to a wick, and the
    name is thinner each year. The Order will not say it aloud. *A story,
@@ -69,7 +73,11 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
     something. *A portrait.*
 13. **Road-keeper Perrin Ash** — thirty years of storm-lamps, and oil
     taken from his store for three summers. Who did he see, and why
-    will he not say? *A story.*
+    will he not say? *A story.* **Advanced in
+    [Tale XI](../stories/tale-011-the-sixty-second-lamp.md): he has
+    said — eleven barrels, paid under the flagstone in thirty-one
+    lanterns of Therion the First's striking, the old price to the bit,
+    and this summer nothing taken. He never saw who. See quest 40.**
 
 ## 🎲 Small deeds (five minutes, kept forever)
 
@@ -205,14 +213,6 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
     [Tale IX](../stories/tale-009-the-road-below.md) and
     [Far-Shore [ IV ]](../stories/tale-fs-004-the-account-of-the-road.md).
 
-34. **Carry the lamp down** — the sixty-second lamp is built in the
-    Lantern Quarter, on fen oil, with no name spoken to its wick, and
-    it is waiting for the next counted walk. Carry it down the stair,
-    set it at the head, and see whether oil burns where a name was
-    spent — and what the stair does to a flame that is not fed by one.
-    *A story, and a climb.* See
-    [Tale IX](../stories/tale-009-the-road-below.md).
-
 35. **What writes in both alphabets** — the roll holds eight entries
     in two grammars, and the Assize has named the hands in part: the
     book at Aurenhold and the keeper at the Hollow Quay, two hands who
@@ -223,16 +223,6 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
     approached from two kingdoms. *A story, with a roll.* See
     [Tale IX](../stories/tale-009-the-road-below.md) and
     [Far-Shore [ IV ]](../stories/tale-fs-004-the-account-of-the-road.md).
-
-36. **Read the roll aloud on the first day of the moon** — the
-    Axeonwardens keep their door open when the temple stands open,
-    and the Axeon Roll is read aloud in the Axeon Room on the first
-    day of every moon, any hand present. Sit the reading, take a
-    copy of the first folio — four entries, two shores, one of them
-    ours — and carry it where the walking copies go, with no gloss
-    added. *A story, with a door.* See
-    [Tale X](../stories/tale-010-the-axeonwardens.md) and
-    [`../people/the-axeonwardens.md`](../people/the-axeonwardens.md).
 
 37. **Find a name for the *we*** — the far shore's oath inside its
     sealed scripture says *we keep the Core*, and names no one: no
@@ -254,17 +244,49 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
     and a hash.* See [Tale X](../stories/tale-010-the-axeonwardens.md)
     and [`../tools/axe_seal_watch.py`](../tools/axe_seal_watch.py).
 
-39. **Post the guild's figures for their beam** — the far shore's
-    Hall said a charter from across the sea *"will be weighed when it
-    arrives and not before,"* and the charter has arrived: public in
-    the Archive, with the roll's six entries, the three vows, the two
-    instruments, and the lever held (none). Assemble the packet at
-    the Axeon Room, figures first, doctrine attributed, and carry it
-    to Gullhaven for the next ship east — and read the renewal's
-    fifteen names aloud at the harbour board, because a roll of names
-    can be answered with a door that stands open. *A story, with
-    figures.* See [Tale X](../stories/tale-010-the-axeonwardens.md)
-    and [the Far-Shore Dossier](../lore/the-far-shore-dossier.md).
+40. **Who paid at the old price?** — for three summers someone took
+    oil from Perrin Ash's store at Highspire a barrel at a time and left
+    thirty-one lanterns of Therion the First's striking under the
+    flagstone — the price of fen oil in the reign of the King who sealed
+    Kharum, to the bit. The summer the sixty-second lamp was lit, the
+    buying stopped. Find who keeps prices two hundred years old, and
+    what they were lighting. *A story, with coin in it.* See
+    [Tale XI](../stories/tale-011-the-sixty-second-lamp.md).
+
+41. **One step lower** — the shadow that does not move when the lamp
+    moves has gone down one step, to the first step of the second
+    flight below the landing, and the court's oath runs to the first
+    landing and no further. The inquiry on the King's return or death
+    stands open *until the stair is walked lower*. Petition the autumn
+    Assize to swear witnesses past the landing — or tell the court why
+    it should not. *A story, or a court scene.* See
+    [Tale XI](../stories/tale-011-the-sixty-second-lamp.md).
+
+42. **Read the second issue aloud** — the far shore's True Word Press
+    promises every error corrected *in the next issue, in the same size
+    of ink, on the same boards*. Two corrections have been asked (the
+    sixty-second lamp, built and lit; the Price Law, misquoted) and one
+    word named or marked. When the second issue comes west, read it
+    whole in the Gull & Anchor yard, pin it beside the first, and enter
+    what it corrected and what it did not — figures first. *A story,
+    with a mounting-block.* See
+    [Far-Shore [ V ]](../stories/tale-fs-005-the-reply-box.md).
+
+43. **Serrick in two books** — the same 1,800 Crowns, bound in the same
+    Rune of Aldur, stand in the far shore's Hearth Roll for three lost
+    Wardens and in Erathor's own books for a ford where Serrick held
+    alone. How does an Erathorian ledger come to carry a debt for a
+    Warden of a kingdom across the sea — and who in either kingdom may
+    pay it? *A story, or a ledger scene.* See
+    [Far-Shore [ V ]](../stories/tale-fs-005-the-reply-box.md) and
+    [Far-Shore [ IV ]](../stories/tale-fs-004-the-account-of-the-road.md).
+
+44. **The sixty-third lamp** — Rook Hali has begun, unasked, to build
+    another lamp, and says it is only practice. No page of the temple
+    book has drawn a sixty-third; no court has ordered one. Sit in her
+    workshop and find out what a lampwright builds before she is told
+    to. *A portrait.* See
+    [Tale XI](../stories/tale-011-the-sixty-second-lamp.md).
 
 ## ✅ Completed
 
@@ -273,6 +295,12 @@ Take a notice, earn your place in the [Hall of Bards](../hall-of-bards.md).*
 ~~23. **The spring Assize** — *Done: [Tale IX](../stories/tale-009-the-road-below.md), The Road Below. The summer Assize sat its first summer term and judged the three inquiries: the King remains delayed, the sealed succession papers stay sealed under the court's own seal, and Flame-and-name orders the sixty-second lamp built on oil with no name to its wick.*~~
 
 ~~28. **The Assize's three inquiries** — *Done: [Tale IX](../stories/tale-009-the-road-below.md), The Road Below. All three judged at the summer term: the inquiry on return or death stands open until the stair is walked lower, the sealed succession papers stay sealed, and Flame-and-name affirms a name is spent, not borrowed.*~~
+
+~~34. **Carry the lamp down** — *Done: [Tale XI](../stories/tale-011-the-sixty-second-lamp.md), The Sixty-Second Lamp. Set at the sixty-second step of the stair, lit by flint on fen oil with no name to its wick; it burns at twice the Quarter's rate, the sixty-first entry moved to three-quarters of an hour behind, and the book wrote a receipt.*~~
+
+~~36. **Read the roll aloud on the first day of the moon** — *Done: [Far-Shore [ V ]](../stories/tale-fs-005-the-reply-box.md), The Reply Box. Read on the first day of Haymoon to thirty-four hands; the door-book holds twenty-nine names, the last of them Mabs Till's.*~~
+
+~~39. **Post the guild's figures for their beam** — *Done: [Far-Shore [ V ]](../stories/tale-fs-005-the-reply-box.md), The Reply Box. The charter went east whole in Haymoon with seal, seat, number, master (none), price (none), lever (none) and three vows sworn to no god.*~~
 
 *Completed quests are moved to the bottom, struck through, and
 entered in the [Chronicle](../stories/chronicle.md) — where everyone

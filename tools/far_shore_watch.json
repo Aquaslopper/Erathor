@@ -1,12 +1,12 @@
 {
   "rival": "Alderich",
   "repo": "Aquaslopper/Alderich",
-  "last_seen_sha": "f99a95fa4fa99f58359f05ccae7939d4828bd1d0",
-  "last_seen_subject": "Merge pull request #13 from Aquaslopper/arena/c102c58d-alderich",
-  "last_seen_date": "2027-01-01T16:21:02Z",
+  "last_seen_sha": "c8dfc55cdf481cb70a8b72a63e2013f8779da283",
+  "last_seen_subject": "Merge pull request #15 from Aquaslopper/arena/79edd33a-alderich",
+  "last_seen_date": "2027-01-01T17:57:03+01:00",
   "answered_in": [
-    "stories/tale-010-the-axeonwardens.md",
-    "people/the-axeonwardens.md"
+    "stories/tale-fs-005-the-reply-box.md",
+    "stories/tale-011-the-sixty-second-lamp.md"
   ],
-  "note": "Head of Alderich main last answered in Erathor. Greenmoon 413 turn (heads 62244af, 686cc1d, 4dc687b and 8766929, merged at f99a95f): the sealed scripture amended — a brotherhood oath inside the seal and a true-gods rule beside it, with the far shore's law that Keepers do not edit the sealed Core struck in the same week — and, before the moon turned, the brotherhood renewed in the open as the Brotherhood of the Sealed Core (sigil a bright axe above a sealed scroll), a roll of names, a five-article charter, Ysolde Mark First Keeper. Answered in Erathor in Greenmoon 412 FY — not with a counter-oath but with a guild: Tale X The Axeonwardens and the charter scroll people/the-axeonwardens.md (the true and honest guild, protector of the Axeon; the Axeon Roll with six entries, two shores, one of them ours — the renewal entered as a keeping, Article Two as a claim; the Seal Watch, tools/axe_seal_watch.py, keeping both shores' seals). Run tools/far_shore_watch.py --check; on a new turn, answer it in a scroll, then --update."
+  "note": "Head of Alderich main last answered in Erathor. Greenmoon and Haymoon 413 turn (heads 50cafe6, 0b32336 and e611c22, merged at 0567c8f and c8dfc55): the Hearth Roll of the Lost, the Drawer Watch and Hearthcross under the Greenmoon Compact; and the True Word Press, Alderich's own news under Kerrin of the Quays, with its First Broadsheet written for a hostile reader and a reply box addressed to Gullhaven. Answered in Erathor in Haymoon 412 FY, in the same moon: Far-Shore [ V ] The Reply Box (the sheet read aloud whole at the Gull & Anchor and pinned unstruck, nine lines weighed on Erathor's beam — the unbuilt sixty-second lamp corrected by count, the guild's charter sent east whole with its figures and its vows sworn to no god, the Price Law misquotation not agreed, the attributed word not found — with Erathor's own debts in the same ink, and the Axeon Roll's seventh entry) and Tale XI The Sixty-Second Lamp (the lamp set and lit at the sixty-second step on fen oil, no name; the hour behind now three-quarters). Run tools/far_shore_watch.py --check; on a new turn, answer it in a scroll, then --update."
 }

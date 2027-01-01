@@ -111,6 +111,15 @@ def build_economy() -> dict:
         "goods": [{"name": g, "base_lanterns": b, "unit": u}
                   for g, b, u in ledger.GOODS],
         "season_price_modifiers": ledger.SEASON_PRICE_MOD,
+        "mountain_road": {
+            "lamps_on_name": ledger.ROAD_LAMPS_ON_NAME,
+            "stair_lamp": {k: v for k, v in ledger.STAIR_LAMP.items()},
+            "stair_lamp_costs": ledger.stair_lamp_costs(),
+            "hour_behind": [{"when": w, "minutes_behind": m, "note": n}
+                            for w, m, n in ledger.HOUR_BEHIND],
+            "highspire_store_silence": ledger.HIGHSPIRE_STORE_SILENCE,
+            "source": "stories/tale-011-the-sixty-second-lamp.md",
+        },
         "wages": [
             {"work": "farm labourer, in season", "lanterns_per_day": 1,
              "note": "plus food"},

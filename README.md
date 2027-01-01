@@ -45,9 +45,10 @@ lantern that has gone out.
 3. Read [`stories/tale-003-the-grey-gull.md`](stories/tale-003-the-grey-gull.md) — the lantern-keeper who sailed west.
 4. Read [`stories/tale-004-the-first-lantern-up.md`](stories/tale-004-the-first-lantern-up.md) — the road up the mountain, the lamps that burn on a name, and the stair below the last dragon.
 5. Read [`stories/tale-007-the-assize-of-the-unlit-lamp.md`](stories/tale-007-the-assize-of-the-unlit-lamp.md) and [`stories/tale-fs-003-the-open-letter.md`](stories/tale-fs-003-the-open-letter.md) — the Assize sits, the sixty-first lamp falls an hour behind, and Alderich answers across the sea in an open letter.
-6. Open the [Atlas](https://aquaslopper.github.io/Erathor/) (or [`index.html`](index.html)) and click the towns on the map.
-7. Read [`crown/README.md`](crown/README.md) — how the kingdom is fed, paid, defended and argued over — and run `python3 tools/crown_ledger.py`.
-8. Glance at the [Quest Board](tavern/quest-board.md) and pick a hook of your own.
+6. Read [`stories/tale-011-the-sixty-second-lamp.md`](stories/tale-011-the-sixty-second-lamp.md) and [`stories/tale-fs-005-the-reply-box.md`](stories/tale-fs-005-the-reply-box.md) — the lamp the book drew is lit on oil below the line, the book writes a receipt, and the far shore's new Press is read aloud whole at Gullhaven and answered in its own reply box.
+7. Open the [Atlas](https://aquaslopper.github.io/Erathor/) (or [`index.html`](index.html)) and click the towns on the map.
+8. Read [`crown/README.md`](crown/README.md) — how the kingdom is fed, paid, defended and argued over — and run `python3 tools/crown_ledger.py`.
+9. Glance at the [Quest Board](tavern/quest-board.md) and pick a hook of your own.
 
 ---
 
@@ -110,6 +111,22 @@ either shore's Core is amended. The far-shore watch
 Alderich turns again; the roll
 ([`tools/second_hand_roll.py`](tools/second_hand_roll.py)) keeps every
 line found in a copy that leaves a room, entered and not erased.
+
+In **Haymoon** the lamp the book drew was lit at last — **Tale XI**,
+*The Sixty-Second Lamp*: set at the sixty-second step of the stair
+below the Barrow, fed on fen oil with no name to its wick, at twice the
+Quarter's rate. The sixty-first lamp, an hour behind since the thaw,
+is now **three-quarters of an hour behind** — the first figure on the
+road in three years to move toward the lighter — and under the fuel
+entry the book wrote a receipt: *Received in oil.* The shadow on the
+stair has gone down one step. And the far shore began printing its own
+news: the **True Word Press**, whose First Broadsheet came west
+written for a hostile reader. Gullhaven read it aloud whole, pinned it
+unstruck, and answered in its own reply box (**Far-Shore [ V ]**, *The
+Reply Box*) — the stale figure corrected by count, a misquoted law
+sent whole, the guild's charter sent east for their beam, and
+Erathor's own debts printed beneath in the same ink. The Crown Ledger
+now keeps a road account: `python3 tools/crown_ledger.py road`.
 
 ---
 
