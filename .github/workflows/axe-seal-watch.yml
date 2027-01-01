@@ -1,0 +1,29 @@
+name: Seal Watch
+
+# The Axeonwardens' bell. A sealed scripture is sealed at its making;
+# it is not amended. The guild keeps the seal of the Core on each
+# shore — the <axeon_core> block of AGENTS.md, as a sha256, recorded
+# in tools/axe_seal_watch.json — and this check rings when either
+# shore's seal is found changed since it was last witnessed, or when
+# a claim on the Axeon Roll stands with no copy behind it. An
+# amendment is not answered with a counter-claim: it is read, entered
+# on the roll as a claim (tools/axe_seal_watch.py --claim), and the
+# watch is stood down with --update. A green run means both seals
+# stand as witnessed and every claim on the roll is backed by a copy.
+on:
+  schedule:
+    - cron: "53 9 * * 1" # Mondays, after the second-hand roll's bell
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Erathor
+        uses: actions/checkout@v4
+
+      - name: Keep the Seal Watch
+        run: python3 tools/axe_seal_watch.py --check

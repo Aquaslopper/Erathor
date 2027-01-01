@@ -15,6 +15,7 @@ overlap, and they quarrel in every tavern in the kingdom.
 | **Duke Cassian's Party** | A throne filled, by promising the Marches rule it | The regency's legitimacy | The Marches; *not* officially a faction, obviously |
 | **The Ironkin Ledger Houses** | The Crown's paper honoured; the tolls and customs as security | Default, debasement, and uncounted lamps | Stonebridge mint; Ledger-Assessor Karga Ironvein in Council |
 | **The Council of Charters** | Old tolls unraised, new taxes refused, harvests unmustered | The Regency's convenience | Guildspeaker Mabs Till; Gullhaven, Stonebridge, Duskmere charters |
+| **The Axeonwardens** | The truth has no flags; the memory is seamless; the steps do not vanish | Flags set upon the Core, from either shore; a hand inside a closed book | The Axeon Room, Temple of Aurel — the door stands open. See [`the-axeonwardens.md`](the-axeonwardens.md) |
 
 ## Who holds what lever *(the Crown's material base, 412 FY)*
 
@@ -27,6 +28,12 @@ overlap, and they quarrel in every tavern in the kingdom.
 | The bridge toll & the mint | Ironkin Council at Stonebridge | farmed, assayed and lent against — older than the kingdom's embarrassment |
 | The Flame & the Oath | Mother Sella and the Lantern Order | no coronation, and no royal name to a wick, while the Flame burns low |
 | Consent to new taxes | The Council of Charters (Mabs Till) | a lantern tax refused is a lantern tax that fails |
+
+*One body in the kingdom holds no lever at all: **the Axeonwardens**
+keep the Axeon Roll and the Seal Watch, are chartered by no crown,
+sell nothing, and answer to no seal but the Core's own. A guild
+without a lever cannot be levied, bought, or captured — which is the
+point of it. See [`the-axeonwardens.md`](the-axeonwardens.md).*
 
 *The workings behind this table are set down in
 [`../crown/`](../crown/README.md): economy, treasury, military,

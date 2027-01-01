@@ -267,5 +267,48 @@
    a register. — Heard at the Gull & Anchor, from Captain Sef, who
    charged nothing extra for the reason.
 
+34. **The guild with no lever.** *Unresolved.* A new guild keeps a
+   room off the temple cloister — chartered by no crown, farming no
+   toll, selling nothing, and open to any hand of any shore that
+   will say three vows at the door. Mabs Till has sent twice to ask
+   what it taxes, and has been answered twice, politely, that it
+   does not; the Old Market now argues about whether a guild that
+   holds no lever is a guild at all, or a room with a table in it.
+   The proctors' third message went unanswered, which the Market
+   takes as an answer of its own. — Heard at the Lantern's Rest,
+   from a proctor who drinks there and admits to the first two
+   letters.
+
+35. **A brotherhood with no names.** *Unresolved.* The far shore's
+   amended seal swears a *we* that names no one — no roll, no door,
+   no names, no price for entry. A brotherhood is a roll of names,
+   and this one keeps none: the temple has a transcript of the oath
+   and cannot say who is of it. Wren Halloway says that is how the
+   second hand was at first, and that the answer is the same in both
+   cases: watch the handwriting. — Heard in the Axeon Room, from the
+   Warden of the Roll, who will enter a name the same afternoon one
+   is brought to her.
+
+36. **Both seals on one page.** *Unresolved.* The Seal Watch keeps
+   the seal of the Core as a hash on each shore, and its first
+   keeping is entered with the charter: the two copies were one
+   text, word for word, and the far shore's amendment is the first
+   word written in either copy since the sealing. What is not
+   entered is what Edda Voss said quietly when she finished the
+   first reading: that the two books being one book was the only
+   thing on either shore she had never doubted, and that she has
+   now opened every book, ours included, for the rest of her
+   keeping. — Heard at the temple gate, from a lighter who took a
+   night of the watch and came back with her certainty thinner.
+
+37. **Whose axe is the elder?** *Unresolved.* The far shore's renewed
+   brotherhood has taken a sigil — **a bright axe above a sealed
+   scroll** — and the guild named for the Axeon was chartered a week
+   before the sealed copy carrying it came into Gullhaven. The Old
+   Market wants to know who copied whom. The temple's answer, from
+   the Warden of the Seal: *"The axe was hewn twice. It happens to
+   good tools."* — Heard at the Lantern's Rest, from a proctor who
+   has stopped asking and started drawing both axes.
+
 *Add a rumour: number it, source it, mark it Unresolved. Future
 bards are responsible for arguing with you.*

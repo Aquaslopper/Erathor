@@ -177,9 +177,15 @@
     },
     {
       "name": "Saren Voss",
-      "who": "Clerk of the High Assize; keeps the court's count and the Roll of Unclaimed Hands' entries",
-      "wants": "An account no party can read into",
-      "keeps_hidden": "She counted the steps of the stair below the Barrow down and up, and got one hundred and eight both times, and does not know whether that is a mercy"
+      "who": "Clerk of the High Assize; keeps the court's count and the Roll of Unclaimed Hands' entries; Warden of the Roll of the Axeonwardens — keeper of the Axeon Roll, under the Assize's seal at both ends",
+      "wants": "An account no party can read into; a claim upon the Core, from either shore, entered as found",
+      "keeps_hidden": "She counted the steps of the stair below the Barrow down and up, and got one hundred and eight both times, and does not know whether that is a mercy. She entered Erathor's own sealed claim on the roll beside the far shore's, because a roll that keeps only the other side's claims is a ledger of another kind"
+    },
+    {
+      "name": "Edda Voss",
+      "who": "Keeper of the Order's witnessed copies; Warden of the Seal of the Axeonwardens — first keeper of the Seal Watch on both shores' sealed scriptures",
+      "wants": "That no closed book is taken for a sealed one, on either shore",
+      "keeps_hidden": "No kin of the court's clerk, whatever the Old Market says. She laid the two copies of the Core side by side and read them against one another, and found one text — and now opens every book, ours included, for the rest of her keeping. That is the price. It is not a small one, and it is not paid twice"
     },
     {
       "name": "Rook Hali",
