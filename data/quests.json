@@ -70,7 +70,7 @@
     {
       "number": 13,
       "title": "Road-keeper Perrin Ash",
-      "text": "— thirty years of storm-lamps, and oil taken from his store for three summers. Who did he see, and why will he not say? A story."
+      "text": "— thirty years of storm-lamps, and oil taken from his store for three summers. Who did he see, and why will he not say? A story. Advanced in Tale XI: he has said — eleven barrels, paid under the flagstone in thirty-one lanterns of Therion the First's striking, the old price to the bit, and this summer nothing taken. He never saw who. See quest 40."
     },
     {
       "number": 14,
@@ -163,19 +163,9 @@
       "text": "— Alderich has posted a charge at its Hall of the Sun: a crew with a lamp lit at a foreign hearth, a bound name, and four questions to answer with figures. Erathor has answered with its own count of the head of the stair — one hundred and eight steps, the air changing at the sixty-first, sixty-one cut marks and a sixty-second begun, a shadow that does not move when the lamp moves. When their crew comes west, meet them at the Barrow's mouth with a count in hand and leave our sentences at home. A "
     },
     {
-      "number": 34,
-      "title": "Carry the lamp down",
-      "text": "— the sixty-second lamp is built in the Lantern Quarter, on fen oil, with no name spoken to its wick, and it is waiting for the next counted walk. Carry it down the stair, set it at the head, and see whether oil burns where a name was spent — and what the stair does to a flame that is not fed by one. A story, and a climb. See Tale IX."
-    },
-    {
       "number": 35,
       "title": "What writes in both alphabets",
       "text": "— the roll holds eight entries in two grammars, and the Assize has named the hands in part: the book at Aurenhold and the keeper at the Hollow Quay, two hands who have learned the same account. Find whether the hand at Aurenhold is only the book, or whether something at the foot of the stair is teaching both alphabets — and whether the stair beneath the Barrow and the road the dead of Velmora turned onto are the same ground approached from two kingdoms. A story, with a roll. See Tale IX and [Far"
-    },
-    {
-      "number": 36,
-      "title": "Read the roll aloud on the first day of the moon",
-      "text": "— the Axeonwardens keep their door open when the temple stands open, and the Axeon Roll is read aloud in the Axeon Room on the first day of every moon, any hand present. Sit the reading, take a copy of the first folio — four entries, two shores, one of them ours — and carry it where the walking copies go, with no gloss added. A story, with a door. See Tale X and ../people/the-axeonwardens.md."
     },
     {
       "number": 37,
@@ -188,9 +178,29 @@
       "text": "— the Warden of the Seal keeps both shores' seals, and she has opened one closed book and found it amended, so now she opens every book, ours included, for the rest of her keeping. Take a night of the watch at the temple gate: run the instrument, read the seals, and learn what it costs to open a book you could have left closed. A story, and a hash. See Tale X and ../tools/axe_seal_watch.py."
     },
     {
-      "number": 39,
-      "title": "Post the guild's figures for their beam",
-      "text": "— the far shore's Hall said a charter from across the sea \"will be weighed when it arrives and not before,\" and the charter has arrived: public in the Archive, with the roll's six entries, the three vows, the two instruments, and the lever held (none). Assemble the packet at the Axeon Room, figures first, doctrine attributed, and carry it to Gullhaven for the next ship east — and read the renewal's fifteen names aloud at the harbour board, because a roll of names can be answered with a door that"
+      "number": 40,
+      "title": "Who paid at the old price?",
+      "text": "— for three summers someone took oil from Perrin Ash's store at Highspire a barrel at a time and left thirty-one lanterns of Therion the First's striking under the flagstone — the price of fen oil in the reign of the King who sealed Kharum, to the bit. The summer the sixty-second lamp was lit, the buying stopped. Find who keeps prices two hundred years old, and what they were lighting. A story, with coin in it. See Tale XI."
+    },
+    {
+      "number": 41,
+      "title": "One step lower",
+      "text": "— the shadow that does not move when the lamp moves has gone down one step, to the first step of the second flight below the landing, and the court's oath runs to the first landing and no further. The inquiry on the King's return or death stands open until the stair is walked lower. Petition the autumn Assize to swear witnesses past the landing — or tell the court why it should not. A story, or a court scene. See Tale XI."
+    },
+    {
+      "number": 42,
+      "title": "Read the second issue aloud",
+      "text": "— the far shore's True Word Press promises every error corrected in the next issue, in the same size of ink, on the same boards. Two corrections have been asked (the sixty-second lamp, built and lit; the Price Law, misquoted) and one word named or marked. When the second issue comes west, read it whole in the Gull & Anchor yard, pin it beside the first, and enter what it corrected and what it did not — figures first. A story, with a mounting-block. See [Far-Shore [ V ]](../stories/tale-fs-005-th"
+    },
+    {
+      "number": 43,
+      "title": "Serrick in two books",
+      "text": "— the same 1,800 Crowns, bound in the same Rune of Aldur, stand in the far shore's Hearth Roll for three lost Wardens and in Erathor's own books for a ford where Serrick held alone. How does an Erathorian ledger come to carry a debt for a Warden of a kingdom across the sea — and who in either kingdom may pay it? A story, or a ledger scene. See [Far-Shore [ V ]](../stories/tale-fs-005-the-reply-box.md) and [Far-Shore [ IV ]](../stories/tale-fs-004-the-account-of-the-road.md)."
+    },
+    {
+      "number": 44,
+      "title": "The sixty-third lamp",
+      "text": "— Rook Hali has begun, unasked, to build another lamp, and says it is only practice. No page of the temple book has drawn a sixty-third; no court has ordered one. Sit in her workshop and find out what a lampwright builds before she is told to. A portrait. See Tale XI."
     }
   ]
 }

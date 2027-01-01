@@ -269,6 +269,48 @@
       "Riding horse, sound": 1.2
     }
   },
+  "mountain_road": {
+    "lamps_on_name": 61,
+    "stair_lamp": {
+      "number": 62,
+      "set_at": "the sixty-second step of the stair below the Barrow, west wall",
+      "fuel": "fen oil, honestly purchased at Duskmere; no name to its wick",
+      "lit": "412 FY, Haymoon, the fourth night — by flint",
+      "barrel_weeks_in_quarter": 6,
+      "stair_rate": 2.0,
+      "bought_at": "duskmere",
+      "porterage_per_barrel": 8,
+      "first_purchase_barrels": 4
+    },
+    "stair_lamp_costs": {
+      "weeks_per_barrel": 3.0,
+      "barrels_a_year": 17,
+      "barrel_price": 18.2,
+      "per_barrel_at_stair": 26.2,
+      "lanterns_a_year": 445.4,
+      "first_purchase": 72.8,
+      "first_porterage": 32
+    },
+    "hour_behind": [
+      {
+        "when": "412 FY, third week of thaw",
+        "minutes_behind": 60,
+        "note": "the name nearly spent"
+      },
+      {
+        "when": "412 FY, Haymoon, after the sixty-second lamp was lit",
+        "minutes_behind": 45,
+        "note": "the first figure on the road in three years to move toward the lighter"
+      }
+    ],
+    "highspire_store_silence": {
+      "summers": 3,
+      "barrels_taken": 11,
+      "paid": "31 lanterns of Therion I's striking — the old price, to the bit",
+      "this_summer": "store full; nothing under the flagstone"
+    },
+    "source": "stories/tale-011-the-sixty-second-lamp.md"
+  },
   "wages": [
     {
       "work": "farm labourer, in season",

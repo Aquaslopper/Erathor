@@ -34,8 +34,9 @@ with someone who likes you.” — miners' proverb, Emberwatch*
   dark that the lamps agree not to enter. The book of the temple has
   written a **sixty-second lamp** at the head of that stair, and asked
   someone to light it. **The summer Assize of Bloommoon has ordered it
-  built on fen oil, with no name spoken to its wick**; it stands built
-  in the Lantern Quarter, waiting for the next counted walk. The road
+  built on fen oil, with no name spoken to its wick**; since Haymoon it
+  **burns at the sixty-second step** of the stair, in a niche in the
+  western wall, one step past the line where the air changes. The road
   below the Barrow is to be paid for in oil and in counting, not in
   names. See
   [`../stories/tale-009-the-road-below.md`](../stories/tale-009-the-road-below.md).
@@ -74,6 +75,22 @@ with someone who likes you.” — miners' proverb, Emberwatch*
   footsteps. The stair **below the first landing** remains unwalked by
   any witness who may lawfully speak. See
   [`../stories/tale-009-the-road-below.md`](../stories/tale-009-the-road-below.md).
+
+  **The sixty-second lamp.** In Haymoon the lamp was carried down and
+  set at the **sixty-second step**, in a niche Perrin Ash cut a hand
+  deep in the western wall (the chips did not ring when they fell),
+  and lit by flint — not from any flame that burns on a name. **Oil
+  burns where the name does not reach**, at **twice the Quarter's
+  rate**; the flame leans west by west-south-west, as the bloom's lamp
+  did. The morning after, the **sixty-second cut mark** on the
+  landing's wall was found **finished**, and no sixty-third begun;
+  Perrin cut his own sixty-second beside it, so that the two counts
+  stand level. The clay tree-and-crown's salt crust was found **damp**
+  in still air, the water-line unrisen. And **the shadow had gone down
+  one step**: it stands now on the first step of the second flight,
+  below the landing, its angle unchanged. The stair took salt from the
+  four witnesses' tongues for three days, and returned it whole. See
+  [`../stories/tale-011-the-sixty-second-lamp.md`](../stories/tale-011-the-sixty-second-lamp.md).
 
   Danger ☠☠☠☠, rising.
 - **Sunken Temple** — reachable only by Fenling boat, at slack water,

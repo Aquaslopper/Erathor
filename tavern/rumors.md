@@ -310,5 +310,61 @@
    good tools."* — Heard at the Lantern's Rest, from a proctor who
    has stopped asking and started drawing both axes.
 
+38. **Old coin under the flagstone.** *Unresolved — see
+   [Tale XI](../stories/tale-011-the-sixty-second-lamp.md).* For three
+   summers oil went out of the road-keeper's store at Highspire a
+   barrel at a time, and each time, under the flagstone where the
+   barrel stood, there were old lanterns of Therion the First's
+   striking — the exact price of fen oil two hundred years ago, to the
+   bit. This summer the store is full and the flagstone bare. The
+   Falling Star says the buyer is Brenna Marlow; the Falling Star says
+   a great many things after the second jug. — Heard at the Falling
+   Star, Highspire, from a lamp-man who helped Perrin Ash count the
+   coin and would like it known that he gave it all back.
+
+39. **The shadow went down a step.** *Unresolved.* The shadow on the
+   stair below the Barrow — the one that is not the lamp's — is not on
+   the landing any more. It stands one step lower, on the first step of
+   the second flight, at the same angle to the compass. The court's
+   witnesses did not follow it, because their oath ran out at the
+   landing. One of them says she wanted to, very much. — Heard at the
+   temple gate, from a lighter who will not say which one of them it
+   was.
+
+40. **A receipt in the book.** *Unresolved.* Under the fuel entry for
+   the sixty-second lamp, the temple book wrote, in its own steadier
+   hand, *Received in oil* — the first time in three years the second
+   hand has written that anything was paid. The Lantern Quarter wants
+   to know who gave the receipt. Sister Ivett wants to know who is
+   keeping the account. — Heard in the Lantern Quarter, from a
+   lampwright's apprentice who has been told to stop repeating it.
+
+41. **A news from the far shore.** *Unresolved.* The far kingdom has
+   begun printing its own news on a sheet read aloud by criers, and
+   the first one came west on the *Grey Gull*: it says our road stops
+   one lamp short (it does not, since Haymoon), misquotes our Price Law,
+   and says Gullhaven has a rude name for it that nobody in Gullhaven
+   has ever heard. The harbour clerk read it whole in the yard and
+   pinned it beside the board, with a reply beneath. — Heard at the
+   Gull & Anchor, from Captain Sef, who would like to know what a
+   *smear* is, in a press.
+
+42. **The Guildspeaker has joined a guild that taxes nothing.**
+   *Unresolved.* Mabs Till went to the Axeon Room a third time, read the
+   charter on the wall from top to bottom, said the three vows in her
+   Council voice, and signed the door-book as its twenty-ninth name —
+   *to find out from the inside whether it is a fraud or the only
+   honest table in Aurenhold.* The Old Market is taking wagers on which.
+   — Heard at the Lantern's Rest, from a proctor who has put a lantern
+   on *honest* and will not say why.
+
+43. **A lamp nobody ordered.** *Unresolved.* Rook Hali, who built the
+   sixty-second lamp to the Assize's ruling, has begun building another
+   in her workshop in the Lantern Quarter. No court has ordered it and
+   no page of the temple book has drawn it. She says it is only
+   practice. Her apprentices say she has trimmed its wick eleven times
+   and it will not take. — Heard in the Lantern Quarter, from a
+   glass-blower who supplied the chimney and was paid in advance.
+
 *Add a rumour: number it, source it, mark it Unresolved. Future
 bards are responsible for arguing with you.*

@@ -12,6 +12,7 @@ Chronicle. (Kharr's law: debts written, work finished.)
     python3 tools/crown_ledger.py prices gullhaven
     python3 tools/crown_ledger.py trade emberwatch
     python3 tools/crown_ledger.py muster
+    python3 tools/crown_ledger.py road             # the mountain road's lamps
     python3 tools/crown_ledger.py simulate 8 --seed 412
 
 Money: 1 flame (gold) = 20 lanterns (silver) = 200 bits (copper).
@@ -297,6 +298,58 @@ SUPPLY = [
 ]
 
 
+# ------------------------------------------------------ the mountain road
+# Highspire to the Dragonspire Barrow and down the stair below it.
+# Sixty-one lamps burn on the King's name and cost no coin (the price is
+# the name, which is not the Ledger's to count). The sixty-second, set at
+# the sixty-second step of the stair in Haymoon 412 FY by order of the
+# summer Assize, burns fen oil honestly purchased — at the stair's rate,
+# twice the Quarter's. Its oil is paid from the Lantern Order's grant
+# (see EXPENSES): entered here, not added to the Crown's bill.
+# See stories/tale-011-the-sixty-second-lamp.md.
+
+ROAD_LAMPS_ON_NAME = 61           # lamps 1–61, fuel: the King's name
+STAIR_LAMP = {
+    "number": 62,
+    "set_at": "the sixty-second step of the stair below the Barrow, west wall",
+    "fuel": "fen oil, honestly purchased at Duskmere; no name to its wick",
+    "lit": "412 FY, Haymoon, the fourth night — by flint",
+    "barrel_weeks_in_quarter": 6,  # a barrel feeds a storm-lamp six weeks above
+    "stair_rate": 2.0,             # below the sixty-first step it burns twice as fast
+    "bought_at": "duskmere",       # at the press, summer rate (see GOODS, TOWNS)
+    "porterage_per_barrel": 8,     # fen-boat, Crown cart up the Lantern Road, mule to the crest
+    "first_purchase_barrels": 4,   # 72.8 lanterns + 32 porterage = 104.8
+}
+# The sixty-first entry in the temple book, minutes behind its lighter.
+HOUR_BEHIND = [
+    ("412 FY, third week of thaw", 60, "the name nearly spent"),
+    ("412 FY, Haymoon, after the sixty-second lamp was lit", 45,
+     "the first figure on the road in three years to move toward the lighter"),
+]
+# Perrin Ash's store at Highspire, entered late (Haymoon 412 FY).
+HIGHSPIRE_STORE_SILENCE = {
+    "summers": 3, "barrels_taken": 11,
+    "paid": "31 lanterns of Therion I's striking — the old price, to the bit",
+    "this_summer": "store full; nothing under the flagstone",
+}
+
+
+def stair_lamp_costs() -> dict:
+    """Barrels and lanterns a year to keep the sixty-second lamp lit."""
+    lamp = STAIR_LAMP
+    weeks_per_barrel = lamp["barrel_weeks_in_quarter"] / lamp["stair_rate"]
+    barrels = int(52 / weeks_per_barrel)
+    _town, rows = town_prices(lamp["bought_at"], "Summer")
+    price = next(p for g, p, _u, _m in rows if g.startswith("Barrel of lamp-oil"))
+    per_barrel = price + lamp["porterage_per_barrel"]
+    first = lamp["first_purchase_barrels"]
+    return {"weeks_per_barrel": weeks_per_barrel, "barrels_a_year": barrels,
+            "barrel_price": round(price, 1), "per_barrel_at_stair": round(per_barrel, 1),
+            "lanterns_a_year": round(barrels * per_barrel, 1),
+            "first_purchase": round(first * price, 1),
+            "first_porterage": first * lamp["porterage_per_barrel"]}
+
+
 # ------------------------------------------------------------- simulate
 
 # Chance events, rolled each season. Amounts in lanterns.
@@ -413,12 +466,42 @@ def print_muster() -> None:
         print(f"  {place:<32} {store}")
 
 
+def print_road() -> None:
+    c = stair_lamp_costs()
+    grant = next(a for n, a, _t in EXPENSES if n.startswith("Lantern Order"))
+    print("THE MOUNTAIN ROAD — Highspire to the Barrow, and one step past the line")
+    print("=" * 72)
+    print(f"  Lamps 1–{ROAD_LAMPS_ON_NAME:<3} on the King's name — no oil, no coin; "
+          "the price is the name")
+    print(f"  Lamp {STAIR_LAMP['number']}      {STAIR_LAMP['fuel']}")
+    print(f"              set at {STAIR_LAMP['set_at']}")
+    print(f"              lit {STAIR_LAMP['lit']}")
+    print(f"\n  Stair rate: ×{STAIR_LAMP['stair_rate']:.0f} — a barrel lasts "
+          f"{c['weeks_per_barrel']:.0f} weeks below the line "
+          f"({STAIR_LAMP['barrel_weeks_in_quarter']} in the Quarter)")
+    print(f"  Oil at the press: {fmt(c['barrel_price'])} a barrel; at the stair, "
+          f"with porterage: {fmt(c['per_barrel_at_stair'])}")
+    print(f"  First purchase: {STAIR_LAMP['first_purchase_barrels']} barrels, "
+          f"{c['first_purchase']:,.1f} lanterns at the press + "
+          f"{c['first_porterage']:,} porterage = "
+          f"{c['first_purchase'] + c['first_porterage']:,.1f} lanterns")
+    print(f"  A year's keeping: {c['barrels_a_year']} barrels, "
+          f"{c['lanterns_a_year']:,.1f} lanterns ({fmt(c['lanterns_a_year'])}) — "
+          f"{100 * c['lanterns_a_year'] / grant:.1f}% of the Order's grant")
+    print("\n  The sixty-first entry, behind its lighter:")
+    for when, minutes, note in HOUR_BEHIND:
+        print(f"    {when:<56} {minutes:>3} min — {note}")
+    s = HIGHSPIRE_STORE_SILENCE
+    print(f"\n  Highspire store, entered late: {s['barrels_taken']} barrels in "
+          f"{s['summers']} summers, paid in {s['paid']}; this summer: {s['this_summer']}.")
+
+
 def print_dashboard() -> None:
     print_budget("Winter", 412)
     print("\n" + "=" * 72)
     print_muster()
     print("\nRun `prices <town>` for a market, `trade <town>` for a town's "
-          "exports, or `simulate N` to turn the seasons. Towns: "
+          "exports, `road` for the mountain road's lamps, or `simulate N` to turn the seasons. Towns: "
           + ", ".join(TOWNS))
 
 
@@ -460,6 +543,8 @@ def main(argv=None) -> int:
 
     sub.add_parser("muster", help="the Host of Erathor, with payroll")
 
+    sub.add_parser("road", help="the mountain road's lamps, and the oil below the line")
+
     p = sub.add_parser("simulate", help="turn the seasons and watch the strongbox")
     p.add_argument("seasons", type=int, nargs="?", default=8)
     p.add_argument("--seed", type=int, default=412)
@@ -475,6 +560,8 @@ def main(argv=None) -> int:
         print_trade(args.town)
     elif args.cmd == "muster":
         print_muster()
+    elif args.cmd == "road":
+        print_road()
     elif args.cmd == "simulate":
         print_simulation(args.seasons, args.seed, args.write)
     else:

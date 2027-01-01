@@ -8,7 +8,8 @@
     "stories/tale-fs-003-the-open-letter.md",
     "stories/tale-009-the-road-below.md",
     "stories/tale-fs-004-the-account-of-the-road.md",
-    "lore/the-far-shore-dossier.md"
+    "lore/the-far-shore-dossier.md",
+    "stories/tale-011-the-sixty-second-lamp.md"
   ],
   "entries": [
     {
@@ -82,6 +83,15 @@
       "where": "Temple of Aurel, Bloommoon 412 FY, the night the answer to Alderich was copied out",
       "entered_by": "Sister Ivett",
       "mark": "unclaimed"
+    },
+    {
+      "n": 9,
+      "copy": "the temple book's own sixty-second page, beneath the clerk's fuel entry",
+      "line": "Received in oil",
+      "grammar": "erathorian",
+      "where": "Temple of Aurel, 412 FY Haymoon, the morning after the sixty-second lamp was lit",
+      "entered_by": "Sister Ivett",
+      "mark": "unclaimed — the first line of the steadier hand to write that anything was paid"
     }
   ],
   "note": "Eight entries, seven distinct lines of the steadier hand, in two grammars, entered as found. Three of them were written in a foreign Rune on a shore that is not ours and brought home behind unbroken seals — the seals are ours and the writing is not, and the roll holds both facts without joining them. The High Assize's finding: the hand at Aurenhold is the book's own steadier hand, the hand at the Hollow Quay is Avran of Aurenhold's, and the two are two hands who have learned the same account. Whether the hand at Aurenhold is only the book, or whether something at the foot of the stair is teaching both alphabets, is Unresolved. Run tools/second_hand_roll.py --check; a line found in a covered scroll and not on this roll is a debt unwritten."

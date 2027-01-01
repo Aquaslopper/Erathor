@@ -17,6 +17,11 @@ the order they were written. Follow the gold thread:
     is not an oath but a guild: the true and honest keeper of the
     Axeon, with a roll that keeps both shores' claims and a watch
     that rings on either shore's amendment.
+11. **[Tale XI — The Sixty-Second Lamp](tale-011-the-sixty-second-lamp.md)** —
+    the lamp the book drew is carried down and lit at the sixty-second
+    step on fen oil, with no name to its wick; the hour behind closes
+    by a quarter, the book writes a receipt, a road-keeper's silence is
+    entered, and the shadow goes down one step.
 
 ## The Far-Shore Tales
 
@@ -41,7 +46,13 @@ western sea — in the order they occur.
    weighed on its own beam, the finding on the two hands, the count
    of the stair's head, and the Roll of Unclaimed Hands opened.
    ([tale-fs-004-the-account-of-the-road.md](tale-fs-004-the-account-of-the-road.md))
-5. *Your tale here.*
+5. **[ V ] — The Reply Box** — the far shore's True Word Press sends
+   its First Broadsheet west, written for a hostile reader; Gullhaven
+   reads it whole, pins it unstruck, and answers in its own reply box
+   — nine lines weighed, the guild's charter sent east, Erathor's own
+   debts in the same ink.
+   ([tale-fs-005-the-reply-box.md](tale-fs-005-the-reply-box.md))
+6. *Your tale here.*
 
 ## How tales work in this archive
 

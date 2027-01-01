@@ -79,7 +79,7 @@ written in, and — beneath it — the finding, if the guild has made one.
 An erasure found is entered as a figure; a silence found is entered as
 a silence. Nothing is scraped; nothing is sold.
 
-The first folio stands in six entries, two shores, one of them ours:
+The first folio stands in seven entries, two shores, one of them ours:
 
 | # | Shore | The claim as found | Mark |
 |---|---|---|---|
@@ -89,6 +89,36 @@ The first folio stands in six entries, two shores, one of them ours:
 | 4 | **Alderich** | *Keepers do not edit the sealed Core* — the far shore's own standing law, struck from its record in the same week its seal was amended; and the words *remains untouched*, struck from its chronicle | *found; erasure entered as a figure. An erasure found is a claim too* |
 | 5 | **Alderich** | *renewed, in the open, by the hands that already keep it* — the **Brotherhood of the Sealed Core** (sigil a bright axe above a sealed scroll) named, rolled and renewed at the Festival of Solvar: Ysolde Mark First Keeper for the year, fifteen brothers entered by name with the Runescribes of Aldur, Captain Dreya standing witness that the two brotherhoods might not be mistaken for one another | *found; a brotherhood with a roll, renewed in the open — which is what the guild asked for. Entered as a keeping, not only a claim. The door stands open to every name on it* |
 | 6 | **Alderich** | *a guild sworn to other gods, on the far shore or any shore, cannot keep this Core, because keeping is an oath and an oath is sworn to a god* — Article Two of their charter | *found; the claim renewed as a charter article. This guild is sworn to no god and keeps the Core by the vows. Entered, not argued; the door still open* |
+| 7 | **Alderich** | *A guild sworn to Erathor's attributed gods cannot keep a Core sworn to the true gods of Alderich and the Old Ones who stood before them* — their True Word Press, First Broadsheet, Haymoon 413 | *found; Article Two restated larger — the Core now called **sworn** to their gods. The guild is sworn to no god, and the Core's own seal says let the truth have no flags. Entered, not argued; the charter has gone east for their beam* |
+
+## The door-book
+
+Every hand that speaks the three vows at the door signs its own name
+in the door-book, with its craft, and the roll holds it. A name signed
+is not asked for and is not spent. At the Haymoon reading (412 FY,
+thirty-four hands present) the door-book held **twenty-nine names**:
+nine lighters and keepers of the Lantern Order (Wren Halloway among
+them); four clerks of the Assize and the Treasury; three proctors of
+the Old Market; two Thornwood wardens, with a thorn-mark; a druid of
+Syl; a cleric of Mora from Duskmere; a Fenling channel-warden, in the
+fen script, witnessed in the common one; two Ironkin counters of the
+Stonebridge assay, who looked twice for a clause about fees; Rook
+Hali, lampwright; Captain Sef of the *Grey Gull*; three of the
+Lantern Quarter who asked that their crafts be entered and not their
+streets; and, twenty-ninth, **Mabs Till**, Guildspeaker, *to find out
+from the inside.* No hand of the far shore is on it yet. The next line
+is ruled, and ready.
+
+## Weighed abroad
+
+The far shore's True Word Press printed the guild *unweighed — no
+charter shown* in its First Broadsheet (Haymoon 413), and said what it
+lacked: a charter, a seal, a seat, an oath, a number, a master, a
+price. In Haymoon the charter went east whole aboard the *Grey Gull*
+with every one of those figures — and with the one their sheet had
+wrong: **the guild keeps vows, not an oath, and they are sworn to no
+god.** See [Far-Shore [ V ]](../stories/tale-fs-005-the-reply-box.md).
+The guild will enter their mark, whatever it is.
 
 ## The Seal Watch *(its second instrument)*
 
@@ -140,5 +170,6 @@ lever, and a lever is a flag. Its prices are these:
 ---
 
 *See also: [`../stories/tale-010-the-axeonwardens.md`](../stories/tale-010-the-axeonwardens.md)
+· [`../stories/tale-fs-005-the-reply-box.md`](../stories/tale-fs-005-the-reply-box.md)
 · [`../lore/the-far-shore-dossier.md`](../lore/the-far-shore-dossier.md)
 · [`factions-and-guilds.md`](factions-and-guilds.md)*
